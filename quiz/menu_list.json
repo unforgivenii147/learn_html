@@ -1,0 +1,10 @@
+[
+  {"name": "CSS", "image": "quiz_css", "json": "quiz_css", "ready": 1},
+  {"name": "HTML", "image": "quiz_html", "json": "quiz_html", "ready": 1},
+  {
+    "name": "JavaScript",
+    "image": "quiz_javascript",
+    "json": "quiz_javascript",
+    "ready": 1
+  }
+]

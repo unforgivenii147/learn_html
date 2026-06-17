@@ -1,0 +1,4 @@
+{
+  "user": {"name": "John", "address": {"city": "NY", "zip": "10001"}},
+  "company": {"name": "Tech Corp", "employees": ["Alice", "Bob"]}
+}

@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){const e=document.getElementById("showMessage"),t=document.getElementById("message");e.addEventListener("click",function(){t.textContent="🎉 Congratulations! You clicked the button."})});

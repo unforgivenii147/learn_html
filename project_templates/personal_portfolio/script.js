@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){const e=document.getElementById("toggle-mode");e.addEventListener("click",function(){document.body.classList.toggle("dark-mode"),e.textContent=document.body.classList.contains("dark-mode")?"☀️ Toggle Light Mode":"🌙 Toggle Dark Mode"})});

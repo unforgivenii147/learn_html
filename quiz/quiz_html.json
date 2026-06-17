@@ -1,0 +1,1068 @@
+How do you create a form with a date input field and a text input field in HTML?<COMMA><form><input type="date"><input type="text"></form><COMMA><form><date><text></form><COMMA><input type="date"><input type="text"><COMMA><form><date-input><text-input></form>
+What HTML tag is used to define a clickable link to another webpage?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+What does the <small> tag do in HTML?<COMMA>Defines smaller text<COMMA>Defines larger text<COMMA>Defines bold text<COMMA>Defines italic text
+What HTML tag is used to create a list item in an ordered list?<COMMA><li><COMMA><ol><COMMA><ul><COMMA><item>
+How do you make a dropdown menu in HTML?<COMMA><select><option><COMMA><dropdown><option><COMMA><menu><item><COMMA><list><li>
+What is the purpose of the <article> tag in HTML?<COMMA>Defines a self-contained piece of content<COMMA>Creates a section<COMMA>Defines a header<COMMA>Defines a footer
+How do you include a JavaScript file in HTML?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><include src="file.js"></include><COMMA><script href="file.js"></script>
+What HTML tag is used to define an unordered list?<COMMA><ul><COMMA><ol><COMMA><list><COMMA><item>
+How do you create a form with multiple submit buttons in HTML?<COMMA><form><button type="submit">Submit</button><button type="reset">Reset</button></form><COMMA><form><input type="submit" value="Submit"><input type="reset" value="Reset"></form><COMMA><form><button>Submit</button><button>Reset</button></form><COMMA><form><input type="button" value="Submit"><input type="button" value="Reset"></form>
+How do you create a list item in an unordered list in HTML?<COMMA><ul><li></li></ul><COMMA><ol><li></li></ol><COMMA><list><item></item></list><COMMA><items><item></item></items>
+What is the correct HTML tag for defining a time?<COMMA><time><COMMA><date><COMMA><datetime><COMMA><timestamp>
+What HTML tag is used to include a favicon for a webpage?<COMMA><link rel="icon" href="favicon.ico"><COMMA><favicon href="favicon.ico"><COMMA><icon href="favicon.ico"><COMMA><link icon="favicon.ico">
+What HTML tag is used to create a table?<COMMA><table><COMMA><tab><COMMA><chart><COMMA><list>
+What is the correct HTML tag for defining a footer in a document?<COMMA><footer><COMMA><section><COMMA><header><COMMA><aside>
+What HTML element is used to create a clickable hyperlink?<COMMA><a><COMMA><button><COMMA><link><COMMA><span>
+What does the <progress> tag represent in HTML?<COMMA>Displays the progress of a task<COMMA>Defines a timer<COMMA>Creates a progress bar<COMMA>Defines completion
+How do you specify the content to be displayed when an image fails to load in HTML?<COMMA>Using the alt attribute<COMMA>Using the src attribute<COMMA>Using the title attribute<COMMA>Using the description attribute
+What HTML element is used for defining a container that scrolls?<COMMA><div><COMMA><section><COMMA><scroll><COMMA><box>
+How do you create a form with a range input field and a search input field in HTML?<COMMA><form><input type="range"><input type="search"></form><COMMA><form><range><search></form><COMMA><input type="range"><input type="search"><COMMA><form><range-input><search-input></form>
+How do you create a radio button group in HTML?<COMMA><input type="radio"><COMMA><input type="checkbox"><COMMA><button type="radio"><COMMA><select type="radio">
+What is the correct HTML tag for defining an image map?<COMMA><map><COMMA><area><COMMA><image><COMMA><link>
+What HTML tag is used to create a block-level section of content?<COMMA><div><COMMA><span><COMMA><a><COMMA><p>
+How do you create a form with a checkbox in HTML?<COMMA><form><input type="checkbox" name="option"></form><COMMA><form><input type="radio" name="option"></form><COMMA><form><button>Checkbox</button></form><COMMA><form><input type="text"></form>
+How do you specify a link that should open in a new window in HTML?<COMMA><a target="_blank" href="url">Link</a><COMMA><a href="url" newwin>Link</a><COMMA><a href="url" target="new">Link</a><COMMA><a href="url" open="new">Link</a>
+What HTML element is used to define a list item?<COMMA><li><COMMA><item><COMMA><list><COMMA><point>
+What HTML element is used to create a form input field for selecting a color?<COMMA><input type="color"><COMMA><input type="select"><COMMA><input type="color-picker"><COMMA><color>
+What HTML tag is used to include an external JavaScript file in an HTML document?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><link href="file.js"><COMMA><import src="file.js">
+How do you create a checkbox input in HTML?<COMMA><input type="checkbox"><COMMA><input type="check"><COMMA><checkbox><COMMA><input type="tick">
+What tag is used to define a term in a description list?<COMMA><dt><COMMA><dd><COMMA><dl><COMMA><term>
+How do you specify the text color of an HTML element?<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the background attribute<COMMA>Using the font-color attribute
+What HTML element is used to define a form input field for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><input type="phone"><COMMA><field>
+What HTML tag is used to include a comment in the HTML code?<COMMA><!-- comment --><COMMA><comment></comment><COMMA><# comment><COMMA><!-- comment-->
+What HTML tag is used to create a section for a block of content with a specific text color?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you create a form input field for selecting a time in HTML?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you create a form field for selecting a time in HTML?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><input type="clock">
+How do you create a section of content with a specific background color in HTML?<COMMA>Using the style attribute<COMMA>Using the bgcolor attribute<COMMA>Using the background-color property<COMMA>Using the color property
+What HTML element is used to create a form input field for selecting a time?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+What is the purpose of the <noscript> tag in HTML?<COMMA>Displays alternative content for users who have disabled JavaScript<COMMA>Defines a block of non-JavaScript code<COMMA>Creates a script block<COMMA>Links to external JavaScript
+Which HTML tag is used to define the largest heading?<COMMA><h1><COMMA><h6><COMMA><heading><COMMA><header>
+How do you define an HTML section for content that is related but separate from the main content?<COMMA><aside><COMMA><section><COMMA><article><COMMA><main>
+How do you create a form that sends data to a server using the POST method in HTML?<COMMA><form method="post" action="server.php"><COMMA><form action="server.php"><COMMA><form method="get" action="server.php"><COMMA><data action="server.php">
+How do you specify an external JavaScript file in HTML?<COMMA><script src="script.js"><COMMA><javascript src="script.js"><COMMA><js src="script.js"><COMMA><include src="script.js">
+How do you create a table header in HTML?<COMMA><th><COMMA><tr><COMMA><td><COMMA><header>
+How do you include an image in a form in HTML?<COMMA><img src="image.jpg" alt="description"><COMMA><image src="image.jpg" alt="description"><COMMA><picture src="image.jpg" alt="description"><COMMA><img href="image.jpg" alt="description">
+How do you create a section of content with a specific font weight in HTML?<COMMA>Using the font-weight property<COMMA>Using the style attribute<COMMA>Using the weight attribute<COMMA>Using the text-weight attribute
+How do you create a link that opens a document in a new tab?<COMMA><a href="url" target="_blank">Link</a><COMMA><a href="url">Link</a><COMMA><a href="url" target="_self">Link</a><COMMA><a href="url" target="new">Link</a
+Which tag is used to define a block of code in HTML?<COMMA><pre><COMMA><code><COMMA><script><COMMA><block>
+How do you create a form with a time input field in HTML?<COMMA><input type="time"><COMMA><form><time-picker></time-picker></form><COMMA><input type="text" pattern="time"><COMMA><time><input></time>
+What HTML tag is used to create a section for including a form input field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><input type="web"><COMMA><field>
+What HTML tag is used to define a list of items that can be selected from?<COMMA><select><COMMA><option><COMMA><menu><COMMA><group>
+How do you specify the color of text in HTML?<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the text-color attribute<COMMA>Using the font-color attribute
+What HTML tag is used to define a section of content that should be included in the main content of a webpage?<COMMA><main><COMMA><body><COMMA><content><COMMA><section>
+How do you create a form field for entering a range of numbers in HTML?<COMMA><input type="range"><COMMA><input type="number"><COMMA><input type="text"><COMMA><field>
+What is the purpose of the <source> tag in HTML?<COMMA>Specifies multiple media resources<COMMA>Defines a link to external content<COMMA>Creates a reference to a CSS file<COMMA>Specifies alternate URLs
+How do you specify the border radius of an HTML element?<COMMA>Using the border-radius property<COMMA>Using the style attribute<COMMA>Using the radius property<COMMA>Using the curve property
+What HTML element is used to define a table row?<COMMA><tr><COMMA><td><COMMA><th><COMMA><row>
+How do you create a dropdown menu in HTML?<COMMA><select><COMMA><dropdown><COMMA><menu><COMMA><list>
+How do you define a paragraph in HTML?<COMMA><p><COMMA><para><COMMA><paragraph><COMMA><text>
+What HTML element is used to create a form input field for selecting a file?<COMMA><input type="file"><COMMA><input type="upload"><COMMA><input type="document"><COMMA><file>
+What HTML element is used to create a form input field for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><input type="phone"><COMMA><field>
+How can you make a numbered list in HTML?<COMMA><ol><COMMA><ul><COMMA><li><COMMA><number>
+What is the correct format for the doctype declaration?<COMMA>!DOCTYPE html<COMMA>?DOCTYPE HTML<COMMA>?html doctype<COMMA>html!doctype
+How do you include an external CSS stylesheet in HTML?<COMMA><link rel="stylesheet" href="stylesheet.css"><COMMA><style src="stylesheet.css"><COMMA><css href="stylesheet.css"><COMMA><stylesheet href="stylesheet.css">
+How do you create a block of preformatted text in HTML?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+What tag is used to create a container for a group of form elements in HTML?<COMMA><fieldset><COMMA><form><COMMA><section><COMMA><div>
+How do you create a form with a telephone number input field in HTML?<COMMA><input type="tel"><COMMA><form><tel></tel></form><COMMA><input type="text" pattern="tel"><COMMA><tel-input><input></tel-input>
+What is the correct HTML tag for defining a bold text?<COMMA><b><COMMA><strong><COMMA><i><COMMA><em>
+What HTML element is used to include a section of content with a specific text shadow?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What HTML tag is used to define a list item within a definition list?<COMMA><dt><COMMA><li><COMMA><item><COMMA><dl>
+What HTML tag is used to define a section of content that includes a clickable link?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+What is the correct HTML tag for defining an emphasized text?<COMMA><em><COMMA><strong><COMMA><b><COMMA><i>
+How do you create a text field with a placeholder in HTML?<COMMA><input type="text" placeholder="Enter text"><COMMA><input type="text" value="Enter text"><COMMA><textfield placeholder="Enter text"><COMMA><input placeholder="Enter text">
+What HTML tag is used to create a section for including a form input field for selecting a file?<COMMA><input type="file"><COMMA><input type="text"><COMMA><input type="upload"><COMMA><field>
+How do you include a stylesheet in an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"></style><COMMA><script src="styles.css"></script><COMMA><import href="styles.css">
+How do you add a favicon to your HTML document?<COMMA><link rel="icon" href="favicon.ico"><COMMA><favicon src="favicon.ico"><COMMA><icon href="favicon.ico"><COMMA><link icon="favicon.ico">
+How do you create a form that allows users to upload a file in HTML?<COMMA><input type="file"><COMMA><upload><COMMA><file><COMMA><form enctype="multipart/form-data">
+How do you create a form field for entering an email address in HTML?<COMMA><input type="email"><COMMA><input type="text"><COMMA><input type="address"><COMMA><field>
+How do you create a section of content that includes an iframe in HTML?<COMMA><iframe src="url"></iframe><COMMA><embed src="url"></embed><COMMA><object data="url"></object><COMMA><media src="url"></media>
+What is the purpose of the <sub> tag in HTML?<COMMA>Defines subscript text<COMMA>Defines superscript text<COMMA>Defines bold text<COMMA>Defines italic text
+Which attribute is used to open a link in a new tab or window?<COMMA>target="_blank"<COMMA>newtab="_true"<COMMA>window="new"<COMMA>tab="_open"
+What HTML tag is used to define a section of content that is a group of related links?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><aside>
+What HTML tag is used to define a text area in a form?<COMMA><textarea><COMMA><input><COMMA><field><COMMA><form>
+How do you create a form input field for entering a telephone number in HTML?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><input type="phone"><COMMA><field>
+Which attribute is used to make a form field required?<COMMA>required<COMMA>mandatory<COMMA>necessary<COMMA>obligatory
+How do you create a section of content with a border in HTML?<COMMA>Using the border property<COMMA>Using the style attribute<COMMA>Using the border attribute<COMMA>Using the frame attribute
+How do you define a header in an HTML document?<COMMA><header><COMMA><hgroup><COMMA><head><COMMA><heading>
+How do you add an image to an HTML page?<COMMA><img src="image.jpg" alt="Description"><COMMA><picture src="image.jpg"><COMMA><photo src="image.jpg"><COMMA><image src="image.jpg">
+What HTML tag is used to create a section for including a form input field for entering a number?<COMMA><input type="number"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+What is the correct HTML element for inserting a line in the page?<COMMA><hr><COMMA><line><COMMA><br><COMMA><break>
+What HTML tag is used to define a clickable link that opens a new browser window?<COMMA><a target="_blank"><COMMA><a href="url"><COMMA><a target="_self"><COMMA><a>
+What HTML element is used to create a form input field for entering a password?<COMMA><input type="password"><COMMA><input type="text"><COMMA><input type="secret"><COMMA><field>
+What is the default HTML element used for creating a paragraph?<COMMA><p><COMMA><div><COMMA><span><COMMA><section>
+What HTML element is used to define the navigation section of a document?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+What HTML element is used to define a form input field for selecting a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+What HTML tag is used to include external CSS?<COMMA><link rel="stylesheet" href="style.css"><COMMA><style src="style.css"></style><COMMA><css src="style.css"></css><COMMA><import href="style.css">
+What HTML tag is used to include a video in a webpage?<COMMA><video><COMMA><movie><COMMA><film><COMMA><media>
+How do you specify the text displayed when an image cannot be loaded in HTML?<COMMA>Using the alt attribute<COMMA>Using the src attribute<COMMA>Using the title attribute<COMMA>Using the description attribute
+How do you create a section of content that represents a form input field for selecting a time?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you create an embedded video in HTML?<COMMA><video src="video.mp4" controls></video><COMMA><embed src="video.mp4"><COMMA><movie src="video.mp4"></movie><COMMA><film src="video.mp4"></film>
+What HTML element is used to create a section for including a block of text with a specific font size?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What HTML tag is used to include a link to an external stylesheet?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"></style><COMMA><script src="styles.css"></script><COMMA><import href="styles.css">
+How do you create a section of content with a specific font weight?<COMMA>Using the font-weight property<COMMA>Using the style attribute<COMMA>Using the weight attribute<COMMA>Using the font-style attribute
+What HTML tag is used to define a section of a webpage that can be toggled?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+How do you create a clickable button in HTML?<COMMA><button><COMMA><input type="button"><COMMA><a><COMMA><link>
+What HTML element is used for defining a form action URL?<COMMA>action<COMMA>url<COMMA>destination<COMMA>method
+Which HTML tag is used to define a table in HTML?<COMMA><table><COMMA><list><COMMA><form><COMMA><grid>
+What HTML tag is used to create a section for a block of text formatted as code?<COMMA><code><COMMA><pre><COMMA><text><COMMA><script>
+What HTML tag is used to create a section for a block of content with a specific text alignment?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What is the correct HTML tag for defining a list of options?<COMMA><select><COMMA><list><COMMA><menu><COMMA><dropdown>
+How do you create a form with multiple radio buttons in HTML?<COMMA><form><input type="radio" name="group"><input type="radio" name="group"></form><COMMA><form><radio name="group"></radio><radio name="group"></radio></form><COMMA><form><input type="radio" name="group"></form><COMMA><form><input type="radio"></form>
+Which HTML tag is used to define a group of related radio buttons?<COMMA><fieldset><COMMA><group><COMMA><div><COMMA><section>
+What HTML tag is used to create a table cell that spans multiple rows?<COMMA><td rowspan="2"><COMMA><th rowspan="2"><COMMA><tr rowspan="2"><COMMA><cell rowspan="2">
+How do you specify the style for a specific HTML element?<COMMA>Using the style attribute<COMMA>Using the class attribute<COMMA>Using the id attribute<COMMA>Using the css attribute
+What HTML element is used to create a form input field for entering a color?<COMMA><input type="color"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+How do you include an external video file in HTML?<COMMA><video src="video.mp4"></video><COMMA><source src="video.mp4"></source><COMMA><movie src="video.mp4"></movie><COMMA><video href="video.mp4"></video>
+How do you create a link to another webpage in HTML?<COMMA><a href="url">Link</a><COMMA><link href="url">Link</a><COMMA><a href="url" target="_blank">Link</a><COMMA><a src="url">Link</a>
+How do you specify a form's submission URL in HTML?<COMMA>Using the action attribute<COMMA>Using the method attribute<COMMA>Using the url attribute<COMMA>Using the target attribute
+How do you create a multi-line text field in HTML?<COMMA><textarea><COMMA><input type="text"><COMMA><textbox><COMMA><input type="textarea">
+How do you create a textarea with rows and columns in HTML?<COMMA><textarea rows="4" cols="50"></textarea><COMMA><input type="textarea" rows="4" cols="50"><COMMA><textarea size="4,50"></textarea><COMMA><textarea rows="4" cols="50">
+Which attribute is used to specify the source file for an <img> tag?<COMMA>src<COMMA>source<COMMA>file<COMMA>href
+What is the correct syntax for specifying a form's method in HTML?<COMMA>method attribute<COMMA>type attribute<COMMA>action attribute<COMMA>form-method attribute
+What is the purpose of the <label> tag in HTML?<COMMA>It associates a label with a form control<COMMA>It creates a header<COMMA>It defines an image<COMMA>It defines a table
+What tag is used to display preformatted text in HTML?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+Which HTML element is used to define a header section?<COMMA><header><COMMA><footer><COMMA><section><COMMA><div>
+What HTML tag is used to define a form input field for entering a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><field><COMMA><input type="datetime">
+How do you create a form with a text input and a button in HTML?<COMMA><form><input type="text"><button>Submit</button></form><COMMA><input type="text"><button>Submit</button><COMMA><form><textfield><button>Submit</button></form><COMMA><input type="text"><button type="submit">Submit</button>
+How do you create a form with multiple text input fields in HTML?<COMMA><form><input type="text"><input type="text"></form><COMMA><form><textarea></textarea><textarea></textarea></form><COMMA><form><input type="text"></form><COMMA><form><field></field><field></field></form>
+How do you create a section of content that is highlighted in HTML?<COMMA><mark><COMMA><highlight><COMMA><strong><COMMA><em>
+What HTML element is used to include an audio file?<COMMA><audio src="audio.mp3" controls></audio><COMMA><sound src="audio.mp3"><COMMA><music src="audio.mp3"></music><COMMA><audio-file src="audio.mp3"></audio-file>
+How do you create a hyperlink that opens a new email message in HTML?<COMMA><a href="mailto:email@example.com">Email</a><COMMA><a href="mailto:email@example.com">Send Email</a><COMMA><a href="email@example.com">Email</a><COMMA><a mailto="email@example.com">Email</a>
+What attribute is used to specify a link's destination in HTML?<COMMA>href<COMMA>src<COMMA>link<COMMA>url
+How do you create a section of content that is displayed as a block in HTML?<COMMA><div><COMMA><span><COMMA><section><COMMA><article>
+Which attribute is used to set the character encoding in an HTML document?<COMMA>charset<COMMA>encoding<COMMA>charcode<COMMA>chardata
+How do you create a numbered list in HTML?<COMMA><ol><COMMA><ul><COMMA><list><COMMA><numbered>
+What HTML tag is used to define a block-level section in a document?<COMMA><div><COMMA><span><COMMA><section><COMMA><header>
+What HTML tag is used to define a form field for entering a number?<COMMA><input type="number"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to create a section of preformatted text?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+How do you create a navigation menu in HTML?<COMMA><nav><ul><li></li></ul></nav><COMMA><menu><ul><li></li></ul></menu><COMMA><header><ul><li></li></ul></header><COMMA><links><ul><li></li></ul></links>
+How do you create a form with a color input field and a text input field in HTML?<COMMA><form><input type="color"><input type="text"></form><COMMA><form><color-picker><text-input></form><COMMA><input type="color"><input type="text"><COMMA><form><color><text></form>
+What is the correct HTML tag for defining a block of code?<COMMA><pre><code></code></pre><COMMA><code><COMMA><pre><COMMA><script>
+What HTML tag is used to define a form input field for entering a password?<COMMA><input type="password"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML element is used to include a section of content with a specific border radius?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What is the purpose of the <strong> tag in HTML?<COMMA>Defines strong importance<COMMA>Defines emphasized text<COMMA>Defines italic text<COMMA>Defines bold text
+What HTML tag is used to create a section for including a block of text with a specific text shadow?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What HTML tag is used to create a section for including a form input field for entering a time?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you include an external JavaScript file in HTML?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><script href="file.js"></script><COMMA><include src="file.js">
+What is the correct HTML tag for defining a small text?<COMMA><small><COMMA><big><COMMA><sub><COMMA><sup>
+How do you add a background image to an HTML element?<COMMA>Using the background-image property<COMMA>Using the img tag<COMMA>Using the image attribute<COMMA>Using the background attribute
+What is the correct tag for defining a section of content in HTML?<COMMA><section><COMMA><part><COMMA><group><COMMA><article>
+What HTML tag is used to create a list of items that can be selected from?<COMMA><select><COMMA><option><COMMA><menu><COMMA><group>
+How do you create a form input for entering a URL in HTML?<COMMA><input type="url"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What tag is used to include a sound file in an HTML document?<COMMA><audio><COMMA><sound><COMMA><media><COMMA><file>
+What HTML tag is used for the largest heading?<COMMA><h1><COMMA><h2><COMMA><h3><COMMA><header>
+How do you create a section of content with a specific border width?<COMMA>Using the border-width property<COMMA>Using the style attribute<COMMA>Using the border attribute<COMMA>Using the width attribute
+What HTML tag is used to create a form input field for entering a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+Which tag is used to define the navigation links in HTML?<COMMA><nav><COMMA><menu><COMMA><links><COMMA><ul>
+How do you create a section of content that includes embedded multimedia in HTML?<COMMA>Using <video> and <audio> tags<COMMA>Using <media> and <sound> tags<COMMA>Using <embed> and <object> tags<COMMA>Using <iframe> and <object> tags
+Which HTML tag is used to define a clickable link to another document?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+How do you include an external JavaScript file in an HTML document?<COMMA><script src="script.js"><COMMA><javascript src="script.js"><COMMA><js src="script.js"><COMMA><include src="script.js">
+How do you specify the text decoration of an HTML element?<COMMA>Using the text-decoration property<COMMA>Using the style attribute<COMMA>Using the decoration attribute<COMMA>Using the text-style attribute
+How do you define a table row in HTML?<COMMA><tr><COMMA><td><COMMA><th><COMMA><row>
+What is the tag used for defining a form in HTML?<COMMA><form><COMMA><input><COMMA><fieldset><COMMA><div>
+How do you add a placeholder text to an input field in HTML?<COMMA>Using the placeholder attribute<COMMA>Using the text attribute<COMMA>Using the hint attribute<COMMA>Using the label attribute
+What is the correct HTML tag to create a clickable link?<COMMA><a><COMMA><link><COMMA><button><COMMA><url>
+How do you specify a background color for an HTML element?<COMMA>Using the background-color property<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the bg-color attribute
+How do you create a form with a password input field and a file input field in HTML?<COMMA><form><input type="password"><input type="file"></form><COMMA><form><password-input><file-input></form><COMMA><input type="password"><input type="file"><COMMA><form><password><file></form>
+What HTML tag is used to create a section for a block of content with a specific margin?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What HTML tag is used to include an external JavaScript file in a webpage?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><link href="file.js"><COMMA><import src="file.js">
+What tag is used to create a submit button in HTML?<COMMA><input type="submit"><COMMA><button type="submit"><COMMA><submit><COMMA><button>
+How do you create a button that submits a form in HTML?<COMMA><button type="submit">Submit</button><COMMA><input type="submit" value="Submit"><COMMA><button>Submit</button></form><COMMA><form><input type="button" value="Submit"></form>
+How do you create a form with a range input field and a text input field in HTML?<COMMA><form><input type="range"><input type="text"></form><COMMA><form><range><text></form><COMMA><input type="range"><input type="text"><COMMA><form><range-input><text-input></form>
+How do you specify the text alignment of an HTML element?<COMMA>Using the text-align property<COMMA>Using the align attribute<COMMA>Using the style attribute<COMMA>Using the align property
+What HTML tag is used to define a form input field for selecting a multiple-choice option?<COMMA><input type="checkbox"><COMMA><input type="radio"><COMMA><input type="select"><COMMA><option>
+What is the correct syntax for including a style sheet in HTML?<COMMA><link rel="stylesheet" href="style.css"><COMMA><style src="style.css"><COMMA><css href="style.css"><COMMA><stylesheet href="style.css">
+How do you include a background color in an HTML element?<COMMA>style="background-color: color"<COMMA>background attribute<COMMA>color attribute<COMMA>background-color attribute
+What HTML tag is used to create a section for including a form input field for selecting a color?<COMMA><input type="color"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+How do you create a list item in a definition list in HTML?<COMMA><dt>Term</dt><dd>Description</dd><COMMA><term>Term</term><description>Description</description><COMMA><item>Term</item><definition>Description</definition><COMMA><description>Term</description><definition>Definition</definition>
+How do you create a form input field that allows for file uploads?<COMMA><input type="file"><COMMA><input type="upload"><COMMA><input type="document"><COMMA><upload>
+What HTML tag is used to create a section for including a form input field for selecting a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you create a hyperlink with an email address in HTML?<COMMA><a href="mailto:email@example.com">Email</a><COMMA><email href="mailto:email@example.com">Email</email><COMMA><link href="mailto:email@example.com">Email</link><COMMA><a href="email@example.com">Email</a>
+How do you add a style to an HTML element?<COMMA>style attribute<COMMA>class attribute<COMMA>css attribute<COMMA>font attribute
+How do you create a form with a text area for multiline input in HTML?<COMMA><textarea></textarea><COMMA><input type="text"><COMMA><field></field><COMMA><text></text>
+What HTML tag is used to define a section of content that is visually distinct?<COMMA><aside><COMMA><div><COMMA><section><COMMA><article>
+How do you create a section of content with a specific text decoration in HTML?<COMMA>Using the text-decoration property<COMMA>Using the style attribute<COMMA>Using the decoration attribute<COMMA>Using the text-style attribute
+How do you create a form field for entering a URL in HTML?<COMMA><input type="url"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+Which tag is used to include a navigation menu in HTML?<COMMA><nav><COMMA><menu><COMMA><link><COMMA><section>
+What HTML tag is used to create a section for including a block of text with a specific padding?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you insert a comment in an HTML document?<COMMA><!-- comment --><COMMA><!-- comment><COMMA><comment><!-- comment --><COMMA><!-- comment -->
+What HTML tag is used to define a section of content that includes a table with borders?<COMMA><table><COMMA><div><COMMA><section><COMMA><article>
+How do you include a clickable image link in an HTML document?<COMMA><a href="url"><img src="image.jpg"></a><COMMA><link href="url"><img src="image.jpg"></link><COMMA><a src="image.jpg" href="url"></a><COMMA><img src="image.jpg" link="url">
+How do you create a form field for entering a number range in HTML?<COMMA><input type="range"><COMMA><input type="number"><COMMA><input type="text"><COMMA><field>
+Which HTML element is used to display preformatted text?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+How do you create a form with a password input field in HTML?<COMMA><input type="password"><COMMA><input type="text"><COMMA><input type="secret"><COMMA><field>
+What is the correct HTML tag for defining a definition list?<COMMA><dl><COMMA><ul><COMMA><ol><COMMA><list>
+What HTML element is used to create a navigation link group?<COMMA><nav><COMMA><section><COMMA><footer><COMMA><aside>
+What is the purpose of the <object> tag in HTML?<COMMA>Defines a container for external resources<COMMA>Defines an image<COMMA>Defines a script<COMMA>Defines a style
+How do you create a section of content with a specific text shadow?<COMMA>Using the text-shadow property<COMMA>Using the shadow attribute<COMMA>Using the style attribute<COMMA>Using the text-style attribute
+What HTML tag is used to create a container for other elements with a flexible layout?<COMMA><div><COMMA><span><COMMA><section><COMMA><article>
+How do you create a form with a text area in HTML?<COMMA><form><textarea></textarea></form><COMMA><form><text></form><COMMA><form><field></form><COMMA><form><input type="textarea"></form>
+What HTML tag is used to create a section for a block of content with a specific background color?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What does the <div> tag do in HTML?<COMMA>Defines a block-level section<COMMA>Creates a hyperlink<COMMA>Inserts an image<COMMA>Defines an inline element
+What is the purpose of the <title> tag in HTML?<COMMA>Defines the title of the document<COMMA>Defines a heading<COMMA>Defines a footer<COMMA>Defines a section
+What HTML element is used to create a form input field for entering a range of numbers?<COMMA><input type="range"><COMMA><input type="number"><COMMA><input type="text"><COMMA><field>
+What HTML tag is used for defining a container for a group of related form elements?<COMMA><fieldset><COMMA><group><COMMA><div><COMMA><section>
+What is the purpose of the <button> tag in HTML?<COMMA>Defines a clickable button<COMMA>Defines a text input field<COMMA>Defines a checkbox<COMMA>Defines a dropdown
+Which HTML tag is used to define a list item in a numbered list?<COMMA><li><COMMA><ol><COMMA><ul><COMMA><list>
+What HTML tag is used to create a hyperlink that opens an email client?<COMMA><a href="mailto:email@example.com">Email</a><COMMA><a href="email@example.com">Email</a><COMMA><a mailto="email@example.com">Email</a><COMMA><a href="email@example.com" target="_blank">Email</a>
+What HTML tag is used to define a section of content that represents a group of related elements within a form?<COMMA><fieldset><COMMA><form><COMMA><section><COMMA><div>
+What is the purpose of the <details> tag in HTML?<COMMA>Defines a disclosure widget from which the user can obtain additional information or controls<COMMA>Creates a section<COMMA>Defines a summary<COMMA>Represents a dialog
+How do you add a link to an external stylesheet in HTML?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><import href="styles.css">
+What HTML tag is used to define a list item in an ordered or unordered list?<COMMA><li><COMMA><item><COMMA><list><COMMA><option>
+How do you create a section of content that represents a form input field for entering a password?<COMMA><input type="password"><COMMA><input type="text"><COMMA><input type="field"><COMMA><password>
+How do you add a title to an HTML document?<COMMA><title>Title</title><COMMA><header>Title</header><COMMA><name>Title</name><COMMA><head>Title</head>
+How do you create a section of content with a specific padding?<COMMA>Using the padding property<COMMA>Using the style attribute<COMMA>Using the margin attribute<COMMA>Using the space attribute
+What HTML tag is used to define the title of a web page?<COMMA><title><COMMA><header><COMMA><name><COMMA><head>
+How do you create a section of content with a specific border color in HTML?<COMMA>Using the border-color property<COMMA>Using the style attribute<COMMA>Using the border attribute<COMMA>Using the outline attribute
+How can you make a text bold in HTML?<COMMA><b><COMMA><bold><COMMA><stronger><COMMA><thick>
+How do you create a section of content with a specific text color in HTML?<COMMA>Using the color property<COMMA>Using the style attribute<COMMA>Using the text-color attribute<COMMA>Using the font-color attribute
+How do you create a link that opens in a new tab in HTML?<COMMA><a href="url" target="_blank">Link</a><COMMA><a href="url" target="_self">Link</a><COMMA><a href="url" target="_parent">Link</a><COMMA><a href="url" target="_top">Link</a>
+What is the correct HTML element for emphasizing text?<COMMA><em><COMMA><strong><COMMA><b><COMMA><highlight>
+How do you create a section of content with a specific text alignment in HTML?<COMMA>Using the text-align property<COMMA>Using the style attribute<COMMA>Using the alignment attribute<COMMA>Using the text-position attribute
+Which HTML element is used to create a line break?<COMMA><br><COMMA><lb><COMMA><break><COMMA><ln>
+How do you create a dropdown list in HTML?<COMMA><select><option></select><COMMA><dropdown><option></dropdown><COMMA><list><item></list><COMMA><menu><option></menu>
+Which attribute is used to define the source URL of an image in HTML?<COMMA>src<COMMA>link<COMMA>source<COMMA>url
+How do you group inline elements together in HTML?<COMMA><span><COMMA><div><COMMA><section><COMMA><article>
+What HTML tag is used to create a section for including a block of text with a specific font family?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you create a form with a number input field and a range input field in HTML?<COMMA><form><input type="number"><input type="range"></form><COMMA><form><input type="text" pattern="number"><input type="text" pattern="range"></form><COMMA><input type="number"><input type="range"><COMMA><form><number><range></range></number></form>
+How do you define a container for HTML content?<COMMA><div><COMMA><section><COMMA><article><COMMA><container>
+What HTML element is used to define a form input field for entering a number range?<COMMA><input type="range"><COMMA><input type="text"><COMMA><input type="number"><COMMA><field>
+What HTML tag is used to define a section of content that includes a clickable image?<COMMA><a><COMMA><img><COMMA><figure><COMMA><button>
+Which HTML element is used for inserting an image?<COMMA><img><COMMA><src><COMMA><picture><COMMA><image>
+What is the correct HTML tag for defining an inline element?<COMMA><span><COMMA><div><COMMA><section><COMMA><block>
+Which HTML tag is used to define the main content of a page?<COMMA><main><COMMA><section><COMMA><body><COMMA><article>
+What HTML element is used to create a block-level section with a specific width?<COMMA><div><COMMA><span><COMMA><p><COMMA><header>
+What is the correct HTML tag for defining a group of related form controls?<COMMA><fieldset><COMMA><form><COMMA><section><COMMA><group>
+How do you group related options in a drop-down list in HTML?<COMMA><optgroup><COMMA><option-group><COMMA><fieldset><COMMA><group>
+How do you create a form with a date input field in HTML?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you create a hyperlink that opens in the same frame in HTML?<COMMA><a href="url">Link</a><COMMA><a target="_self" href="url">Link</a><COMMA><a href="url" target="current">Link</a><COMMA><a href="url" sameframe>Link</a>
+How do you create a section of content with a specific font size in HTML?<COMMA>Using the font-size property<COMMA>Using the style attribute<COMMA>Using the size attribute<COMMA>Using the text-size attribute
+What HTML tag is used to define the main content of a document?<COMMA><main><COMMA><section><COMMA><article><COMMA><body>
+What HTML element defines a section in a document?<COMMA><section><COMMA><div><COMMA><article><COMMA><part>
+How do you create a form with a text input field in HTML?<COMMA><form><input type="text"></form><COMMA><form><textarea></textarea></form><COMMA><form><input type="text"></form><COMMA><form><field></field></form>
+How do you create a form with a number input field and a date input field in HTML?<COMMA><form><input type="number"><input type="date"></form><COMMA><form><number><date></form><COMMA><input type="number"><input type="date"><COMMA><form><number-input><date-input></form>
+How do you create a hyperlink that does not display underlined text in HTML?<COMMA>Using the text-decoration property<COMMA>Using the style attribute<COMMA>Using the no-underline attribute<COMMA>Using the link-style attribute
+How do you specify the padding of an HTML element?<COMMA>Using the padding property<COMMA>Using the style attribute<COMMA>Using the padding-left, padding-right, padding-top, and padding-bottom properties<COMMA>Using the space attribute
+What HTML element is used to create a section for including a form input field for selecting a color?<COMMA><input type="color"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+What is the correct HTML element for the largest heading?<COMMA><h1><COMMA><h6><COMMA><header><COMMA><head>
+Which HTML tag is used to define a form input area?<COMMA><textarea><COMMA><input><COMMA><field><COMMA><form>
+How do you specify the spacing between lines of text in HTML?<COMMA>Using the line-height property<COMMA>Using the style attribute<COMMA>Using the spacing attribute<COMMA>Using the text-space attribute
+What HTML tag is used to define a form input field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+Which tag is used to create a table row in HTML?<COMMA><tr><COMMA><td><COMMA><th><COMMA><row>
+How do you create a form with multiple input fields in HTML?<COMMA>Using multiple <input> elements within a <form><COMMA>Using a single <input> element with multiple types<COMMA>Using <textarea> elements<COMMA>Using <select> elements
+How do you create a checkbox that is not selected by default in HTML?<COMMA><input type="checkbox"><COMMA><checkbox><COMMA><input type="check"><COMMA><input checkbox="false">
+What HTML tag is used to create a form field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you create a form with a dropdown list in HTML?<COMMA><form><select><option></option></select></form><COMMA><form><input type="list"></form><COMMA><form><field></field></form><COMMA><form><textarea></textarea></form>
+What tag is used to define an HTML form?<COMMA><form><COMMA><input><COMMA><button><COMMA><fieldset>
+How do you specify that an input field is disabled in HTML?<COMMA>disabled<COMMA>readonly<COMMA>locked<COMMA>off
+What HTML tag is used to include a block of text with a specific font weight?<COMMA><div><COMMA><span><COMMA><p><COMMA><section>
+How do you create a form that submits data to a server using POST method in HTML?<COMMA><form method="post" action="server.php"><COMMA><form action="server.php"><COMMA><form method="get" action="server.php"><COMMA><data action="server.php">
+How do you add an external JavaScript file in HTML?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><include src="file.js"></include><COMMA><script href="file.js"></script>
+How do you create a definition list item in HTML?<COMMA><dt></dt><dd></dd><COMMA><definition></definition><COMMA><item></item><COMMA><description></description>
+What HTML element is used to define a container for a group of related elements?<COMMA><section><COMMA><div><COMMA><group><COMMA><container>
+What is the purpose of the <meta name="viewport"> tag in HTML?<COMMA>To control the layout on mobile browsers<COMMA>To define the document title<COMMA>To specify the page description<COMMA>To include metadata
+How do you create a submit button in HTML?<COMMA><button type="submit">Submit</button><COMMA><input type="submit" value="Submit"><COMMA><button submit="true">Submit</button><COMMA><form button="submit">Submit</form>
+What HTML tag is used to include a CSS stylesheet in an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style href="styles.css"></style><COMMA><script src="styles.css"></script><COMMA><import href="styles.css">
+Which HTML element is used to define a form input field?<COMMA><input><COMMA><form><COMMA><button><COMMA><field>
+What HTML tag is used to create a list of items with bullets?<COMMA><ul><COMMA><ol><COMMA><dl><COMMA><list>
+What attribute is used to specify the source of an image in HTML?<COMMA>src<COMMA>alt<COMMA>href<COMMA>url
+What HTML tag is used to define a block of text that is bolded?<COMMA><strong><COMMA><bold><COMMA><b><COMMA><text>
+Which tag is used to define a block of code that is formatted with indentation in HTML?<COMMA><pre><COMMA><code><COMMA><script><COMMA><block>
+What HTML tag is used to define a definition list?<COMMA><dl><COMMA><list><COMMA><def><COMMA><description>
+What is the correct HTML tag for defining a hyperlink?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+How do you specify a form action in HTML?<COMMA>action attribute<COMMA>method attribute<COMMA>submit attribute<COMMA>form-action attribute
+Which HTML tag is used to define a container for a group of related items?<COMMA><div><COMMA><section><COMMA><group><COMMA><container>
+What HTML tag is used to create a form input field for entering a range of numbers?<COMMA><input type="range"><COMMA><input type="number"><COMMA><input type="text"><COMMA><field>
+How do you create a form with a date-time input field in HTML?<COMMA><input type="datetime-local"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you create a hidden input field in an HTML form?<COMMA><input type="hidden"><COMMA><input type="hidden" value="value"><COMMA><hidden field="value"><COMMA><input hidden="value">
+What HTML tag is used to define a list item in an ordered list?<COMMA><li><COMMA><ol><COMMA><ul><COMMA><item>
+What HTML tag is used to define a form field for entering a range of numbers?<COMMA><input type="range"><COMMA><input type="number"><COMMA><input type="text"><COMMA><field>
+What HTML element is used for defining a menu in a webpage?<COMMA><menu><COMMA><nav><COMMA><list><COMMA><section>
+How do you add an external CSS stylesheet to an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><stylesheet href="styles.css">
+How do you create a form with a number input field and a URL input field in HTML?<COMMA><form><input type="number"><input type="url"></form><COMMA><form><number><url></form><COMMA><input type="number"><input type="url"><COMMA><form><number-input><url-input></form>
+What HTML element is used to define a form button?<COMMA><button><COMMA><input><COMMA><a><COMMA><submit>
+Which tag is used to define a block of navigation links?<COMMA><nav><COMMA><menu><COMMA><ul><COMMA><link>
+How do you create a link that opens in a new tab or window in HTML?<COMMA><a target="_blank" href="url">Link</a><COMMA><a href="url" target="new">Link</a><COMMA><a href="url" open="new">Link</a><COMMA><a href="url" newtab>Link</a>
+What HTML element is used to include an audio control in an HTML document?<COMMA><audio controls><COMMA><sound controls><COMMA><media controls><COMMA><file controls>
+How do you create a table row in HTML?<COMMA><tr><COMMA><row><COMMA><table-row><COMMA><td>
+What HTML tag is used to define a section of content that can be independently scrolled?<COMMA><div><COMMA><section><COMMA><article><COMMA><scroll>
+How do you specify an HTML document's language?<COMMA>lang attribute in <html> tag<COMMA>language attribute in <html> tag<COMMA>locale attribute in <html> tag<COMMA>code attribute in <html> tag
+How do you create a form that allows users to select multiple options?<COMMA><select multiple><COMMA><input type="multiple"><COMMA><select multiple="true"><COMMA><field multiple>
+Which attribute is used to specify a tooltip text in HTML?<COMMA>title<COMMA>tooltip<COMMA>alt<COMMA>info
+How do you create a form with a file upload input in HTML?<COMMA><input type="file"><COMMA><upload><COMMA><file><COMMA><form enctype="multipart/form-data">
+What HTML tag is used to create a form field for entering a number?<COMMA><input type="number"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you include a comment in HTML?<COMMA><!-- comment --><COMMA>// comment<COMMA># comment<COMMA>' comment
+What HTML tag is used to define the content that should be displayed when an image cannot be loaded?<COMMA>alt<COMMA>src<COMMA>title<COMMA>description
+How do you specify inline CSS in an HTML document?<COMMA><style><COMMA><link><COMMA>Within a tag’s style attribute<COMMA><script>
+How do you create a hidden input field in HTML?<COMMA><input type="hidden"><COMMA><input type="hiddenfield"><COMMA><input type="secret"><COMMA><input type="private">
+What is the purpose of the <figcaption> tag in HTML?<COMMA>Defines a caption for a <figure> element<COMMA>Creates a header<COMMA>Defines a title<COMMA>Inserts a caption
+How do you specify the height and width of an image in HTML?<COMMA>Using the height and width attributes<COMMA>Using the style attribute<COMMA>Using the size attribute<COMMA>Using the dimension attribute
+What is the correct HTML tag for defining a footer section?<COMMA><footer><COMMA><bottom><COMMA><end><COMMA><foot>
+How do you create a section in an HTML document that can be independently scrolled?<COMMA><div><COMMA><scroll><COMMA><section><COMMA><article>
+Which HTML tag is used to define a section in a document?<COMMA><section><COMMA><div><COMMA><group><COMMA><header>
+What is the correct HTML element for inserting a line break?<COMMA><br><COMMA><break><COMMA><lb><COMMA><line>
+How do you create a fieldset in HTML?<COMMA><fieldset><COMMA><form><COMMA><group><COMMA><box>
+What HTML tag is used to define a form field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to define a section of content that represents a form input field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><input type="field"><COMMA><textarea>
+Which attribute is used to specify that an input field must be filled out?<COMMA>required<COMMA>mandatory<COMMA>needed<COMMA>fillout
+How do you specify the font size of text in HTML?<COMMA>Using the font-size property<COMMA>Using the style attribute<COMMA>Using the text-size property<COMMA>Using the size attribute
+Which HTML tag is used to create a section that can be expanded or collapsed?<COMMA><details><COMMA><summary><COMMA><toggle><COMMA><expand>
+What tag is used to define the main content of a document in HTML?<COMMA><main><COMMA><section><COMMA><article><COMMA><body>
+How do you create a section of content that includes a clickable link to a file in HTML?<COMMA><a href="file.txt"><COMMA><link href="file.txt"></link><COMMA><url href="file.txt"></url><COMMA><script src="file.txt"></script>
+What is the correct HTML tag for defining a description list?<COMMA><dl><dt><dd></dl><COMMA><list><item><description></list><COMMA><definition><term><description></definition><COMMA><description><term></description>
+What HTML tag is used to define a section of content that is a group of related content?<COMMA><article><COMMA><section><COMMA><aside><COMMA><div>
+What HTML tag is used to create a hyperlink to a specific section within the same page?<COMMA><a href="#section">Link</a><COMMA><link href="#section">Link</a><COMMA><a href="section">Link</a><COMMA><a target="#section">Link</a>
+Which HTML tag is used to define a link to an external stylesheet?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><import href="styles.css">
+What HTML tag is used to define a block of preformatted text?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+How do you create a section of text that is italicized in HTML?<COMMA><i><COMMA><italic><COMMA><em><COMMA><text>
+How do you create a table cell in HTML?<COMMA><td><COMMA><th><COMMA><tr><COMMA><cell>
+What HTML tag is used for creating a description list?<COMMA><dl><COMMA><ul><COMMA><ol><COMMA><list>
+How do you create a section of content with a specific text transformation in HTML?<COMMA>Using the text-transform property<COMMA>Using the style attribute<COMMA>Using the transform attribute<COMMA>Using the text-style attribute
+How can you create a checkbox in HTML?<COMMA><input type="checkbox"><COMMA><checkbox><COMMA><input type="box"><COMMA><input type="check">
+What HTML tag is used to create a form input field for entering a search query?<COMMA><input type="search"><COMMA><input type="text"><COMMA><field><COMMA><search>
+What HTML tag is used to create a table footer?<COMMA><tfoot><COMMA><thead><COMMA><tbody><COMMA><footer>
+What HTML tag is used to define a form input field for entering a search query?<COMMA><input type="search"><COMMA><input type="text"><COMMA><field><COMMA><search>
+How do you define a checkbox input in HTML?<COMMA><input type="checkbox"><COMMA><input type="check"><COMMA><input type="box"><COMMA><input type="option">
+What HTML element is used to create a horizontal rule?<COMMA><hr><COMMA><line><COMMA><rule><COMMA><separator>
+What HTML tag is used to include a table cell header in an HTML document?<COMMA><th><COMMA><td><COMMA><tr><COMMA><cell>
+What HTML tag is used to include an external stylesheet in an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style href="styles.css"></style><COMMA><script src="styles.css"></script><COMMA><import href="styles.css">
+How do you create an input field for entering a password in HTML?<COMMA><input type="password"><COMMA><input type="text"><COMMA><textarea><COMMA><input type="secret">
+How do you specify the size of an HTML element?<COMMA>Using the style attribute<COMMA>Using the size attribute<COMMA>Using the dimension attribute<COMMA>Using the width and height attributes
+What is the correct HTML element to create a navigation menu?<COMMA><nav><COMMA><menu><COMMA><ul><COMMA><ol>
+What tag is used to create a form label in HTML?<COMMA><label><COMMA><input><COMMA><field><COMMA><button>
+How do you create a form with a select dropdown in HTML?<COMMA><select><option></option></select><COMMA><dropdown><option></dropdown><COMMA><form><select><option></select></form><COMMA><list><option></option></list>
+What HTML tag is used to create a section for including a form input field for entering a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you specify the target for a link in HTML?<COMMA>Using the target attribute<COMMA>Using the href attribute<COMMA>Using the link attribute<COMMA>Using the url attribute
+How do you specify the width and height of an image in HTML?<COMMA>width and height attributes<COMMA>style attribute<COMMA>size attribute<COMMA>dimension attribute
+What is the purpose of the <b> tag in HTML?<COMMA>Defines bold text<COMMA>Defines emphasized text<COMMA>Defines strong text<COMMA>Defines italic text
+What HTML element is used to include a JavaScript file in an HTML document?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><link href="file.js"><COMMA><import src="file.js">
+What is the correct way to create an email link in HTML?<COMMA><a href="mailto:example@example.com"><COMMA><a email="example@example.com"><COMMA><mail href="example@example.com"><COMMA><email link="example@example.com">
+How do you include a CSS file in an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css src="styles.css"><COMMA><import src="styles.css">
+What HTML tag is used to define a clickable button that performs a JavaScript action?<COMMA><button onclick="function()">Click</button><COMMA><input type="button" onclick="function()" value="Click"><COMMA><a href="javascript:function()">Click</a><COMMA><button type="button">Click</button>
+How do you create a hyperlink that directs to a specific section within a page?<COMMA><a href="#section">Link</a><COMMA><link href="#section">Link</a><COMMA><a href="section">Link</a><COMMA><a target="#section">Link</a>
+How do you create a section of content that is italicized in HTML?<COMMA><i><COMMA><italic><COMMA><em><COMMA><text>
+How do you create a text input field for entering a number in HTML?<COMMA><input type="number"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+Which attribute is used to specify the destination of a hyperlink?<COMMA>href<COMMA>link<COMMA>url<COMMA>target
+What is the purpose of the <kbd> tag in HTML?<COMMA>Represents user input<COMMA>Defines a keyboard<COMMA>Creates a button<COMMA>Defines a form
+What HTML tag is used to create a table cell?<COMMA><td><COMMA><th><COMMA><tr><COMMA><cell>
+How do you include an external font in an HTML document?<COMMA><link rel="stylesheet" href="font.css"><COMMA><style src="font.css"></style><COMMA><script src="font.css"></script><COMMA><import href="font.css">
+How do you add a custom style to an HTML element?<COMMA>Using the style attribute<COMMA>Using the class attribute<COMMA>Using the id attribute<COMMA>Using an external stylesheet
+How do you create a clickable link in HTML?<COMMA><a href="url">Link</a><COMMA><link href="url">Link</link><COMMA><a href="url">Link</a><COMMA><page href="url">Link</page>
+What HTML tag is used to create a form input field for entering a password?<COMMA><input type="password"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to define a section that can be independently scrolled?<COMMA><div><COMMA><section><COMMA><article><COMMA><scroll>
+What HTML element is used to create a list item in an unordered list?<COMMA><li><COMMA><ul><COMMA><ol><COMMA><item>
+How do you create a form input field for entering a number in HTML?<COMMA><input type="number"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What is the purpose of the <iframe> tag in HTML?<COMMA>To embed another document within the current document<COMMA>To create a frame<COMMA>To include a video<COMMA>To insert a map
+What is the correct HTML tag for defining a block of code that is displayed with syntax highlighting?<COMMA><code><COMMA><pre><COMMA><script><COMMA><highlight>
+How do you create a horizontal line in HTML?<COMMA><hr><COMMA><line><COMMA><break><COMMA><divider>
+How do you specify a form submission method in HTML?<COMMA>Using the method attribute<COMMA>Using the type attribute<COMMA>Using the action attribute<COMMA>Using the submit attribute
+How do you create a section of content that represents a group of related elements within a form in HTML?<COMMA><fieldset><COMMA><form><COMMA><section><COMMA><div>
+How do you specify the font family of an HTML element?<COMMA>Using the font-family property<COMMA>Using the style attribute<COMMA>Using the family attribute<COMMA>Using the text-family attribute
+What does the <caption> tag in HTML do?<COMMA>Defines a caption for a table<COMMA>Creates a header<COMMA>Inserts a figure<COMMA>Defines a title
+How do you create a form with a number input field and a password input field in HTML?<COMMA><form><input type="number"><input type="password"></form><COMMA><form><number><password></form><COMMA><input type="number"><input type="password"><COMMA><form><number-input><password-input></form>
+What HTML tag is used to define a form input for entering a time?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+What HTML element is used to create a form input field for entering a number?<COMMA><input type="number"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+How do you create a form input for selecting a date in HTML?<COMMA><input type="date"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you specify a default selected option in a drop-down list in HTML?<COMMA><option selected><COMMA><default option><COMMA><option default><COMMA><select default>
+How do you create a hyperlink to an email address in HTML?<COMMA><a href="mailto:email@example.com">Email</a><COMMA><email href="email@example.com">Email</a><COMMA><link href="mailto:email@example.com">Email</link><COMMA><a href="email@example.com">Email</a>
+What HTML tag is used to create a form input field for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><input type="phone"><COMMA><field>
+How do you add a border to an HTML image?<COMMA>Using the border attribute<COMMA>Using the style attribute<COMMA>Using the border property<COMMA>Using the img-border attribute
+How do you create a section of content with a specific font style in HTML?<COMMA>Using the font-style property<COMMA>Using the style attribute<COMMA>Using the text-style property<COMMA>Using the font property
+How do you create a form with a file upload input?<COMMA><input type="file"><COMMA><upload><COMMA><file><COMMA><form enctype="multipart/form-data">
+How do you create a form input field that allows users to enter a number range?<COMMA><input type="range"><COMMA><input type="text"><COMMA><input type="number"><COMMA><field>
+What HTML element is used to define a block of code?<COMMA><pre><COMMA><code><COMMA><block><COMMA><script>
+What HTML tag is used to create a container for other HTML elements?<COMMA><div><COMMA><span><COMMA><section><COMMA><article>
+What HTML element is used to define a form input field that allows users to select a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you specify that an input field must be filled out in HTML?<COMMA>required<COMMA>mandatory<COMMA>fillout<COMMA>needed
+Which tag is used to define a section of a document that can be toggled on and off?<COMMA><details><COMMA><toggle><COMMA><section><COMMA><summary>
+What is the purpose of the <progress> tag in HTML?<COMMA>Represents the completion progress of a task<COMMA>Creates a progress bar<COMMA>Defines a timeline<COMMA>Indicates time passed
+What HTML element is used to create a section for including a form input field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><input type="web"><COMMA><field>
+What HTML tag is used to define a section of content that represents a group of related form elements?<COMMA><fieldset><COMMA><form><COMMA><section><COMMA><div>
+What is the default display property of <div> in HTML?<COMMA>block<COMMA>inline<COMMA>none<COMMA>flex
+What HTML tag is used to create a section for a block of content with a specific font size?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What is the purpose of the <a> tag in HTML?<COMMA>Defines a hyperlink<COMMA>Defines a section of content<COMMA>Defines a form<COMMA>Defines an image
+How do you create a form field for entering a date in HTML?<COMMA><input type="date"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you include SVG (Scalable Vector Graphics) in HTML?<COMMA><svg><COMMA><vector><COMMA><image src="svg"><COMMA><graphic>
+Which HTML tag is used to display a block of code?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+What HTML tag is used to create a section of text that is emphasized?<COMMA><em><COMMA><italic><COMMA><strong><COMMA><highlight>
+What is the purpose of the <code> tag in HTML?<COMMA>Displays a block of code<COMMA>Creates a script block<COMMA>Defines inline CSS<COMMA>Defines a code editor
+Which HTML attribute specifies the relationship between the current document and a linked resource?<COMMA>rel<COMMA>link<COMMA>target<COMMA>src
+What attribute is used to specify the URL of a linked document in an <a> tag?<COMMA>href<COMMA>link<COMMA>url<COMMA>source
+How do you include a comment in an HTML document?<COMMA><!-- comment --><COMMA><!-- comment><COMMA><comment><!-- comment --><COMMA><!-- comment -->
+What HTML tag is used to create a section for a block of content with a specific border radius?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What is the purpose of the <datalist> tag in HTML?<COMMA>Defines a list of options for <input> elements<COMMA>Defines a dropdown list<COMMA>Defines a list<COMMA>Defines a menu
+How do you create a list of items in HTML?<COMMA><ul><COMMA><ol><COMMA><list><COMMA><menu>
+Which attribute is used to specify the URL in an <img> tag?<COMMA>src<COMMA>href<COMMA>alt<COMMA>link
+What HTML tag is used to create a section for including a form input field for entering a file?<COMMA><input type="file"><COMMA><input type="text"><COMMA><input type="upload"><COMMA><field>
+What HTML tag is used to include a block of content with a specific background image?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you include a favicon in an HTML document?<COMMA><link rel="icon" href="favicon.ico"><COMMA><favicon src="favicon.ico"><COMMA><icon href="favicon.ico"><COMMA><link icon="favicon.ico">
+How do you define a table header in HTML?<COMMA><th><COMMA><tr><COMMA><td><COMMA><thead>
+What HTML tag is used to define a paragraph?<COMMA><p><COMMA><paragraph><COMMA><text><COMMA><div>
+Which HTML tag is used to create a hyperlink?<COMMA><a><COMMA><link><COMMA><hyperlink><COMMA><anchor>
+What HTML tag is used to create a section for including an image with a caption?<COMMA><figure><COMMA><caption><COMMA><image><COMMA><figcaption>
+Which tag is used to define a section in an HTML document?<COMMA><section><COMMA><div><COMMA><span><COMMA><part>
+How do you create a form with a multiple selection dropdown in HTML?<COMMA><select multiple><option></option></select><COMMA><form><multiple-select></multiple-select></form><COMMA><select><option></option></select><COMMA><form><dropdown multiple></dropdown></form>
+How do you add a border to an HTML table?<COMMA>Using the border attribute<COMMA>Using the style attribute<COMMA>Using the border property<COMMA>Using the frame attribute
+What is the correct HTML tag for defining a section of content in a document?<COMMA><section><COMMA><header><COMMA><footer><COMMA><aside>
+How do you create a form with a password field in HTML?<COMMA><input type="password"><COMMA><input type="text" type="password"><COMMA><password><COMMA><input field="password">
+What is the correct tag for defining a table row in HTML?<COMMA><tr><COMMA><td><COMMA><th><COMMA><row>
+What does the <time> tag do in HTML?<COMMA>Represents a specific time or date<COMMA>Defines an interval<COMMA>Creates a timer<COMMA>Represents a period
+What HTML tag is used to define a form input for entering a month?<COMMA><input type="month"><COMMA><input type="text"><COMMA><input type="date"><COMMA><field>
+How do you create a section of content with a specific border style in HTML?<COMMA>Using the border property<COMMA>Using the style attribute<COMMA>Using the border-style attribute<COMMA>Using the frame attribute
+How do you create a form with a date picker in HTML?<COMMA><input type="date"><COMMA><form><date-picker></date-picker></form><COMMA><input type="text" pattern="date"><COMMA><date><input></date>
+What HTML tag is used to include an external CSS file?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css src="styles.css"><COMMA><import src="styles.css">
+What HTML tag is used to define an HTML document?<COMMA><!DOCTYPE html><COMMA><html><COMMA><head><COMMA><body>
+What HTML tag is used to define a section of content that includes an embedded audio player?<COMMA><audio><COMMA><video><COMMA><embed><COMMA><object>
+Which tag is used to create a section of a webpage that can be expanded or collapsed?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+How do you create a form in HTML that sends data to a server?<COMMA><form action="server.php"><COMMA><data send="server.php"><COMMA><submit form="server.php"><COMMA><send action="server.php">
+How do you specify the default value of an HTML input element?<COMMA>Using the value attribute<COMMA>Using the default attribute<COMMA>Using the init attribute<COMMA>Using the initial attribute
+What tag is used to define a clickable image link in HTML?<COMMA><a href="url"><img src="image.jpg"></a><COMMA><img href="url"><COMMA><a src="image.jpg" href="url"></a><COMMA><link href="url" src="image.jpg">
+How do you specify the text transformation of an HTML element?<COMMA>Using the text-transform property<COMMA>Using the style attribute<COMMA>Using the transform property<COMMA>Using the text-style property
+Which HTML tag is used to define a list item?<COMMA><li><COMMA><item><COMMA><list><COMMA><li-item>
+What HTML tag is used to create a link to another webpage?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+How do you specify the type of an input field in HTML?<COMMA>Using the type attribute<COMMA>Using the field attribute<COMMA>Using the form attribute<COMMA>Using the input attribute
+What is the correct HTML tag for defining a list of options in a form?<COMMA><select><option></select><COMMA><options><option></options><COMMA><list><item></list><COMMA><menu><item></menu>
+What HTML tag is used to define a section of content that includes a caption for an image?<COMMA><figure><img src="image.jpg"><figcaption>Caption</figcaption></figure><COMMA><image src="image.jpg" caption="Caption"></image><COMMA><img src="image.jpg"><figcaption>Caption</figcaption><COMMA><figure><image src="image.jpg"></figure>
+How do you include an external CSS stylesheet in an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"></style><COMMA><script src="styles.css"></script><COMMA><import href="styles.css">
+How do you create a list of items with numbers in HTML?<COMMA><ol><li></li></ol><COMMA><ul><li></li></ul><COMMA><list><item></item></list><COMMA><items><item></item></items>
+How do you specify the style of an HTML element?<COMMA>style attribute<COMMA>class attribute<COMMA>css attribute<COMMA>font attribute
+How do you embed a video in HTML?<COMMA><video><COMMA><embed><COMMA><media><COMMA><vid>
+How do you create a form with a submit button in HTML?<COMMA><form><button type="submit">Submit</button></form><COMMA><form><input type="submit" value="Submit"><COMMA><form><input type="button" value="Submit"><COMMA><form><button>Submit</button></form>
+How do you define a drop-down list in HTML?<COMMA><select><option><COMMA><dropdown><option><COMMA><list><option><COMMA><form><select>
+How do you create a section of content that represents a form input field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><input type="field"><COMMA><textarea>
+Which HTML tag is used to define a description list?<COMMA><dl><COMMA><ul><COMMA><ol><COMMA><list>
+Which HTML tag is used to define a clickable area within an image?<COMMA><map><COMMA><area><COMMA><img><COMMA><link>
+What HTML element is used to define a form input field for entering an email address?<COMMA><input type="email"><COMMA><input type="text"><COMMA><input type="mail"><COMMA><field>
+What is the correct HTML tag for defining a form with a button?<COMMA><button><COMMA><input><COMMA><submit><COMMA><form>
+How do you add a comment in HTML?<COMMA><!-- comment --><COMMA>/* comment */<COMMA>// comment<COMMA>-- comment --
+How do you create a table with headers in HTML?<COMMA><table><tr><th></th></tr><tr><td></td></tr></table><COMMA><table><header><row></row></table><COMMA><table><header><data></data></header></table><COMMA><table><thead><tr><th></th></tr></thead><tbody><tr><td></td></tr></tbody></table>
+How do you create a hyperlink that opens in the same frame?<COMMA><a href="url" target="_self"><COMMA><a href="url" target="frame"><COMMA><a href="url" newwindow="false"><COMMA><a href="url">
+Which attribute is used to define the text displayed when an image cannot be loaded?<COMMA>alt<COMMA>src<COMMA>title<COMMA>description
+What HTML tag is used to define a section of content that is distinct from other content?<COMMA><aside><COMMA><div><COMMA><section><COMMA><article>
+Which HTML element is used to group a set of related form controls?<COMMA><fieldset><COMMA><group><COMMA><formset><COMMA><section>
+How do you specify an alternate text for an image in HTML?<COMMA>Using the alt attribute<COMMA>Using the src attribute<COMMA>Using the title attribute<COMMA>Using the description attribute
+How do you define a block-level element in HTML?<COMMA><div><COMMA><span><COMMA><a><COMMA><b>
+Which HTML element represents a definition list?<COMMA><dl><COMMA><ul><COMMA><ol><COMMA><list>
+What is the purpose of the <aside> tag in HTML?<COMMA>Defines content aside from the main content<COMMA>Defines the footer<COMMA>Creates a navigation bar<COMMA>Defines the heading
+What HTML tag is used to define a block of content that should be displayed in a specific format?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+What is the correct HTML element for inserting a horizontal line?<COMMA><hr><COMMA><line><COMMA><divider><COMMA><break>
+How do you specify the font color for an HTML element?<COMMA>Using the color property<COMMA>Using the style attribute<COMMA>Using the font-color attribute<COMMA>Using the text-color attribute
+What is the HTML tag for defining the title of a document?<COMMA><title><COMMA><head><COMMA><meta><COMMA><h1>
+How can you group several form controls in HTML?<COMMA><fieldset><COMMA><group><COMMA><set><COMMA><controls>
+How do you create a form that sends data to a server?<COMMA><form action="server.php"><COMMA><form method="post" action="server.php"><COMMA><form submit="server.php"><COMMA><data action="server.php">
+How do you create a clickable image in HTML?<COMMA><a href="url"><img src="image.jpg"></a><COMMA><img src="image.jpg" link="url"><COMMA><a href="url"><image src="image.jpg"></a><COMMA><link href="url"><img src="image.jpg">
+How do you create a form input field for selecting a date range in HTML?<COMMA><input type="date" multiple><COMMA><input type="date-range"><COMMA><input type="datetime"><COMMA><field>
+How do you create a list of items with bullet points in HTML?<COMMA><ul><li></li></ul><COMMA><ol><li></li></ol><COMMA><list><item></list><COMMA><items><item></items>
+How do you create a form with a text input and a submit button in HTML?<COMMA><form><input type="text"><input type="submit" value="Submit"></form><COMMA><form><input type="text"><button type="submit">Submit</button></form><COMMA><input type="text"><button type="submit">Submit</button><COMMA><form><text><submit></submit></form>
+What HTML element is used to define a section for a group of related form controls?<COMMA><fieldset><COMMA><form><COMMA><section><COMMA><div>
+How do you specify the border style of an HTML element?<COMMA>Using the border-style property<COMMA>Using the style attribute<COMMA>Using the border attribute<COMMA>Using the outline attribute
+How do you create a form with a date input field and a color input field in HTML?<COMMA><form><input type="date"><input type="color"></form><COMMA><form><date-picker><color-picker></form><COMMA><input type="date"><input type="color"><COMMA><form><date-input><color-input></form>
+Which tag is used to create a table in HTML?<COMMA><table><COMMA><t><COMMA><tb><COMMA><tab>
+What is the correct HTML element for playing audio files?<COMMA><audio><COMMA><sound><COMMA><music><COMMA><media>
+What is the correct HTML tag for defining a container that can be toggled?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+What is the correct HTML tag for defining an inline text element?<COMMA><span><COMMA><div><COMMA><section><COMMA><header>
+What HTML tag is used to create a form field for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+Which tag is used to create a horizontal line in HTML?<COMMA><hr><COMMA><line><COMMA><br><COMMA><rule>
+What does the <datalist> tag do in HTML?<COMMA>Provides an autocomplete feature for input fields<COMMA>Defines a list of options in a dropdown<COMMA>Creates a dropdown list<COMMA>Creates a text box
+What HTML tag is used to define a table cell?<COMMA><td><COMMA><th><COMMA><tr><COMMA><cell>
+What HTML element is used to define a section of content with a specific border style?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you create a clickable image link in HTML?<COMMA><a href="url"><img src="image.jpg"></a><COMMA><img href="url"><COMMA><a src="image.jpg" href="url"></a><COMMA><link href="url" src="image.jpg">
+What HTML element is used to define a section that represents a block of content with a specific font size?<COMMA><p><COMMA><span><COMMA><div><COMMA><section>
+How do you create a section of a webpage that can be collapsed or expanded?<COMMA><details><COMMA><toggle><COMMA><expand><COMMA><collapse>
+How do you specify a form's action URL in HTML?<COMMA>action<COMMA>url<COMMA>link<COMMA>destination
+Which tag is used to include an image in an HTML document?<COMMA><img><COMMA><picture><COMMA><image><COMMA><src>
+What HTML tag is used to define a table row?<COMMA><tr><COMMA><td><COMMA><th><COMMA><row>
+Which HTML element is used to include a video?<COMMA><video><COMMA><movie><COMMA><media><COMMA><embed>
+How do you create a list of links in HTML?<COMMA><ul><li><a href="url">Link</a></li></ul><COMMA><ol><li><a href="url">Link</a></li></ol><COMMA><list><item><a href="url">Link</a></item></list><COMMA><links><item><a href="url">Link</a></item></links>
+How do you create a form with a color input field and a search input field in HTML?<COMMA><form><input type="color"><input type="search"></form><COMMA><form><color-picker><search-input></form><COMMA><input type="color"><input type="search"><COMMA><form><color-input><search-input></form>
+How do you create a hyperlink that opens a new window in HTML?<COMMA><a href="url" target="_blank">Link</a><COMMA><a href="url">Link</a><COMMA><a href="url" target="_self">Link</a><COMMA><a href="url" target="new">Link</a>
+What tag is used to create a clickable button in HTML?<COMMA><button><COMMA><input><COMMA><a><COMMA><submit>
+How do you make a form field required in HTML?<COMMA>required attribute<COMMA>mandatory attribute<COMMA>need attribute<COMMA>fill attribute
+How do you create a form with a submit button and a reset button in HTML?<COMMA><form><input type="submit"><input type="reset"></form><COMMA><form><button type="submit">Submit</button><button type="reset">Reset</button></form><COMMA><form><button>Submit</button><button>Reset</button></form><COMMA><form><input type="button" value="Submit"><input type="button" value="Reset"></form>
+What tag is used to create a form input for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you create a section of content with a specific font color in HTML?<COMMA>Using the color property<COMMA>Using the style attribute<COMMA>Using the text-color attribute<COMMA>Using the color attribute
+How do you create a form with a range input field and a color input field in HTML?<COMMA><form><input type="range"><input type="color"></form><COMMA><form><range><color></form><COMMA><input type="range"><input type="color"><COMMA><form><range-input><color-input></form>
+What HTML tag is used to define a section of content that should be displayed as a block-level element?<COMMA><div><COMMA><span><COMMA><section><COMMA><article>
+What is the purpose of the <header> tag in HTML?<COMMA>Defines a header for a section<COMMA>Creates a navigation menu<COMMA>Defines a footer<COMMA>Inserts a title
+How do you create a link that navigates to a specific part of the same page?<COMMA><a href="#section">Link</a><COMMA><link href="#section">Link</a><COMMA><a href="section">Link</a><COMMA><a target="#section">Link</a>
+What HTML tag is used to create a section for including a form input field for entering a range of numbers?<COMMA><input type="range"><COMMA><input type="number"><COMMA><input type="text"><COMMA><field>
+What HTML tag is used to define a section of content that is specifically for grouping inline elements?<COMMA><span><COMMA><div><COMMA><section><COMMA><article>
+Which tag is used to define a container for a group of related items?<COMMA><div><COMMA><section><COMMA><group><COMMA><container>
+What is the correct HTML tag for defining a block-level element?<COMMA><div><COMMA><span><COMMA><a><COMMA><img>
+What HTML tag is used to create a block of code that should be displayed with syntax highlighting?<COMMA><code><COMMA><pre><COMMA><script><COMMA><highlight>
+How do you group multiple form elements in HTML?<COMMA><fieldset><COMMA><group><COMMA><div><COMMA><section>
+What is the purpose of the <meta> tag in HTML?<COMMA>To provide metadata about the HTML document<COMMA>To define the main content<COMMA>To create a form<COMMA>To include a script
+How do you create a form with a range input field and a file input field in HTML?<COMMA><form><input type="range"><input type="file"></form><COMMA><form><range><file></form><COMMA><input type="range"><input type="file"><COMMA><form><range-input><file-input></form>
+What HTML tag is used to define a document's header section?<COMMA><header><COMMA><top><COMMA><begin><COMMA><head>
+How do you create a form input field for a number in HTML?<COMMA><input type="number"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+What HTML tag is used to create a text input field for entering a number?<COMMA><input type="number"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to create a form input field for selecting multiple options?<COMMA><select multiple><COMMA><input type="multiple"><COMMA><select multiple="true"><COMMA><field multiple>
+How do you add a tooltip to an HTML element?<COMMA>Using the title attribute<COMMA>Using the tooltip attribute<COMMA>Using the hover attribute<COMMA>Using the help attribute
+What HTML tag is used to define a section of content that is displayed as a header?<COMMA><header><COMMA><footer><COMMA><section><COMMA><nav>
+How do you specify the line height of text in HTML?<COMMA>Using the line-height property<COMMA>Using the style attribute<COMMA>Using the height property<COMMA>Using the text-height property
+What tag is used to define a header in HTML?<COMMA><header><COMMA><nav><COMMA><section><COMMA><footer>
+How do you add a comment to an HTML document?<COMMA><!-- comment --><COMMA>/* comment */<COMMA>// comment<COMMA>-- comment --
+What HTML tag is used to define a block-level element for layout purposes?<COMMA><div><COMMA><span><COMMA><section><COMMA><article>
+Which HTML tag is used to define the header of a table?<COMMA><th><COMMA><td><COMMA><tr><COMMA><header>
+What is the purpose of the <var> tag in HTML?<COMMA>Defines a variable in a mathematical expression or programming context<COMMA>Defines a strong importance<COMMA>Defines emphasized text<COMMA>Defines a definition list item
+What HTML tag is used to define a section of content that represents a group of related navigation links?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+What HTML tag is used to define a table column?<COMMA><col><COMMA><column><COMMA><td><COMMA><th>
+How do you create a section of content that is hidden by default and can be shown with a click in HTML?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+What HTML tag is used to create a clickable link to another document?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+How do you create a hyperlink that opens in a new tab?<COMMA><a href="url" target="_blank">Link</a><COMMA><a href="url" newtab>Link</a><COMMA><a href="url" target="new">Link</a><COMMA><a href="url" target="tab">Link</a>
+What does the <mark> tag do in HTML?<COMMA>Highlights text<COMMA>Boldens text<COMMA>Italicizes text<COMMA>Underlines text
+How do you specify a font size for text in HTML?<COMMA>Using the font-size property<COMMA>Using the style attribute<COMMA>Using the size attribute<COMMA>Using the text-size property
+Which HTML tag is used to define a table header?<COMMA><th><COMMA><td><COMMA><tr><COMMA><header>
+How do you include a JavaScript file in an HTML document?<COMMA><script src="script.js"><COMMA><javascript src="script.js"><COMMA><js src="script.js"><COMMA><include src="script.js">
+How do you create a form with a dropdown menu in HTML?<COMMA><select><COMMA><dropdown><COMMA><menu><COMMA><list>
+How do you create a table cell that spans multiple columns?<COMMA><td colspan="2"></td><COMMA><cell colspan="2"></cell><COMMA><td rowspan="2"></td><COMMA><columnspan="2">
+What HTML tag is used to create a section for including a form input field for selecting a date range?<COMMA><input type="date" multiple><COMMA><input type="date-range"><COMMA><input type="datetime"><COMMA><field>
+How do you create a form input field that allows users to enter a URL in HTML?<COMMA><input type="url"><COMMA><input type="text"><COMMA><input type="field"><COMMA><textarea>
+What tag is used to create a form input field for entering a time in HTML?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you create an ordered list in HTML?<COMMA><ol><COMMA><ul><COMMA><list><COMMA><menu>
+How do you create a text area in HTML?<COMMA><textarea><COMMA><input type="textarea"><COMMA><textbox><COMMA><input type="text">
+How do you include a tooltip for an HTML element?<COMMA>Using the title attribute<COMMA>Using the tooltip attribute<COMMA>Using the alt attribute<COMMA>Using the hover attribute
+What HTML tag is used to create a text area for multiline input?<COMMA><textarea><COMMA><input><COMMA><field><COMMA><text>
+What tag is used to define a clickable link in HTML?<COMMA><a><COMMA><link><COMMA><href><COMMA><button>
+What is the correct HTML tag for defining a clickable area within an image map?<COMMA><area><COMMA><map><COMMA><link><COMMA><region>
+Which HTML element defines a term in a description list?<COMMA><dt><COMMA><dd><COMMA><dl><COMMA><term>
+What HTML tag is used to define a section of content with a specific role or purpose?<COMMA><aside><COMMA><section><COMMA><article><COMMA><div>
+What is the correct HTML tag for defining a form field that accepts only numeric input?<COMMA><input type="number"><COMMA><input type="text" pattern="[0-9]+"><COMMA><input type="digits"><COMMA><input type="num">
+What HTML element is used to add a comment?<COMMA><!-- comment --><COMMA>/* comment */<COMMA>// comment<COMMA>-- comment --
+What is the purpose of the <legend> tag in HTML?<COMMA>Defines a caption for a <fieldset> element<COMMA>Defines a button<COMMA>Defines a section<COMMA>Defines a label
+How do you include an external stylesheet in your HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><import href="styles.css">
+Which tag is used to define an HTML header?<COMMA><header><COMMA><head><COMMA><title><COMMA><h1>
+What HTML element is used to define a section of content with a specific font style?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you specify the character encoding in HTML?<COMMA><meta charset="UTF-8"><COMMA><meta char="utf-8"><COMMA><char utf="8"><COMMA><meta encoding="utf8">
+Which HTML tag is used to define a block of preformatted text?<COMMA><pre><COMMA><code><COMMA><script><COMMA><text>
+How do you create a form field for selecting a color in HTML?<COMMA><input type="color"><COMMA><input type="text"><COMMA><select><COMMA><field>
+What HTML tag is used to display an image with a caption?<COMMA><figure><COMMA><image><COMMA><caption><COMMA><photo>
+Which HTML tag is used to define a container for navigation links?<COMMA><nav><COMMA><menu><COMMA><links><COMMA><footer>
+What HTML tag is used to define a section of content that includes a block of text formatted as preformatted text?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+What HTML tag is used to define the header of a table?<COMMA><th><COMMA><td><COMMA><tr><COMMA><header>
+What HTML tag is used to define a section of content with a specific margin?<COMMA><div><COMMA><span><COMMA><section><COMMA><article>
+What tag is used to define a container for inline elements?<COMMA><span><COMMA><div><COMMA><section><COMMA><header>
+How do you specify a text alignment in an HTML element?<COMMA>Using the text-align property<COMMA>Using the align attribute<COMMA>Using the style attribute<COMMA>Using the alignment property
+How do you create a radio button that is selected by default in HTML?<COMMA><input type="radio" checked><COMMA><radio default="checked"><COMMA><input radio="selected"><COMMA><button type="radio" checked>
+How do you create a form with a number input field and a text input field in HTML?<COMMA><form><input type="number"><input type="text"></form><COMMA><form><number><text></form><COMMA><input type="number"><input type="text"><COMMA><form><number-input><text-input></form>
+How do you specify a form field for selecting multiple options in HTML?<COMMA><select multiple><COMMA><input type="checkbox"><COMMA><input type="radio"><COMMA><field multiple>
+How do you include a video file in HTML?<COMMA><video src="video.mp4"></video><COMMA><source src="video.mp4"></source><COMMA><video file="video.mp4"></video><COMMA><movie src="video.mp4"></movie>
+Which tag is used to define a container for a form input in HTML?<COMMA><div><COMMA><section><COMMA><label><COMMA><input>
+How do you create a drop-down list in HTML?<COMMA><select><COMMA><dropdown><COMMA><option><COMMA><list>
+Which tag is used to define a caption for a table in HTML?<COMMA><caption><COMMA><table-caption><COMMA><table><COMMA><header>
+How do you create an image with a link in HTML?<COMMA><a href="url"><img src="image.jpg"></a><COMMA><img src="image.jpg" link="url"><COMMA><link href="url"><img src="image.jpg"><COMMA><a src="image.jpg" href="url">
+Which tag is used to create a line break in HTML?<COMMA><br><COMMA><break><COMMA><newline><COMMA><hr>
+What HTML tag is used to create a section of content that should be included in the main content of a webpage?<COMMA><main><COMMA><body><COMMA><content><COMMA><section>
+How do you create a section of content that can be toggled in HTML?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+What tag is used to define a navigation bar in HTML?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+What HTML element is used to create a form input field for selecting multiple files?<COMMA><input type="file" multiple><COMMA><input type="files" multiple><COMMA><input type="upload" multiple><COMMA><file multiple>
+Which HTML attribute specifies that an input field is read-only?<COMMA>readonly<COMMA>disabled<COMMA>noedit<COMMA>fixed
+How do you specify a text color for an HTML element?<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the background attribute<COMMA>Using the font-color attribute
+How do you create a form with a color input field and a telephone number input field in HTML?<COMMA><form><input type="color"><input type="tel"></form><COMMA><form><color-picker><tel-input></form><COMMA><input type="color"><input type="tel"><COMMA><form><color-input><tel-input></form>
+What HTML tag is used to define a form field for entering a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you create a button in HTML that submits a form?<COMMA><button type="submit">Submit</button><COMMA><input type="submit" value="Submit"><COMMA><button>Submit</button></form><COMMA><form><input type="button" value="Submit"></form>
+How do you create a form with a date input field and a telephone number input field in HTML?<COMMA><form><input type="date"><input type="tel"></form><COMMA><form><date><tel></form><COMMA><input type="date"><input type="tel"><COMMA><form><date-input><tel-input></form>
+How do you create a button that resets a form in HTML?<COMMA><button type="reset">Reset</button><COMMA><input type="reset" value="Reset"><COMMA><button>Reset</button></form><COMMA><form><input type="button" value="Reset"></form>
+How do you specify a border color for an HTML element?<COMMA>Using the border-color property<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the border-style attribute
+How do you create a text area in an HTML document?<COMMA><textarea><COMMA><input><COMMA><field><COMMA><form>
+What is the correct HTML tag for displaying a message as a block of code?<COMMA><code><COMMA><script><COMMA><pre><COMMA><block>
+What is the correct HTML tag for defining a section of a page?<COMMA><section><COMMA><part><COMMA><block><COMMA><header>
+How do you create a form with a date input field and a range input field in HTML?<COMMA><form><input type="date"><input type="range"></form><COMMA><form><date><range></form><COMMA><input type="date"><input type="range"><COMMA><form><date-input><range-input></form>
+How do you create a section of content that represents a form input field for entering a number range?<COMMA><input type="range"><COMMA><input type="number"><COMMA><input type="text"><COMMA><field>
+What HTML tag is used to create a section for including a JavaScript script?<COMMA><script><COMMA><js><COMMA><code><COMMA><program>
+What HTML tag is used to define a form field for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML element is used to include a form input field for selecting a color?<COMMA><input type="color"><COMMA><input type="select"><COMMA><input type="color-picker"><COMMA><color>
+How do you create a form with a color input field and a date input field in HTML?<COMMA><form><input type="color"><input type="date"></form><COMMA><form><color-picker><date-picker></form><COMMA><input type="color"><input type="date"><COMMA><form><color><date></form>
+How do you define a section of content in HTML?<COMMA><section><COMMA><div><COMMA><article><COMMA><block>
+What HTML element is used to create a section for a group of related navigation links?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+What is the purpose of the <input type="checkbox"> element in HTML?<COMMA>Defines a checkbox<COMMA>Defines a radio button<COMMA>Defines a button<COMMA>Defines a text field
+What HTML tag is used to define a heading in an HTML document?<COMMA><h1><COMMA><header><COMMA><title><COMMA><head>
+How do you create a section of content with a specific border width in HTML?<COMMA>Using the border-width property<COMMA>Using the style attribute<COMMA>Using the border attribute<COMMA>Using the frame-width attribute
+What HTML element is used to create a form input field for selecting a date range?<COMMA><input type="date" multiple><COMMA><input type="date-range"><COMMA><input type="datetime"><COMMA><field>
+How do you create a form with a text input field that accepts multiple lines of text in HTML?<COMMA><textarea></textarea><COMMA><input type="text"><COMMA><input type="textarea"><COMMA><form><field></field></form>
+What HTML tag is used to create a text input field for entering a phone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to create a section that can be independently scrolled?<COMMA><div><COMMA><section><COMMA><article><COMMA><scroll>
+What HTML element is used to define the navigation section of a webpage?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+How do you create a form field for entering a range of values in HTML?<COMMA><input type="range"><COMMA><input type="number"><COMMA><input type="text"><COMMA><field>
+What HTML tag is used to create a section for including a block of text with a specific font weight?<COMMA><p><COMMA><span><COMMA><div><COMMA><section>
+What is the correct HTML tag for defining a header?<COMMA><header><COMMA><footer><COMMA><section><COMMA><aside>
+How do you specify a meta description for an HTML document?<COMMA><meta name="description" content="Description"><COMMA><meta description="Description"><COMMA><meta content="Description"><COMMA><meta name="description" value="Description">
+What is the HTML tag for creating a definition list?<COMMA><dl><COMMA><ul><COMMA><ol><COMMA><list>
+How do you create a section of content with a specific text shadow in HTML?<COMMA>Using the text-shadow property<COMMA>Using the style attribute<COMMA>Using the shadow attribute<COMMA>Using the text-style attribute
+How do you create a section of text that is bolded in HTML?<COMMA><strong><COMMA><bold><COMMA><b><COMMA><text>
+How do you create a section of content with a specific line height in HTML?<COMMA>Using the line-height property<COMMA>Using the style attribute<COMMA>Using the height attribute<COMMA>Using the line-attribute
+What HTML tag is used to create a section for a block of content with a specific font family?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you create a drop-down menu in HTML?<COMMA><select><COMMA><dropdown><COMMA><menu><COMMA><list>
+What is the correct HTML tag for defining an important text?<COMMA><strong><COMMA><em><COMMA><b><COMMA><i>
+How do you create a hyperlink that opens in a new window or tab in HTML?<COMMA><a target="_blank" href="url">Link</a><COMMA><a href="url" target="new">Link</a><COMMA><a href="url" open="new">Link</a><COMMA><a href="url" newtab>Link</a>
+What HTML tag is used to create a section for a block of text formatted as italicized?<COMMA><i><COMMA><em><COMMA><italic><COMMA><text-italic>
+What HTML tag is used to create a section for a block of content with a specific text decoration?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What HTML tag is used to create a form field for entering a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><input type="calendar">
+What HTML element is used to create a section for including embedded content like an iframe?<COMMA><iframe><COMMA><embed><COMMA><object><COMMA><include>
+What HTML element is used to create a list item in an ordered list?<COMMA><li><COMMA><ol><COMMA><ul><COMMA><item>
+How do you create a hyperlink that opens a new tab or window in HTML?<COMMA><a target="_blank" href="url">Link</a><COMMA><a href="url" target="new">Link</a><COMMA><a href="url" open="new">Link</a><COMMA><a href="url" newtab>Link</a>
+How do you add a border around an HTML element?<COMMA>Using the border attribute<COMMA>Using the style attribute<COMMA>Using the border property<COMMA>Using the frame attribute
+How do you specify a form's method attribute in HTML?<COMMA>method attribute<COMMA>formmethod attribute<COMMA>type attribute<COMMA>action attribute
+How do you create a hyperlink that opens an email client in HTML?<COMMA><a href="mailto:email@example.com">Email</a><COMMA><a href="mailto:email@example.com">Send Email</a><COMMA><a href="email@example.com">Email</a><COMMA><a mailto="email@example.com">Email</a>
+What HTML tag is used to define a form field for entering a search query?<COMMA><input type="search"><COMMA><input type="text"><COMMA><search><COMMA><field>
+What HTML tag is used to create a list of items?<COMMA><ul><COMMA><ol><COMMA><list><COMMA><item>
+How do you create a hyperlink to another page in HTML?<COMMA><a href="page.html">Link</a><COMMA><link href="page.html">Link</link><COMMA><a href="page.html">Link</a><COMMA><page href="page.html">Link</page>
+What is the correct HTML tag for defining a heading?<COMMA><h1><COMMA><title><COMMA><header><COMMA><section>
+How do you create a section of content with a specific width in HTML?<COMMA>Using the width property<COMMA>Using the style attribute<COMMA>Using the size attribute<COMMA>Using the dimension attribute
+What HTML tag is used to define a table footer?<COMMA><tfoot><COMMA><tfoot><COMMA><footer><COMMA><end>
+Which attribute is used to specify the character encoding in HTML?<COMMA>charset<COMMA>encoding<COMMA>type<COMMA>format
+What tag is used to define a definition list in HTML?<COMMA><dl><COMMA><list><COMMA><definition><COMMA><description>
+How do you specify a border around an HTML element?<COMMA>style="border: size style color"<COMMA>border attribute<COMMA>border-size attribute<COMMA>outline attribute
+How do you create a form with a number input field and a file input field in HTML?<COMMA><form><input type="number"><input type="file"></form><COMMA><form><number-input><file-input></form><COMMA><input type="number"><input type="file"><COMMA><form><number><file></form>
+What HTML tag is used to create a clickable button?<COMMA><button><COMMA><input><COMMA><a><COMMA><submit>
+How do you create a text input field in HTML?<COMMA><input type="text"><COMMA><textarea><COMMA><field><COMMA><input>
+How do you create a form with a file input field and a text input field in HTML?<COMMA><form><input type="file"><input type="text"></form><COMMA><form><file-input><text-input></form><COMMA><input type="file"><input type="text"><COMMA><form><file><text></form>
+How do you specify the border width of an HTML element?<COMMA>Using the border-width property<COMMA>Using the style attribute<COMMA>Using the border attribute<COMMA>Using the width attribute
+Which attribute is used to define a form's submission URL?<COMMA>action<COMMA>method<COMMA>url<COMMA>submit
+How do you create a form with a URL input field in HTML?<COMMA><input type="url"><COMMA><form><url></url></form><COMMA><input type="text" pattern="url"><COMMA><url-input><input></url-input>
+What HTML tag is used to create a section for a block of code with line numbers?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+What HTML tag is used to define the structure of a webpage header?<COMMA><header><COMMA><nav><COMMA><section><COMMA><footer>
+How do you create a form with a URL input field and a number input field in HTML?<COMMA><form><input type="url"><input type="number"></form><COMMA><form><url-input><number-input></form><COMMA><input type="url"><input type="number"><COMMA><form><url><number></form>
+What tag is used to create a form input for entering a search query?<COMMA><input type="search"><COMMA><input type="text"><COMMA><field><COMMA><search>
+What HTML tag is used to create a section for a block of text with a specific text shadow?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+Which HTML tag defines a section of navigation links?<COMMA><nav><COMMA><section><COMMA><aside><COMMA><header>
+Which HTML tag is used for creating a numbered list?<COMMA><ol><COMMA><ul><COMMA><dl><COMMA><list>
+What HTML tag is used to define a section of content that is independent from other content?<COMMA><section><COMMA><article><COMMA><div><COMMA><aside>
+What is the correct HTML tag for defining an article?<COMMA><article><COMMA><section><COMMA><div><COMMA><header>
+What is the correct HTML tag for defining an unordered list?<COMMA><ul><COMMA><ol><COMMA><list><COMMA><items>
+How do you create a bold text in HTML?<COMMA><b><COMMA><strong><COMMA><bold><COMMA><text-weight>
+How do you specify the number of rows in a textarea in HTML?<COMMA>Using the rows attribute<COMMA>Using the size attribute<COMMA>Using the height attribute<COMMA>Using the line attribute
+How do you create a form input field that allows users to select multiple options?<COMMA><select multiple><COMMA><input type="multiple"><COMMA><select multiple="true"><COMMA><field multiple>
+How do you include a Google font in an HTML document?<COMMA><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=FontName"><COMMA><style src="https://fonts.googleapis.com/css?family=FontName"><COMMA><font href="https://fonts.googleapis.com/css?family=FontName"><COMMA><import href="https://fonts.googleapis.com/css?family=FontName">
+What HTML element is used to include a video in an HTML document?<COMMA><video><COMMA><audio><COMMA><embed><COMMA><object>
+How do you create a form with a button that submits data in HTML?<COMMA><input type="submit"><COMMA><button type="submit">Submit</button><COMMA><button>Submit</button><COMMA><form><input type="text"></form>
+How do you create a section of content that represents a block of text with a specific background color?<COMMA>Using the background-color property<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the bg-color attribute
+Which tag is used to define a group of related options in an HTML form?<COMMA><fieldset><COMMA><group><COMMA><div><COMMA><section>
+What is the purpose of the <form> tag in HTML?<COMMA>Defines a form for user input<COMMA>Creates a text area<COMMA>Defines a section<COMMA>Links external resources
+Which attribute specifies the URL of a linked document in an <a> tag?<COMMA>href<COMMA>link<COMMA>url<COMMA>source
+How do you create a block of text that is italicized in HTML?<COMMA><i><COMMA><italic><COMMA><em><COMMA><text>
+What HTML tag is used to create a table header cell?<COMMA><th><COMMA><td><COMMA><tr><COMMA><header>
+What HTML tag is used to define a section of content that represents a group of navigational links?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+How do you specify the language of an HTML document?<COMMA><html lang="en"><COMMA><html language="en"><COMMA><html code="en"><COMMA><html locale="en">
+What does the <section> tag do in HTML?<COMMA>Defines a section in a document<COMMA>Creates a header<COMMA>Defines an article<COMMA>Inserts a line
+How do you create a section of content with a specific background image in HTML?<COMMA>Using the background-image property<COMMA>Using the style attribute<COMMA>Using the image attribute<COMMA>Using the bg-image property
+What HTML element is used to define a clickable area within an image?<COMMA><map><COMMA><area><COMMA><img><COMMA><link>
+What HTML tag is used to define a block of text that should be formatted as code?<COMMA><code><COMMA><pre><COMMA><text><COMMA><script>
+What HTML element is used to create a form input field for entering a date and time?<COMMA><input type="datetime-local"><COMMA><input type="date-time"><COMMA><input type="datetime"><COMMA><field>
+What HTML tag is used to define a list of items with bullet points?<COMMA><ul><COMMA><ol><COMMA><list><COMMA><bullet>
+What HTML tag is used to define a section of content that represents a block of code in HTML?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+How do you create a form field for entering a telephone number in HTML?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to create a clickable link to an external website?<COMMA><a href="url">Link</a><COMMA><link href="url">Link</a><COMMA><style href="url">Link</style><COMMA><a href="url" target="_blank">Link</a>
+Which element is used for navigation links in HTML5?<COMMA><nav><COMMA><menu><COMMA><link><COMMA><navbar>
+What is the correct HTML tag for inserting a background image?<COMMA><body background="image.jpg"><COMMA><img src="image.jpg"><COMMA><div background="image.jpg"><COMMA><background img="image.jpg">
+What HTML tag is used to define a section of content that is a navigation menu?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+Which HTML tag is used to define a clickable link to a document?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+What attribute is used to define the alternative text for an image in HTML?<COMMA>alt<COMMA>title<COMMA>description<COMMA>caption
+What does the <h1> tag represent in HTML?<COMMA>Defines the largest heading<COMMA>Defines a section<COMMA>Creates a link<COMMA>Defines a paragraph
+How do you specify a form's method in HTML?<COMMA>method<COMMA>type<COMMA>action<COMMA>url
+How do you insert a comment in HTML?<COMMA><!-- comment --><COMMA>/* comment */<COMMA>/* comment <COMMA>// comment
+Which HTML element is used to define a section in a document?<COMMA><section><COMMA><div><COMMA><article><COMMA><block>
+How do you specify a custom font size for an HTML element?<COMMA>Using the font-size property<COMMA>Using the style attribute<COMMA>Using the size attribute<COMMA>Using the text-size attribute
+What HTML tag is used to create a form field for selecting an option from a list?<COMMA><select><COMMA><input><COMMA><textarea><COMMA><field>
+How do you create a section of content that is meant to be a header in HTML?<COMMA><header><COMMA><section><COMMA><article><COMMA><div>
+How do you specify that a form input is required?<COMMA>Using the required attribute<COMMA>Using the mandatory attribute<COMMA>Using the must attribute<COMMA>Using the input-required attribute
+What is the correct tag for defining a block of preformatted text in HTML?<COMMA><pre><COMMA><code><COMMA><format><COMMA><text>
+What tag is used to create a form input field for entering a telephone number in HTML?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><input type="phone"><COMMA><field>
+How do you create a form with a textarea and a button in HTML?<COMMA><form><textarea></textarea><button>Submit</button></form><COMMA><form><textarea rows="4" cols="50"></textarea><button type="submit">Submit</button></form><COMMA><textarea></textarea><button>Submit</button><COMMA><form><textarea rows="4" cols="50"></textarea><button>Submit</button></form>
+What tag is used to define a navigation menu in HTML?<COMMA><nav><COMMA><menu><COMMA><link><COMMA><header>
+What is the purpose of the <section> tag in HTML?<COMMA>Defines a section of content<COMMA>Defines a header<COMMA>Defines a footer<COMMA>Defines a navigation menu
+What does the <figure> tag in HTML do?<COMMA>Specifies self-contained content<COMMA>Creates a caption<COMMA>Defines a table<COMMA>Creates a section
+What does the <abbr> tag in HTML do?<COMMA>Defines an abbreviation<COMMA>Defines an acronym<COMMA>Creates a link<COMMA>Defines a term
+What is the purpose of the <address> tag in HTML?<COMMA>Defines contact information<COMMA>Defines a header<COMMA>Creates a link<COMMA>Defines a section
+How do you create a new paragraph in HTML?<COMMA><p></p><COMMA><text></text><COMMA><para></para><COMMA><section></section>
+What HTML tag is used to define a section of content that represents a group of related links?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+What HTML tag is used to create a text input field for entering a search query?<COMMA><input type="search"><COMMA><input type="text"><COMMA><search><COMMA><field>
+What HTML element is used to define a footer section?<COMMA><footer><COMMA><header><COMMA><section><COMMA><div>
+What HTML element is used to create a section for including a form input field for entering a password?<COMMA><input type="password"><COMMA><input type="text"><COMMA><input type="field"><COMMA><password>
+How do you include a script file in HTML?<COMMA><script src="script.js"></script><COMMA><js src="script.js"></js><COMMA><include src="script.js"></include><COMMA><script href="script.js"></script>
+How do you create a section of content that is displayed inline in HTML?<COMMA><span><COMMA><div><COMMA><section><COMMA><article>
+What attribute is used to specify an alternative text for an image in case it cannot be displayed?<COMMA>alt<COMMA>src<COMMA>title<COMMA>desc
+What is the purpose of the <figure> tag in HTML?<COMMA>Specifies self-contained content<COMMA>Creates a caption<COMMA>Defines a diagram<COMMA>Defines a table
+How do you create a form with a range input field and a date input field in HTML?<COMMA><form><input type="range"><input type="date"></form><COMMA><form><range><date></form><COMMA><input type="range"><input type="date"><COMMA><form><range-input><date-input></form>
+What HTML tag is used to define a block of text with a specific color in HTML?<COMMA>Using the color property<COMMA>Using the style attribute<COMMA>Using the text-color attribute<COMMA>Using the color attribute
+What HTML tag is used to create a list of items with ordered numbering?<COMMA><ol><COMMA><ul><COMMA><list><COMMA><bullet>
+How do you create a link to a specific section of the same page?<COMMA><a href="#section">Link</a><COMMA><link href="#section">Link</a><COMMA><a href="section">Link</a><COMMA><a target="#section">Link</a>
+Which HTML tag is used to define a container for text that should be highlighted?<COMMA><mark><COMMA><highlight><COMMA><strong><COMMA><em>
+How do you include a CSS file in HTML?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><stylesheet href="styles.css">
+What does the <time> tag represent in HTML?<COMMA>A specific time or date<COMMA>A period of time<COMMA>Event duration<COMMA>A clock
+What HTML tag is used to create a section for a block of content with a specific border color?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you create a form with a file upload input field in HTML?<COMMA><input type="file"><COMMA><upload><COMMA><file><COMMA><form enctype="multipart/form-data">
+How do you create a radio button in HTML?<COMMA><input type="radio"><COMMA><input type="button"><COMMA><radio><COMMA><input type="select">
+What HTML element is used to include a form for submitting user input?<COMMA><form><COMMA><fieldset><COMMA><section><COMMA><div>
+What is the purpose of the <caption> tag in HTML?<COMMA>Defines a caption for a <table> element<COMMA>Defines a caption for an image<COMMA>Defines a caption for a section<COMMA>Defines a caption for a list
+What HTML tag is used to create a form input field for selecting a date?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+What does the <source> tag in HTML do?<COMMA>Specifies multiple media resources<COMMA>Defines a URL<COMMA>Creates a link<COMMA>Defines alternative content
+How do you create a hyperlink with an image as the clickable element in HTML?<COMMA><a href="url"><img src="image.jpg" alt="description"></a><COMMA><img src="image.jpg" alt="description" href="url"><COMMA><a href="url" image="image.jpg"></a><COMMA><a href="url"><picture src="image.jpg"></picture></a>
+What HTML tag is used to create a section for including a form input field for selecting multiple files?<COMMA><input type="file" multiple><COMMA><input type="files" multiple><COMMA><input type="upload" multiple><COMMA><file multiple>
+What HTML tag is used to define the main content of a page?<COMMA><main><COMMA><content><COMMA><section><COMMA><article>
+What is the correct HTML tag for defining a horizontal rule?<COMMA><hr><COMMA><line><COMMA><rule><COMMA><divider>
+What HTML tag is used to create a horizontal rule or line?<COMMA><hr><COMMA><line><COMMA><rule><COMMA><separator>
+What HTML element is used to define a section of content that includes a clickable button?<COMMA><button><COMMA><a><COMMA><link><COMMA><submit>
+What HTML tag is used to create a list of items with bullet points?<COMMA><ul><COMMA><ol><COMMA><list><COMMA><bullet>
+Which tag is used to define a description list in HTML?<COMMA><dl><COMMA><ul><COMMA><ol><COMMA><list>
+How do you specify the width of an HTML element?<COMMA>Using the width attribute<COMMA>Using the size attribute<COMMA>Using the style attribute<COMMA>Using the dimension attribute
+What HTML element is used for defining a list of items that can be selected?<COMMA><select><COMMA><option><COMMA><list><COMMA><menu>
+What HTML tag is used to create a text area for user input?<COMMA><textarea><COMMA><input><COMMA><field><COMMA><form>
+Which HTML tag defines the main content of a section?<COMMA><section><COMMA><article><COMMA><header><COMMA><main>
+What is the correct HTML tag for defining a text input field?<COMMA><input type="text"><COMMA><textfield><COMMA><text-input><COMMA><input>
+Which tag is used to define a clickable button in HTML?<COMMA><button><COMMA><input><COMMA><a><COMMA><submit>
+What tag is used to create a form field for entering a password?<COMMA><input type="password"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to create a form input field for selecting a file?<COMMA><input type="file"><COMMA><input type="text"><COMMA><input type="document"><COMMA><upload>
+How do you specify the alignment of text within an HTML element?<COMMA>Using the text-align property<COMMA>Using the alignment property<COMMA>Using the text-style property<COMMA>Using the align attribute
+Which HTML tag is used to define the footer of a document?<COMMA><footer><COMMA><bottom><COMMA><end><COMMA><foot>
+What HTML tag is used to create a form input field for selecting a color?<COMMA><input type="color"><COMMA><input type="text"><COMMA><select><COMMA><field>
+How do you create a hyperlink that opens in a new tab in HTML?<COMMA><a target="_blank" href="url">Link</a><COMMA><a href="url" newtab>Link</a><COMMA><link href="url" target="new">Link</a><COMMA><a href="url" open="new">Link</a>
+How do you include a document link in an HTML document?<COMMA><a href="document.pdf">Document</a><COMMA><link href="document.pdf">Document</link><COMMA><url href="document.pdf">Document</url><COMMA><file src="document.pdf">Document</file>
+How do you create a section of content with a specific padding in HTML?<COMMA>Using the padding property<COMMA>Using the style attribute<COMMA>Using the padding-left, padding-right, padding-top, and padding-bottom properties<COMMA>Using the space attribute
+How do you create a section of content that includes an image with a caption in HTML?<COMMA><figure><img src="image.jpg"><figcaption>Caption</figcaption></figure><COMMA><image src="image.jpg" caption="Caption"></image><COMMA><img src="image.jpg"><figcaption>Caption</figcaption><COMMA><figure><image src="image.jpg"></figure>
+What HTML tag is used to define a section of content that is included in the page layout but does not affect the flow?<COMMA><aside><COMMA><section><COMMA><div><COMMA><article>
+How do you specify the line height of an HTML element?<COMMA>Using the line-height property<COMMA>Using the style attribute<COMMA>Using the height attribute<COMMA>Using the line-attribute
+What HTML element is used to define a section that represents a group of related content?<COMMA><section><COMMA><article><COMMA><header><COMMA><footer>
+What does the <iframe> tag in HTML do?<COMMA>Embeds another HTML page within the current page<COMMA>Links to an external page<COMMA>Inserts an image<COMMA>Creates a section for inline styles
+How do you create a form with a radio button in HTML?<COMMA><form><input type="radio" name="group"></form><COMMA><form><input type="checkbox" name="group"></form><COMMA><form><button>Radio</button></form><COMMA><form><input type="text"></form>
+What HTML element is used to define a list item in an unordered list?<COMMA><li><COMMA><ul><COMMA><ol><COMMA><item>
+How do you create a form that sends data to a server using GET method in HTML?<COMMA><form method="get" action="server.php"><COMMA><form action="server.php"><COMMA><form method="post" action="server.php"><COMMA><data action="server.php">
+How do you create a form with a password input field and a submit button in HTML?<COMMA><form><input type="password"><input type="submit" value="Submit"></form><COMMA><form><input type="password"><button type="submit">Submit</button></form><COMMA><input type="password"><button type="submit">Submit</button><COMMA><form><password><submit></submit></form>
+What HTML tag is used to create a form input field for selecting a date range?<COMMA><input type="date" id="start"><input type="date" id="end"><COMMA><input type="text" id="start"><input type="text" id="end"><COMMA><input type="calendar" id="start"><input type="calendar" id="end"><COMMA><field id="start"><field id="end">
+How do you create a form with a search input field and a number input field in HTML?<COMMA><form><input type="search"><input type="number"></form><COMMA><form><search><number></form><COMMA><input type="search"><input type="number"><COMMA><form><search-input><number-input></form>
+How do you set the character encoding for an HTML document?<COMMA><meta charset="UTF-8"><COMMA><meta encoding="UTF-8"><COMMA><meta type="text/charset"><COMMA><meta type="charset">
+What HTML tag is used to create a section for including a form input field for selecting a time?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you specify the background image of an HTML element?<COMMA>Using the background-image property<COMMA>Using the img tag<COMMA>Using the style attribute<COMMA>Using the image attribute
+How do you create a section of content that is included in the main content of a webpage?<COMMA><main><COMMA><body><COMMA><content><COMMA><section>
+What is the purpose of the <samp> tag in HTML?<COMMA>Represents sample output from a computer program<COMMA>Defines a section of code<COMMA>Creates a table<COMMA>Displays user input
+How do you create a section that can be expanded or collapsed in HTML?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+What HTML tag is used to define a block of code for a preformatted text?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+How do you create a checkbox that is already checked in HTML?<COMMA><input type="checkbox" checked><COMMA><input checkbox="checked"><COMMA><input type="checkbox" selected><COMMA><checkbox checked>
+Which HTML tag is used to define a table row?<COMMA><tr><COMMA><td><COMMA><th><COMMA><row>
+What HTML tag is used to create a form input for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you create a form with a file upload field in HTML?<COMMA><input type="file"><COMMA><input type="upload"><COMMA><file-upload><COMMA><form upload="true">
+What does the <abbr> tag do in HTML?<COMMA>Defines an abbreviation<COMMA>Defines a term<COMMA>Defines a link<COMMA>Defines a section
+What HTML tag is used to define a section of content that represents a block of text formatted as preformatted text?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+Which tag is used to define an HTML document's main header?<COMMA><header><COMMA><top><COMMA><begin><COMMA><head>
+How do you create a form with a file input field and a textarea in HTML?<COMMA><form><input type="file"><textarea></textarea></form><COMMA><form><file-input><textarea rows="4" cols="50"></textarea></form><COMMA><input type="file"><textarea></textarea><COMMA><form><file><textarea></textarea></form>
+What HTML tag is used to include an audio file in a webpage?<COMMA><audio><COMMA><media><COMMA><sound><COMMA><music>
+Which HTML element is used to define the title of a document?<COMMA><title><COMMA><head><COMMA><header><COMMA><meta>
+How do you specify the color of text in an HTML element?<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the text-color attribute<COMMA>Using the font-color attribute
+How do you specify the alignment of an image in HTML?<COMMA>align attribute<COMMA>style="align: value"<COMMA>image-align attribute<COMMA>position attribute
+How do you create a form with a reset button in HTML?<COMMA><form><button type="reset">Reset</button></form><COMMA><form><input type="reset" value="Reset"><COMMA><form><button>Reset</button></form><COMMA><form><input type="button" value="Reset"></form>
+How do you specify the margin of an HTML element?<COMMA>Using the margin property<COMMA>Using the style attribute<COMMA>Using the margin-left, margin-right, margin-top, and margin-bottom properties<COMMA>Using the margin attribute
+What HTML element is used to define a table header cell?<COMMA><th><COMMA><td><COMMA><tr><COMMA><header>
+What is the correct HTML tag for defining a section of a document that should be hidden by default?<COMMA><details><COMMA><section><COMMA><aside><COMMA><header>
+Which HTML tag is used to define a clickable link?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+What HTML tag is used to create a form input field for selecting a number?<COMMA><input type="number"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+What tag is used to display an image in HTML?<COMMA><img><COMMA><picture><COMMA><image><COMMA><src>
+What is the purpose of the <em> tag in HTML?<COMMA>Defines emphasized text<COMMA>Defines strong text<COMMA>Defines bold text<COMMA>Defines italic text
+How do you create a section of text that is highlighted in HTML?<COMMA><mark><COMMA><highlight><COMMA><strong><COMMA><em>
+How do you specify the font style of an HTML element?<COMMA>Using the style attribute<COMMA>Using the font-style attribute<COMMA>Using the text-style attribute<COMMA>Using the style-type attribute
+How do you create a multi-line text input field in HTML?<COMMA><textarea><COMMA><input type="text"><COMMA><input type="textarea"><COMMA><field>
+How do you create a hyperlink to an external webpage in HTML?<COMMA><a href="http://example.com">Link</a><COMMA><a link="http://example.com">Link</a><COMMA><a href="example.com">Link</a><COMMA><a url="http://example.com">Link</a>
+How do you add a background color to an HTML element?<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the background attribute<COMMA>Using the bgcolor attribute
+What is the purpose of the <input type="submit"> element in HTML?<COMMA>Defines a submit button<COMMA>Defines a text field<COMMA>Defines a checkbox<COMMA>Defines a radio button
+How do you create a form with a search input field and a password input field in HTML?<COMMA><form><input type="search"><input type="password"></form><COMMA><form><search><password></form><COMMA><input type="search"><input type="password"><COMMA><form><search-input><password-input></form>
+Which HTML tag is used to create a clickable button?<COMMA><button><COMMA><input><COMMA><a><COMMA><submit>
+How do you specify the visibility of an HTML element?<COMMA>Using the visibility property<COMMA>Using the style attribute<COMMA>Using the display attribute<COMMA>Using the show attribute
+What tag is used to create a container for grouping content in HTML?<COMMA><div><COMMA><span><COMMA><section><COMMA><header>
+How do you create a form with multiple options in HTML?<COMMA><select><option></option><option></option></select><COMMA><form><dropdown><option></option></dropdown></form><COMMA><select><option></option><option></option></select><COMMA><options><option></option></options>
+How do you specify the height of an HTML element?<COMMA>Using the height attribute<COMMA>Using the size attribute<COMMA>Using the style attribute<COMMA>Using the dimension attribute
+Which tag is used to create a section that represents an article?<COMMA><article><COMMA><section><COMMA><div><COMMA><header>
+What HTML tag is used to define a section of content that is displayed as a block-level element?<COMMA><div><COMMA><span><COMMA><section><COMMA><article>
+How do you create a form with a radio button input field in HTML?<COMMA><input type="radio"><COMMA><input type="text"><COMMA><input type="checkbox"><COMMA><field>
+What is the purpose of the <footer> tag in HTML?<COMMA>Defines a footer for a section<COMMA>Defines a header<COMMA>Creates a link<COMMA>Defines a navigation
+What attribute is used to specify an alternative text for an image?<COMMA>alt<COMMA>src<COMMA>title<COMMA>desc
+Which HTML element is used to display a list of items with bullets?<COMMA><ul><COMMA><ol><COMMA><dl><COMMA><list>
+How do you add an external stylesheet to an HTML document?<COMMA><link rel="stylesheet" href="style.css"><COMMA><style src="style.css"><COMMA><css link="style.css"><COMMA><stylesheet href="style.css">
+Which tag is used to define a list item in an unordered list?<COMMA><li><COMMA><ul><COMMA><ol><COMMA><item>
+What tag is used to define an inline frame in HTML?<COMMA><iframe><COMMA><frame><COMMA><object><COMMA><embed>
+What HTML element is used to create a form input field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><input type="web"><COMMA><field>
+How do you create a section of content that represents a form input field for entering a text value?<COMMA><input type="text"><COMMA><input type="number"><COMMA><input type="textarea"><COMMA><field>
+How do you add a background image to a page in HTML?<COMMA>style="background-image: url('image.jpg')"<COMMA>background attribute<COMMA>image attribute<COMMA>background src="image.jpg"
+How do you create a form input field that allows users to select a date and time?<COMMA><input type="datetime-local"><COMMA><input type="date-time"><COMMA><input type="date"><COMMA><field>
+How do you create a form with a text input field and a password input field in HTML?<COMMA><form><input type="text"><input type="password"></form><COMMA><form><text><password></form><COMMA><input type="text"><input type="password"><COMMA><form><text-input><password-input></form>
+What HTML element is used to create a section for including a block of text with a specific font weight?<COMMA><p><COMMA><span><COMMA><div><COMMA><section>
+What HTML tag is used to define a section of content that represents a form input field?<COMMA><input><COMMA><form><COMMA><fieldset><COMMA><section>
+What is the correct HTML tag for defining an emphasis on text?<COMMA><em><COMMA><strong><COMMA><b><COMMA><i>
+What HTML tag is used to define a group of form elements that are related?<COMMA><fieldset><COMMA><form><COMMA><div><COMMA><section>
+Which attribute is used to provide a unique identifier to an HTML element?<COMMA>id<COMMA>class<COMMA>name<COMMA>tag
+How do you create a form that submits data via POST method in HTML?<COMMA><form method="post"><COMMA><form method="submit"><COMMA><form type="post"><COMMA><form action="submit">
+What HTML tag is used to define a section that can be expanded or collapsed?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+What HTML element is used to create a group of form controls?<COMMA><fieldset><COMMA><group><COMMA><section><COMMA><form>
+What HTML element is used to create a section for a list of related items?<COMMA><ul><COMMA><ol><COMMA><dl><COMMA><section>
+How do you add a border around an HTML table?<COMMA>Using the border attribute<COMMA>Using the style attribute<COMMA>Using the border property<COMMA>Using the frame attribute
+What is the correct tag for creating a text area in a form?<COMMA><textarea><COMMA><input type="text"><COMMA><textbox><COMMA><input type="textarea">
+What is the correct syntax for adding an external JavaScript file to an HTML document?<COMMA><script src="script.js"></script><COMMA><js src="script.js"></js><COMMA><script href="script.js"></script><COMMA><include src="script.js"></include>
+What does the <details> tag in HTML do?<COMMA>Creates a collapsible section<COMMA>Defines extra information<COMMA>Creates a tooltip<COMMA>Creates a new section
+How do you specify a placeholder text in an input field?<COMMA>placeholder attribute<COMMA>text attribute<COMMA>hint attribute<COMMA>info attribute
+How do you create a link that opens in a new window?<COMMA><a href="url" target="_blank"><COMMA><link href="url" target="new"><COMMA><a href="url" newwindow="true"><COMMA><url href="url" target="_new">
+How do you create a form with a text area for user input in HTML?<COMMA><textarea></textarea><COMMA><input type="text"><COMMA><form><input type="text"></form><COMMA><form><field></field></form>
+What tag is used to define a link to an external CSS file?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><import href="styles.css">
+What HTML tag is used to define a form field for entering a password?<COMMA><input type="password"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you create a section of content that represents a block of text formatted as italicized?<COMMA><i><COMMA><em><COMMA><italic><COMMA><text-italic>
+What HTML element is used to include a block of content with a specific font size?<COMMA><p><COMMA><span><COMMA><div><COMMA><section>
+Which tag is used to create a drop-down list in HTML?<COMMA><select><COMMA><dropdown><COMMA><list><COMMA><option>
+What is the purpose of the <cite> tag in HTML?<COMMA>Defines a reference to a citation<COMMA>Defines an article<COMMA>Defines a title<COMMA>Defines a quote
+Which HTML element is used to define a list of options in a form?<COMMA><select><COMMA><list><COMMA><menu><COMMA><dropdown>
+What HTML tag is used to define a section of content that includes an embedded video?<COMMA><video><COMMA><audio><COMMA><embed><COMMA><object>
+How do you define a clickable image in HTML?<COMMA><a href><img><COMMA><img href><COMMA><link img><COMMA><img a>
+What HTML tag is used to create a section for including an inline frame?<COMMA><iframe><COMMA><embed><COMMA><object><COMMA><include>
+What is the correct HTML tag for defining an embedded object?<COMMA><object><COMMA><embed><COMMA><iframe><COMMA><link>
+What HTML tag is used for defining a footer section?<COMMA><footer><COMMA><bottom><COMMA><end><COMMA><foot>
+What is the purpose of the <pre> tag in HTML?<COMMA>Defines preformatted text<COMMA>Defines a block of code<COMMA>Defines a paragraph<COMMA>Defines a list item
+How do you create a form with a range input field and a time input field in HTML?<COMMA><form><input type="range"><input type="time"></form><COMMA><form><range><time></form><COMMA><input type="range"><input type="time"><COMMA><form><range-input><time-input></form>
+What is the correct way to refer to an external CSS file in HTML?<COMMA><link rel="stylesheet" href="style.css"><COMMA><stylesheet src="style.css"><COMMA><css href="style.css"><COMMA><link src="style.css">
+How do you create a section of content that is emphasized in HTML?<COMMA><em><COMMA><i><COMMA><italic><COMMA><text>
+How do you define a clickable link that leads to a different section of the same page?<COMMA><a href="#section">Link</a><COMMA><link href="#section">Link</a><COMMA><a href="section">Link</a><COMMA><a target="#section">Link</a>
+Which HTML tag is used to create a list item in an unordered list?<COMMA><li><COMMA><ul><COMMA><ol><COMMA><item>
+How do you specify the color of text in an HTML document?<COMMA>style="color: value"<COMMA>color attribute<COMMA>font attribute<COMMA>text-color attribute
+How do you include a link to an external JavaScript file in an HTML document?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><link href="file.js"><COMMA><import src="file.js">
+What HTML element is used to define a section of content with a specific font size?<COMMA><p><COMMA><span><COMMA><div><COMMA><section>
+Which HTML tag is used to define a link that opens a new tab?<COMMA><a target="_blank" href="url">Link</a><COMMA><a href="url" newtab>Link</a><COMMA><a href="url" target="new">Link</a><COMMA><a href="url" open="new">Link</a>
+How do you specify a background image in HTML?<COMMA><body style="background-image:url('image.jpg')"><COMMA><img src="image.jpg"><COMMA><background src="image.jpg"><COMMA><image src="image.jpg">
+What HTML element is used to create a form input field for entering a time?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+What HTML tag is used to define a table header cell?<COMMA><th><COMMA><td><COMMA><tr><COMMA><header>
+What is the correct HTML tag for defining a small print text?<COMMA><small><COMMA><big><COMMA><sub><COMMA><sup>
+How do you create a link that sends an email in HTML?<COMMA><a href="mailto:email@example.com"><COMMA><mail href="email@example.com"><COMMA><sendmail><COMMA><a email="email@example.com">
+What HTML tag is used to define a clickable link to a document?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+What HTML element is used to define a form for submitting data?<COMMA><form><COMMA><submit><COMMA><input><COMMA><button>
+What is the purpose of the <output> tag in HTML?<COMMA>Represents the result of a calculation<COMMA>Defines an input field<COMMA>Creates a button<COMMA>Defines a label
+Which tag is used to define a section of content that can be expanded or collapsed in HTML?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+Which tag is used to define a term in a description list?<COMMA><dt><COMMA><dd><COMMA><dl><COMMA><list>
+How do you create a list item in an ordered list in HTML?<COMMA><li></li><COMMA><item></item><COMMA><listitem></listitem><COMMA><olitem></olitem>
+How do you add a link to a CSS file in HTML?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><import href="styles.css">
+What attribute is used to specify an image's alternative text?<COMMA>alt<COMMA>title<COMMA>desc<COMMA>caption
+Which input type is used to select a file in HTML?<COMMA>file<COMMA>document<COMMA>upload<COMMA>browse
+What HTML element is used to define a form input field for selecting a range?<COMMA><input type="range"><COMMA><input type="text"><COMMA><input type="number"><COMMA><field>
+What is the correct way to include JavaScript in HTML?<COMMA><script><COMMA><javascript><COMMA><js><COMMA><code>
+What HTML tag is used to create a block of preformatted text?<COMMA><pre><COMMA><code><COMMA><script><COMMA><text>
+What HTML tag is used to define a text area for user input?<COMMA><textarea><COMMA><input><COMMA><field><COMMA><form>
+How do you add an external CSS file to an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><stylesheet href="styles.css">
+How do you create a hyperlink that directs to a specific section within the same page?<COMMA><a href="#section">Link</a><COMMA><link href="#section">Link</a><COMMA><a href="section">Link</a><COMMA><a target="#section">Link</a>
+What HTML tag is used to define a form field for entering a time?<COMMA><input type="time"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you create a hyperlink that directs to an external website and opens in a new window?<COMMA><a href="url" target="_blank">Link</a><COMMA><a href="url">Link</a><COMMA><link href="url">Link</a><COMMA><a href="url" target="new">Link</a
+What tag is used to define an inline container for text in HTML?<COMMA><span><COMMA><div><COMMA><section><COMMA><article>
+What tag is used to create a form that can submit data to a server?<COMMA><form><COMMA><input><COMMA><button><COMMA><submit>
+What HTML tag is used to define a section of content that is a block of text formatted as preformatted text?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+What tag is used to create a section that can be toggled in and out?<COMMA><details><COMMA><summary><COMMA><toggle><COMMA><expand>
+What is the purpose of the <blockquote> tag in HTML?<COMMA>Defines a section that is quoted from another source<COMMA>Creates a list<COMMA>Defines a paragraph<COMMA>Inserts a quote
+How do you create a bulleted list in HTML?<COMMA><ul><COMMA><ol><COMMA><list><COMMA><menu>
+What HTML tag is used to define a table header?<COMMA><th><COMMA><header><COMMA><thead><COMMA><table-head>
+How do you create a form field that only accepts numeric input?<COMMA><input type="number"><COMMA><input type="text" pattern="[0-9]+"><COMMA><input type="digits"><COMMA><input type="num">
+What HTML tag is used to create a form field for entering a date range?<COMMA><input type="date" id="start"><input type="date" id="end"><COMMA><input type="text" id="start"><input type="text" id="end"><COMMA><input type="calendar" id="start"><input type="calendar" id="end"><COMMA><field id="start"><field id="end">
+How do you create a form with a hidden input field in HTML?<COMMA><input type="hidden" name="hiddenField"><COMMA><input type="text" name="hiddenField"><COMMA><form><input type="text"></form><COMMA><form><field></field></form>
+What is the correct HTML tag for defining a form?<COMMA><form><COMMA><input><COMMA><button><COMMA><field>
+What is the correct HTML tag for defining a table header cell?<COMMA><th><COMMA><td><COMMA><tr><COMMA><header>
+How do you make a drop-down list with multiple selections in HTML?<COMMA><select multiple><COMMA><dropdown multiple><COMMA><list multiple><COMMA><option select="multiple">
+How do you create a form with a password input field and a date input field in HTML?<COMMA><form><input type="password"><input type="date"></form><COMMA><form><password-input><date-picker></form><COMMA><input type="password"><input type="date"><COMMA><form><password><date></form>
+Which tag is used to display an image in HTML?<COMMA><img><COMMA><picture><COMMA><image><COMMA><src>
+How do you define a multi-line input field in an HTML form?<COMMA><textarea><COMMA><input type="text"><COMMA><input type="multiline"><COMMA><input type="textarea">
+Which HTML element is used to create a hyperlink?<COMMA><a><COMMA><link><COMMA><href><COMMA><hlink>
+What is the purpose of the <small> tag in HTML?<COMMA>Defines smaller text<COMMA>Defines larger text<COMMA>Defines bold text<COMMA>Defines italic text
+What is the correct HTML tag for defining a form field that accepts multiple lines of text?<COMMA><textarea><COMMA><input type="text"><COMMA><text><COMMA><textarea multiline>
+Which HTML tag is used to define a form button?<COMMA><button><COMMA><input><COMMA><submit><COMMA><a>
+How do you create a form with a time input field and a search input field in HTML?<COMMA><form><input type="time"><input type="search"></form><COMMA><form><time><search></form><COMMA><input type="time"><input type="search"><COMMA><form><time-input><search-input></form>
+What HTML element is used to define a form input field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><input type="web"><COMMA><field>
+What tag is used to define a container for other HTML elements?<COMMA><div><COMMA><section><COMMA><group><COMMA><container>
+What HTML tag is used to define a section of content that includes a clickable link to a document?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+How do you specify the font weight of an HTML element?<COMMA>Using the font-weight property<COMMA>Using the style attribute<COMMA>Using the weight attribute<COMMA>Using the text-weight attribute
+Which tag is used to define the main content of a document in HTML5?<COMMA><main><COMMA><content><COMMA><body><COMMA><section>
+What is the purpose of the <mark> tag in HTML?<COMMA>Highlights text<COMMA>Boldens text<COMMA>Italicizes text<COMMA>Underlines text
+How do you specify a section of text that should be rendered as bold?<COMMA><strong><COMMA><bold><COMMA><b><COMMA><text-bold>
+Which attribute is used to specify the URL of a link in HTML?<COMMA>href<COMMA>src<COMMA>link<COMMA>url
+How do you add an image to a webpage in HTML?<COMMA><img src="image.jpg"><COMMA><image src="image.jpg"><COMMA><picture src="image.jpg"><COMMA><img href="image.jpg">
+What HTML tag is used to create a form for entering text?<COMMA><input type="text"><COMMA><textarea><COMMA><field><COMMA><form>
+What is the purpose of the <optgroup> tag in HTML?<COMMA>Groups related options in a dropdown list<COMMA>Creates a group of radio buttons<COMMA>Groups form elements<COMMA>Defines option settings
+What HTML tag is used to create a table cell in an HTML document?<COMMA><td><COMMA><th><COMMA><tr><COMMA><cell>
+What HTML element is used to include an external JavaScript file in an HTML document?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><link href="file.js"><COMMA><import src="file.js">
+How do you create a form input for entering a date in HTML?<COMMA><input type="date"><COMMA><input type="text"><COMMA><field><COMMA><input type="datetime">
+What HTML tag is used to include a JavaScript file in an HTML document?<COMMA><script src="file.js"></script><COMMA><js src="file.js"></js><COMMA><link href="file.js"><COMMA><include src="file.js">
+What HTML tag is used to define a list item within an ordered list?<COMMA><li><COMMA><ol><COMMA><ul><COMMA><item>
+How do you create a section of content that can be expanded or collapsed in HTML?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+What is the purpose of the <abbr> tag in HTML?<COMMA>Defines an abbreviation<COMMA>Defines a hyperlink<COMMA>Defines an image<COMMA>Creates a block
+How do you include an external stylesheet in HTML?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css href="styles.css"><COMMA><stylesheet href="styles.css">
+How do you create a definition list in HTML?<COMMA><dl><dt><dd></dl><COMMA><list><item></list><COMMA><definition><term><description></definition><COMMA><description><term></description>
+How do you create a form with a search input field and a telephone number input field in HTML?<COMMA><form><input type="search"><input type="tel"></form><COMMA><form><search><tel></form><COMMA><input type="search"><input type="tel"><COMMA><form><search-input><tel-input></form>
+What is the purpose of the <dfn> tag in HTML?<COMMA>Defines a term that is being defined<COMMA>Defines a section of content<COMMA>Defines an abbreviation<COMMA>Defines a citation
+What HTML tag is used to create a clickable link to a document within the same website?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+What HTML tag is used to create a section for including a form input field for entering text?<COMMA><input type="text"><COMMA><input type="field"><COMMA><input type="textarea"><COMMA><text>
+What is the correct HTML tag for defining a section of a document that acts as a navigation menu?<COMMA><nav><COMMA><menu><COMMA><header><COMMA><aside>
+What HTML element is used to create a hyperlink that opens in a new tab?<COMMA><a target="_blank"><COMMA><a target="_new"><COMMA><a target="new"><COMMA><a target="blank">
+What is the correct HTML tag for defining an inline frame?<COMMA><iframe><COMMA><frame><COMMA><embed><COMMA><object>
+What HTML element is used to define a section for a block of content with a specific border radius?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What HTML element is used to create a section for including a block of text with a specific text shadow?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What is the correct HTML tag for defining an input control in a form?<COMMA><input><COMMA><form><COMMA><button><COMMA><select>
+What attribute is used to define the width of an image in HTML?<COMMA>width<COMMA>size<COMMA>dimension<COMMA>scale
+How do you create a hyperlink that opens in a new window in HTML?<COMMA><a target="_blank" href="url">Link</a><COMMA><a href="url" newwin>Link</a><COMMA><a href="url" target="new">Link</a><COMMA><a href="url" open="new">Link</a>
+How do you include an external image in an HTML document?<COMMA><img src="image.jpg"><COMMA><picture src="image.jpg"><COMMA><image src="image.jpg"><COMMA><object src="image.jpg">
+What HTML tag is used to include an image in a webpage?<COMMA><img><COMMA><picture><COMMA><image><COMMA><photo>
+What HTML tag is used to create a section for a block of text formatted as preformatted text?<COMMA><pre><COMMA><code><COMMA><text><COMMA><script>
+What does the <em> tag do in HTML?<COMMA>Emphasizes text<COMMA>Bold text<COMMA>Underlines text<COMMA>Changes text color
+How do you create a form with a telephone number input field and a color input field in HTML?<COMMA><form><input type="tel"><input type="color"></form><COMMA><form><tel-input><color-picker></form><COMMA><input type="tel"><input type="color"><COMMA><form><tel><color></form>
+How do you specify the text shadow of an HTML element?<COMMA>Using the text-shadow property<COMMA>Using the style attribute<COMMA>Using the shadow attribute<COMMA>Using the text-style attribute
+How do you include an external JavaScript library in HTML?<COMMA><script src="library.js"></script><COMMA><js src="library.js"></js><COMMA><include src="library.js"></include><COMMA><script href="library.js"></script>
+What is the correct tag for defining a clickable area within an image map?<COMMA><area><COMMA><map><COMMA><link><COMMA><region>
+Which tag is used to define an ordered list in HTML?<COMMA><ol><COMMA><ul><COMMA><li><COMMA><list>
+What is the purpose of the <input> tag in HTML?<COMMA>Defines an input control<COMMA>Defines a button<COMMA>Creates a hyperlink<COMMA>Defines a form
+What is the correct HTML tag for defining a section of a document with related content?<COMMA><section><COMMA><header><COMMA><footer><COMMA><article>
+Which HTML element is used to create a checkbox?<COMMA><input type="checkbox"><COMMA><checkbox><COMMA><input type="radio"><COMMA><check>
+What tag is used to include a video file in an HTML document?<COMMA><video><COMMA><media><COMMA><movie><COMMA><embed>
+How do you create a hyperlink to a specific section of a page?<COMMA><a href="#section"><COMMA><a link="#section"><COMMA><a goto="#section"><COMMA><a href="section">
+How do you include an external script file in your HTML document?<COMMA><script src="script.js"><COMMA><javascript src="script.js"><COMMA><js src="script.js"><COMMA><include src="script.js">
+What is the correct HTML tag for defining a citation?<COMMA><cite><COMMA><blockquote><COMMA><code><COMMA><dfn>
+What HTML element is used to include an external stylesheet in an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"></style><COMMA><script src="styles.css"></script><COMMA><import href="styles.css">
+What does the <span> tag in HTML do?<COMMA>It defines a section in a document<COMMA>It creates a block-level container<COMMA>It defines an image<COMMA>It creates a table
+How do you include metadata in an HTML document?<COMMA><meta><COMMA><header><COMMA><style><COMMA><link>
+How do you create a section of content with a specific border radius in HTML?<COMMA>Using the border-radius property<COMMA>Using the style attribute<COMMA>Using the radius attribute<COMMA>Using the border-curve attribute
+What HTML tag is used to create a section of content that is meant to be a navigation menu?<COMMA><nav><COMMA><header><COMMA><footer><COMMA><section>
+What tag is used to define a link to another webpage in HTML?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+How do you create a section of content that represents a block of text formatted as code in HTML?<COMMA><code><COMMA><pre><COMMA><text><COMMA><script>
+How do you create a table in HTML?<COMMA><table><COMMA><grid><COMMA><form><COMMA><list>
+Which HTML tag is used to define an unordered list?<COMMA><ul><COMMA><ol><COMMA><list><COMMA><menu>
+What does the <title> tag define?<COMMA>Title of the webpage<COMMA>URL of the webpage<COMMA>Author of the webpage<COMMA>Background color of the webpage
+What is the use of the <link> tag in HTML?<COMMA>To link to an external resource<COMMA>To create a hyperlink<COMMA>To link sections of a page<COMMA>To define the style of the page
+How do you create a section of content with a specific border style?<COMMA>Using the border-style property<COMMA>Using the style attribute<COMMA>Using the border attribute<COMMA>Using the outline attribute
+How do you create a form with a color input field in HTML?<COMMA><input type="color"><COMMA><input type="text"><COMMA><select><COMMA><field>
+What HTML tag is used to define a form input field for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to define a section of content that includes a form input field for selecting a number?<COMMA><input type="number"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+How do you specify the border color of an HTML element?<COMMA>Using the border-color property<COMMA>Using the style attribute<COMMA>Using the color attribute<COMMA>Using the border-style attribute
+How do you create a form with a telephone number input field and a date input field in HTML?<COMMA><form><input type="tel"><input type="date"></form><COMMA><form><tel><date></form><COMMA><input type="tel"><input type="date"><COMMA><form><tel-input><date-input></form>
+How do you create a section of content that represents a form input field for entering a file?<COMMA><input type="file"><COMMA><input type="text"><COMMA><input type="document"><COMMA><upload>
+What attribute specifies the height of an image in HTML?<COMMA>height<COMMA>size<COMMA>dimension<COMMA>scale
+What is the correct HTML tag for defining an external resource?<COMMA><link><COMMA><a><COMMA><script><COMMA><embed>
+What is the correct tag for defining a block of code in HTML?<COMMA><code><COMMA><script><COMMA><pre><COMMA><block>
+Which HTML tag is used to create a section of content that can be toggled?<COMMA><details><COMMA><summary><COMMA><toggle><COMMA><expand>
+How do you specify the width and height of an HTML element?<COMMA>Using the width and height attributes<COMMA>Using the style attribute<COMMA>Using the size attribute<COMMA>Using the dimension attribute
+Which tag is used to define the main content area in an HTML document?<COMMA><main><COMMA><section><COMMA><article><COMMA><content>
+What HTML tag is used to include a video file in a webpage?<COMMA><video><COMMA><media><COMMA><movie><COMMA><clip>
+How do you create a section of content that represents a form input field for entering a number?<COMMA><input type="number"><COMMA><input type="text"><COMMA><input type="range"><COMMA><field>
+How do you create a hyperlink in HTML?<COMMA><a href="url">Link Text</a><COMMA><link href="url">Link Text</link><COMMA><hyperlink href="url">Link Text</hyperlink><COMMA><a url="url">Link Text</a>
+How can you embed a YouTube video in HTML?<COMMA><iframe><COMMA><embed><COMMA><video src="youtube"><COMMA><object>
+What is the correct HTML element to specify a header for a document?<COMMA><header><COMMA><h1><COMMA><div><COMMA><section>
+How do you create a form field for entering a color in HTML?<COMMA><input type="color"><COMMA><input type="text"><COMMA><input type="hex"><COMMA><input type="palette">
+What HTML element is used to define a clickable button?<COMMA><button><COMMA><input><COMMA><a><COMMA><submit>
+What does HTML stand for?<COMMA>HyperText Markup Language<COMMA>Hyperlinks Text Markup Language<COMMA>Hyperlinking Text Marking Language<COMMA>HyperTool Markup Language
+How do you specify the size of a font in HTML?<COMMA>style="font-size: size"<COMMA>font attribute<COMMA>size attribute<COMMA>text-size
+How do you create a form with a file input field and a text area in HTML?<COMMA><form><input type="file"><textarea></textarea></form><COMMA><form><file-input><textarea rows="4" cols="50"></textarea></form><COMMA><input type="file"><textarea></textarea><COMMA><form><file><textarea></textarea></form>
+What does the <base> tag in HTML do?<COMMA>Specifies a base URL for relative URLs<COMMA>Defines the base font size<COMMA>Creates a base for styling<COMMA>Sets a default URL
+What HTML tag is used to define a section of content that represents a block of text formatted as code?<COMMA><code><COMMA><pre><COMMA><text><COMMA><script>
+How do you create a form with a text area input field in HTML?<COMMA><textarea><COMMA><input type="text"><COMMA><input type="area"><COMMA><field>
+What HTML element is used to include metadata in a document?<COMMA><meta><COMMA><info><COMMA><data><COMMA><head>
+What HTML tag is used to define an inline-level container for styling purposes?<COMMA><span><COMMA><div><COMMA><section><COMMA><article>
+What does the <form> tag do in HTML?<COMMA>It defines a form for user input<COMMA>It creates a text area<COMMA>It links to external CSS<COMMA>It adds a submit button
+What HTML tag is used to define a section of content that should be hidden by default?<COMMA><details><COMMA><summary><COMMA><section><COMMA><div>
+How do you include a link to an external CSS stylesheet in an HTML document?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"></style><COMMA><script src="styles.css"></script><COMMA><import href="styles.css">
+What is the correct HTML tag for defining a section that is related to another section?<COMMA><aside><COMMA><section><COMMA><header><COMMA><footer>
+What is the correct HTML element for specifying a footer in a document?<COMMA><footer><COMMA><bottom><COMMA><end><COMMA><foot>
+What HTML tag is used to create a form input field for entering a URL?<COMMA><input type="url"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What HTML tag is used to create a section of content with a specific background image?<COMMA>Using the background-image property<COMMA>Using the style attribute<COMMA>Using the image attribute<COMMA>Using the bg-image property
+What HTML tag is used to create a section for including a block of text with a specific margin?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What is the HTML tag for defining an ordered list?<COMMA><ol><COMMA><ul><COMMA><list><COMMA><order>
+Which tag is used to display a table heading in HTML?<COMMA><th><COMMA><tr><COMMA><td><COMMA><header>
+How do you specify the character encoding in an HTML document?<COMMA><meta charset="UTF-8"><COMMA><meta encoding="UTF-8"><COMMA><meta char="UTF-8"><COMMA><meta content="UTF-8">
+How do you create a form with a number input field in HTML?<COMMA><input type="number"><COMMA><input type="text"><COMMA><field></field><COMMA><textarea></textarea>
+What tag is used to create a form input field for entering a date in HTML?<COMMA><input type="date"><COMMA><input type="text"><COMMA><input type="datetime"><COMMA><field>
+How do you create a hyperlink to a specific section within the same page in HTML?<COMMA><a href="#section">Link</a><COMMA><link href="#section">Link</a><COMMA><a href="section">Link</a><COMMA><a target="#section">Link</a>
+What HTML tag is used to define a block-level element for styling purposes?<COMMA><div><COMMA><span><COMMA><section><COMMA><article>
+What HTML tag is used to define a table data cell?<COMMA><td><COMMA><th><COMMA><tr><COMMA><cell>
+What HTML tag is used to create a section for including a form input field for entering a password?<COMMA><input type="password"><COMMA><input type="text"><COMMA><input type="field"><COMMA><password>
+How do you create a form with a textarea and a file input field in HTML?<COMMA><form><textarea></textarea><input type="file"></form><COMMA><form><textarea rows="4" cols="50"></textarea><file-input></file-input></form><COMMA><textarea></textarea><input type="file"><COMMA><form><textarea rows="4" cols="50"></textarea><input type="file"></form>
+What tag is used to define a text area in HTML?<COMMA><textarea><COMMA><input><COMMA><field><COMMA><form>
+What HTML tag is used to create a list item in an unordered list?<COMMA><li><COMMA><ul><COMMA><ol><COMMA><item>
+How do you specify the text indentation of an HTML element?<COMMA>Using the text-indent property<COMMA>Using the style attribute<COMMA>Using the indent attribute<COMMA>Using the text-margin attribute
+Which tag is used to define a footer in an HTML document?<COMMA><footer><COMMA><bottom><COMMA><end><COMMA><foot>
+What HTML tag is used to define a section of content that includes a clickable link to an external resource?<COMMA><a><COMMA><link><COMMA><href><COMMA><url>
+How do you include a video file with multiple sources in HTML?<COMMA><video><source src="video1.mp4"><source src="video2.mp4"></video><COMMA><video src="video.mp4"></video><COMMA><video><source src="video.mp4"></video><COMMA><video><source src="video.mp4" type="video/mp4"></video>
+How do you create a button in HTML?<COMMA><button><COMMA><input type="button"><COMMA><btn><COMMA><button type="submit">
+What is the purpose of the <form> element in HTML?<COMMA>Defines a form for user input<COMMA>Creates a text area<COMMA>Defines a table<COMMA>Links external CSS
+What is the correct HTML tag for defining a table row?<COMMA><tr><COMMA><td><COMMA><table><COMMA><th>
+Which element is used to group table rows in HTML?<COMMA><tbody><COMMA><thead><COMMA><tfoot><COMMA><rowgroup>
+How do you create a multi-line text area in an HTML form?<COMMA><textarea></textarea><COMMA><input type="text" multiline><COMMA><textarea rows="4" cols="50"></textarea><COMMA><textbox></textbox>
+What is the purpose of the <s> tag in HTML?<COMMA>Represents text that is no longer accurate or relevant<COMMA>Defines strong text<COMMA>Defines italic text<COMMA>Creates a line through text
+How do you include a CSS stylesheet in an HTML document?<COMMA><link rel="stylesheet" href="style.css"><COMMA><style src="style.css"><COMMA><css href="style.css"><COMMA><import href="style.css">
+Which tag is used to define a table cell in HTML?<COMMA><td><COMMA><tr><COMMA><th><COMMA><table>
+What HTML tag is used to create a block of code in an HTML document?<COMMA><code><COMMA><pre><COMMA><script><COMMA><text>
+How do you specify the background color of an HTML element?<COMMA>Using the style attribute<COMMA>Using the bgcolor attribute<COMMA>Using the background-color property<COMMA>Using the color attribute
+What HTML element is used to create a section for including a block of text with a specific background color?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you create a form with a file input field and a URL input field in HTML?<COMMA><form><input type="file"><input type="url"></form><COMMA><form><file-input><url-input></form><COMMA><input type="file"><input type="url"><COMMA><form><file><url></form>
+What is the purpose of the <table> tag in HTML?<COMMA>Defines a table<COMMA>Defines a row<COMMA>Defines a cell<COMMA>Defines a header
+Which tag is used to define a form in HTML?<COMMA><form><COMMA><input><COMMA><fieldset><COMMA><formaction>
+What HTML element is used to define a section of content that can be independently scrolled?<COMMA><div><COMMA><section><COMMA><article><COMMA><scroll>
+How do you create a hyperlink that opens a new tab?<COMMA><a target="_blank" href="url">Link</a><COMMA><a href="url" target="new">Link</a><COMMA><a href="url" open="new">Link</a><COMMA><a href="url" newtab>Link</a>
+How do you specify an image to be used as a link in HTML?<COMMA><a href="url"><img src="image.jpg"></a><COMMA><img href="url"><COMMA><a src="image.jpg" href="url"></a><COMMA><link href="url" src="image.jpg">
+How do you include a video in an HTML document?<COMMA><video src="video.mp4"></video><COMMA><media src="video.mp4"></media><COMMA><film src="video.mp4"></film><COMMA><movie src="video.mp4"></movie>
+How do you specify the font size of an HTML element?<COMMA>Using the style attribute<COMMA>Using the size attribute<COMMA>Using the font-size attribute<COMMA>Using the text-size attribute
+What is the purpose of the <summary> tag in HTML?<COMMA>Defines a heading for a <details> element<COMMA>Defines an image<COMMA>Defines a hyperlink<COMMA>Defines a section of content
+How do you include an external script in an HTML document?<COMMA><script src="script.js"></script><COMMA><js src="script.js"></js><COMMA><link href="script.js"><COMMA><import src="script.js">
+Which attribute is used to specify the destination URL for a hyperlink?<COMMA>href<COMMA>src<COMMA>link<COMMA>destination
+What is the purpose of the <del> tag in HTML?<COMMA>Represents deleted text<COMMA>Represents emphasized text<COMMA>Represents new text<COMMA>Represents important text
+How do you create a form with a file input field and a number input field in HTML?<COMMA><form><input type="file"><input type="number"></form><COMMA><form><file-input><number-input></form><COMMA><input type="file"><input type="number"><COMMA><form><file><number></form>
+How do you create a form with a search input field and a color input field in HTML?<COMMA><form><input type="search"><input type="color"></form><COMMA><form><search><color></form><COMMA><input type="search"><input type="color"><COMMA><form><search-input><color-picker></form>
+What is the correct syntax for including an image in HTML?<COMMA><img src="image.jpg"><COMMA><image src="image.jpg"><COMMA><picture src="image.jpg"><COMMA><img href="image.jpg">
+How do you specify a background color for a section in HTML?<COMMA>Using the background-color property<COMMA>Using the bg-color property<COMMA>Using the color property<COMMA>Using the background property
+Which tag is used to create an input field in HTML?<COMMA><input><COMMA><text><COMMA><form><COMMA><field>
+What HTML tag is used to define a section of content that provides a description?<COMMA><description><COMMA><details><COMMA><summary><COMMA><explanation>
+What HTML tag is used to define the footer of a document?<COMMA><footer><COMMA><bottom><COMMA><end><COMMA><foot>
+What HTML tag is used to create a section of content with a specific role or purpose?<COMMA><aside><COMMA><section><COMMA><article><COMMA><div>
+What HTML tag is used to create a section for including a block of text with a specific font size?<COMMA><p><COMMA><span><COMMA><div><COMMA><section>
+How do you create a list with numbered items in HTML?<COMMA><ol><COMMA><ul><COMMA><list><COMMA><numbered>
+What HTML tag is used to define a block of code in an HTML document?<COMMA><code><COMMA><pre><COMMA><script><COMMA><text>
+What HTML tag is used to define a form field for selecting a date and time?<COMMA><input type="datetime-local"><COMMA><input type="text"><COMMA><input type="date"><COMMA><field>
+How do you create a form input field for entering a URL in HTML?<COMMA><input type="url"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+How do you include a video in an HTML page?<COMMA><video src="video.mp4" controls><COMMA><movie src="video.mp4"><COMMA><film src="video.mp4"><COMMA><media src="video.mp4">
+How do you create a section of content that is bolded in HTML?<COMMA><strong><COMMA><bold><COMMA><b><COMMA><text>
+How do you define a section for metadata in an HTML document?<COMMA><head><COMMA><body><COMMA><footer><COMMA><header>
+What HTML tag is used to create a section for including form controls?<COMMA><form><COMMA><fieldset><COMMA><controls><COMMA><section>
+What HTML tag is used for creating a form with a file upload option?<COMMA><input type="file"><COMMA><upload><COMMA><form file><COMMA><file>
+What tag is used to create a block of code that should be formatted with indentation in HTML?<COMMA><pre><COMMA><code><COMMA><script><COMMA><block>
+What HTML tag is used to define a table cell that spans multiple columns?<COMMA><td colspan="2"><COMMA><th colspan="2"><COMMA><tr colspan="2"><COMMA><cell colspan="2">
+How do you create a section of content with a specific margin in HTML?<COMMA>Using the margin property<COMMA>Using the style attribute<COMMA>Using the padding attribute<COMMA>Using the space attribute
+What HTML tag is used to define a form input field for entering an email address?<COMMA><input type="email"><COMMA><input type="text"><COMMA><input type="mail"><COMMA><email>
+How do you create a link that targets a specific section of a page?<COMMA><a href="#section"><COMMA><a target="#section"><COMMA><link href="#section"><COMMA><a goto="#section">
+How do you create a section that can be toggled in HTML?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+How do you create a section of content that is related but separate from the main content?<COMMA><aside><COMMA><section><COMMA><article><COMMA><main>
+What is the correct tag for creating a numbered list?<COMMA><ol><COMMA><ul><COMMA><li><COMMA><list>
+How do you create a section of content with a specific font family?<COMMA>Using the font-family property<COMMA>Using the style attribute<COMMA>Using the family attribute<COMMA>Using the text-family attribute
+What is the correct syntax for creating a dropdown list?<COMMA><select><option></select><COMMA><dropdown><option></dropdown><COMMA><list><item></list><COMMA><option><select></option>
+How do you specify the alignment of text in an HTML document?<COMMA>style="text-align: value"<COMMA>align attribute<COMMA>text-align attribute<COMMA>text attribute
+What is the purpose of the <time> tag in HTML?<COMMA>Represents a specific time or date<COMMA>Creates a clock element<COMMA>Defines a timeline<COMMA>Displays time passed
+What HTML tag is used to define a section of content that can be styled with CSS?<COMMA><div><COMMA><section><COMMA><span><COMMA><block>
+How do you add a link to an email address in HTML?<COMMA><a href="mailto:example@example.com">Email</a><COMMA><a href="email@example.com">Email</a><COMMA><a href="contact@example.com">Email</a><COMMA><a href="mailto:contact@example.com">Email</a>
+What is the correct HTML tag for inserting a video?<COMMA><video><COMMA><movie><COMMA><media><COMMA><vid>
+How do you specify a custom font for an HTML element?<COMMA>Using the font-family property<COMMA>Using the font attribute<COMMA>Using the style attribute<COMMA>Using the type attribute
+How do you create a form with a color picker in HTML?<COMMA><input type="color"><COMMA><form><color-picker></color-picker></form><COMMA><color><input></color><COMMA><input type="text" pattern="color">
+What HTML tag is used to create a section for including a block of text with a specific background image?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+What is the correct HTML tag for defining an ordered list?<COMMA><ol><COMMA><ul><COMMA><list><COMMA><items>
+How do you include an image in an HTML document?<COMMA><img src="url"><COMMA><image src="url"><COMMA><picture src="url"><COMMA><img href="url">
+What is the purpose of the <textarea> tag in HTML?<COMMA>Defines a multi-line text input field<COMMA>Defines a single-line text input field<COMMA>Defines a button<COMMA>Defines a checkbox
+Which input type defines a slider control in HTML?<COMMA>range<COMMA>slider<COMMA>scroll<COMMA>input type="scrollbar"
+How do you create a section in HTML that should be displayed as a block-level element?<COMMA><div><COMMA><span><COMMA><a><COMMA><p>
+What HTML tag is used to create a table row?<COMMA><tr><COMMA><td><COMMA><th><COMMA><row>
+How do you create a form input field for a URL in HTML?<COMMA><input type="url"><COMMA><input type="text"><COMMA><input type="field"><COMMA><textarea>
+Which HTML element is used to create a horizontal rule or line?<COMMA><hr><COMMA><br><COMMA><line><COMMA><divider>
+What tag is used to include an image in an HTML document?<COMMA><img><COMMA><picture><COMMA><image><COMMA><figure>
+How do you create a form with a range input field in HTML?<COMMA><input type="range"><COMMA><input type="text"><COMMA><input type="number"><COMMA><field>
+Which tag is used to define the footer of a document or section in HTML5?<COMMA><footer><COMMA><foot><COMMA><end><COMMA><bottom>
+How do you create a text area in an HTML form?<COMMA><textarea><COMMA><input type="text"><COMMA><field><COMMA><input>
+What HTML tag is used to create a text input field for entering a telephone number?<COMMA><input type="tel"><COMMA><input type="text"><COMMA><textarea><COMMA><field>
+What is the correct HTML tag for defining a definition term in a definition list?<COMMA><dt><COMMA><dd><COMMA><li><COMMA><dl>
+What is the correct HTML tag for defining a link to a webpage?<COMMA><a><COMMA><link><COMMA><url><COMMA><button>
+How do you add a CSS style to a specific HTML element?<COMMA>Using the style attribute<COMMA>Using a <style> tag<COMMA>Using a <link> tag<COMMA>Using a <script> tag
+What HTML element is used to define a caption for a table?<COMMA><caption><COMMA><title><COMMA><header><COMMA><legend>
+How do you create a table with multiple rows in HTML?<COMMA><table><tr><td></td></tr></table><COMMA><table><row><cell></cell></row></table><COMMA><table><tr><th></th></tr></table><COMMA><table><row><column></column></row></table>
+How do you specify the alternative text for an image in HTML?<COMMA>Using the alt attribute<COMMA>Using the text attribute<COMMA>Using the description attribute<COMMA>Using the title attribute
+How do you create a form with a file input field and a search input field in HTML?<COMMA><form><input type="file"><input type="search"></form><COMMA><form><file-input><search-input></form><COMMA><input type="file"><input type="search"><COMMA><form><file><search></form>
+What HTML tag is used to define a form input for entering a search query?<COMMA><input type="search"><COMMA><input type="text"><COMMA><search><COMMA><field>
+What HTML element is used to include a section of content with a specific background color?<COMMA><div><COMMA><section><COMMA><header><COMMA><article>
+How do you create a button that triggers a JavaScript function in HTML?<COMMA><button onclick="function()">Click</button><COMMA><input type="button" onclick="function()" value="Click"><COMMA><a href="javascript:function()">Click</a><COMMA><button type="button">Click</button>
+How do you specify the height and width of an iframe in HTML?<COMMA>height and width attributes<COMMA>size attribute<COMMA>dimensions attribute<COMMA>iframe-size
+What is the correct tag for defining a link to an external stylesheet?<COMMA><link rel="stylesheet" href="styles.css"><COMMA><style src="styles.css"><COMMA><css link="styles.css"><COMMA><stylesheet href="styles.css">
+What HTML tag is used to define a section of content that can be expanded or collapsed?<COMMA><details><COMMA><summary><COMMA><expand><COMMA><toggle>
+How do you create a form with a search input field in HTML?<COMMA><input type="search"><COMMA><input type="text"><COMMA><input type="query"><COMMA><search>
+How do you include a background image in an HTML document?<COMMA>Using the background-image property<COMMA>Using the style attribute<COMMA>Using the image attribute<COMMA>Using the bg-image attribute
+How do you create a form with a number input field that accepts decimal values in HTML?<COMMA><input type="number" step="0.01"><COMMA><input type="text"><COMMA><input type="decimal"><COMMA><field>
+What HTML element is used to define a section in a document?<COMMA><section><COMMA><div><COMMA><span><COMMA><header>
+What is the HTML tag used to define a form?<COMMA><form><COMMA><field><COMMA><input><COMMA><submit>
+What HTML tag is used to include a script in an HTML document?<COMMA><script><COMMA><js><COMMA><code><COMMA><program>

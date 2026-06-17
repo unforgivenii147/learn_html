@@ -1,0 +1,1010 @@
+How do you set the background color to honeydew?<COMMA>background-color: honeydew<COMMA>bg-color: honeydew<COMMA>background: honeydew<COMMA>color: honeydew
+How do you create a CSS rule for elements that are not visited?<COMMA>Use the ':link' pseudo-class<COMMA>Use the ':visited' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':hover' pseudo-class
+How do you apply a CSS style to all `<p>` elements?<COMMA>p { }<COMMA>all-p { }<COMMA>paragraph { }<COMMA>text { }
+What property is used to set the visibility of an element to hidden?<COMMA>visibility: hidden<COMMA>display: none<COMMA>opacity: 0<COMMA>hidden: true
+How do you set a fixed position for an element?<COMMA>position: fixed<COMMA>position: absolute<COMMA>position: relative<COMMA>position: static
+What property is used to set the border style to double?<COMMA>border-style: double<COMMA>border: double<COMMA>border-color: double<COMMA>border-thickness: double
+How do you set the text color to navy?<COMMA>color: navy<COMMA>text-color: navy<COMMA>font-color: navy<COMMA>text: navy
+How do you apply a style to an element with a specific ID?<COMMA>Use the '#' prefix followed by the ID<COMMA>Use the '.' prefix followed by the ID<COMMA>Use the 'ID' keyword<COMMA>Use the '@' symbol followed by the ID
+How do you set the background color to light gray?<COMMA>background-color: lightgray<COMMA>bg-color: lightgray<COMMA>background: lightgray<COMMA>color: lightgray
+How do you set the width of an element to be 50% of its container?<COMMA>Use 'width: 50%'<COMMA>Use 'width: 50px'<COMMA>Use 'width: auto'<COMMA>Use 'width: 50vw'
+How do you apply a hover effect to a button?<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':visited' pseudo-class<COMMA>Use the ':active' pseudo-class
+Which property is used to adjust the space between an element's border and its content?<COMMA>padding<COMMA>margin<COMMA>spacing<COMMA>border-spacing
+What is the purpose of the 'float' property in CSS?<COMMA>To position an element to the left or right of its container<COMMA>To set the element's height<COMMA>To adjust the element's background color<COMMA>To set the element's width
+How do you create a grid with 4 rows and equal height?<COMMA>grid-template-rows: repeat(4, 1fr)<COMMA>grid-rows: 4<COMMA>rows: 4<COMMA>grid-template: rows 4
+What does the 'word-break' property do?<COMMA>Specifies how words should break when reaching the end of a line<COMMA>Sets the text color<COMMA>Sets the font size<COMMA>Sets the text alignment
+What property is used to control the spacing between lines of text?<COMMA>line-height<COMMA>letter-spacing<COMMA>word-spacing<COMMA>text-spacing
+How do you set the font weight to 400?<COMMA>font-weight: 400<COMMA>text-weight: 400<COMMA>weight: 400<COMMA>font-style: 400
+What property is used to set the font size of an element?<COMMA>font-size<COMMA>font<COMMA>text-size<COMMA>font-style
+How do you set the text color to medium slate blue?<COMMA>color: mediumslateblue<COMMA>text-color: mediumslateblue<COMMA>font-color: mediumslateblue<COMMA>text: mediumslateblue
+How do you set the text color to magenta?<COMMA>color: magenta<COMMA>text-color: magenta<COMMA>font-color: magenta<COMMA>text: magenta
+How do you set a margin for the bottom of an element?<COMMA>margin-bottom<COMMA>bottom-margin<COMMA>margin<COMMA>spacing
+How do you set the font weight to 900?<COMMA>font-weight: 900<COMMA>text-weight: 900<COMMA>weight: 900<COMMA>font-style: 900
+What does the `text-indent` property do?<COMMA>Sets the indentation of the first line of text<COMMA>Aligns text<COMMA>Sets the color of text<COMMA>Adjusts text spacing
+What does the 'column-count' property do?<COMMA>Specifies the number of columns in a multi-column layout<COMMA>Sets the number of rows in a table<COMMA>Sets the number of columns in a table<COMMA>Sets the alignment of columns
+What does the `background-color` property do?<COMMA>Sets the background color of an element<COMMA>Defines background image<COMMA>Controls background size<COMMA>Adjusts background position
+What does the 'min-width' property do?<COMMA>Sets the minimum width of an element<COMMA>Sets the maximum width of an element<COMMA>Sets the width of an element<COMMA>Sets the height of an element
+How do you apply a border to all sides of an element?<COMMA>border<COMMA>border-style<COMMA>border-all<COMMA>all-border
+How do you set the background image to cover the element?<COMMA>background-size: cover<COMMA>background: cover<COMMA>background-image: cover<COMMA>cover-image: true
+How do you set the text alignment to center?<COMMA>text-align: center<COMMA>align-text: center<COMMA>center-align: true<COMMA>text-center: true
+How do you specify the background color in CSS?<COMMA>Use 'background-color'<COMMA>Use 'color'<COMMA>Use 'border-color'<COMMA>Use 'font-size'
+What property is used to set the spacing between lines of text?<COMMA>line-height<COMMA>text-spacing<COMMA>letter-spacing<COMMA>word-spacing
+What does the 'pointer-events' property do?<COMMA>Controls how an element interacts with mouse events<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the border style of an element
+How do you set the position of an element to absolute?<COMMA>position: absolute<COMMA>position: fixed<COMMA>position: relative<COMMA>position: static
+How do you set the font size to 18 pixels?<COMMA>font-size: 18px<COMMA>font-size: 18<COMMA>size: 18px<COMMA>text-size: 18px
+How do you set the background color to plum?<COMMA>background-color: plum<COMMA>bg-color: plum<COMMA>background: plum<COMMA>color: plum
+How do you remove the default margin and padding from all elements?<COMMA>Use the 'margin: 0; padding: 0;' property<COMMA>Use the 'margin: auto; padding: auto;' property<COMMA>Use the 'border: 0;' property<COMMA>Use the 'box-sizing: border-box;' property
+How do you set a fixed height for an element?<COMMA>height: 100px<COMMA>size: 100px<COMMA>height: fixed<COMMA>fixed-height: 100px
+How do you make an element float to the right?<COMMA>float: right<COMMA>align: right<COMMA>position: right<COMMA>text-align: right
+Which property is used to set the border style to dashed?<COMMA>border-style: dashed<COMMA>border: dashed<COMMA>border-color: dashed<COMMA>border-thickness: dashed
+What property is used to set the space between the content and border of an element?<COMMA>padding<COMMA>margin<COMMA>border-spacing<COMMA>spacing
+What does the 'content' property do?<COMMA>Inserts content into an element using pseudo-elements<COMMA>Sets the text content of an element<COMMA>Sets the background content of an element<COMMA>Sets the border content of an element
+How do you set an element to be displayed as a block-level element?<COMMA>Use 'display: block'<COMMA>Use 'display: inline'<COMMA>Use 'display: flex'<COMMA>Use 'display: grid'
+What is the purpose of the 'cursor' property?<COMMA>Sets the type of cursor to be displayed<COMMA>Sets the background color<COMMA>Changes the border style<COMMA>Controls the element's size
+How do you set the padding to 0 on all sides?<COMMA>padding: 0<COMMA>padding-all: 0<COMMA>space: 0<COMMA>padding: 0 0
+How do you set the border style?<COMMA>border-style<COMMA>border<COMMA>border-type<COMMA>style
+How do you apply a style to elements based on their attribute values?<COMMA>Use attribute selectors<COMMA>Use class selectors<COMMA>Use ID selectors<COMMA>Use type selectors
+What property is used to set the grid gap to 10 pixels?<COMMA>grid-gap: 10px<COMMA>gap: 10px<COMMA>grid-spacing: 10px<COMMA>spacing: 10px
+How do you set the display property to grid with rows and columns?<COMMA>display: grid<COMMA>display: flex<COMMA>display: inline<COMMA>display: block
+What property is used to set the width of the top margin?<COMMA>margin-top<COMMA>top-margin<COMMA>margin<COMMA>spacing
+What property is used to set the text color?<COMMA>color<COMMA>text-color<COMMA>font-color<COMMA>background-color
+What is the purpose of the 'min-width' property?<COMMA>Sets the minimum width of an element<COMMA>Sets the maximum width of an element<COMMA>Sets the height of an element<COMMA>Sets the border width of an element
+What property is used to set the height of an element?<COMMA>height<COMMA>size<COMMA>height-value<COMMA>specific-height
+Which property is used to set the shadow for text?<COMMA>text-shadow<COMMA>shadow<COMMA>font-shadow<COMMA>text-effect
+How do you create a CSS rule that targets an element with multiple classes?<COMMA>Use both class names separated by a period<COMMA>Use a comma between the class names<COMMA>Use a space between the class names<COMMA>Use a plus sign between the class names
+What is the purpose of the 'overflow-x' property?<COMMA>Controls horizontal overflow of content<COMMA>Controls vertical overflow of content<COMMA>Sets the width of the element<COMMA>Sets the height of the element
+What property controls the spacing between grid rows?<COMMA>row-gap<COMMA>spacing<COMMA>grid-gap<COMMA>gap
+What property is used to set a fixed width for an element?<COMMA>width<COMMA>size<COMMA>fixed-width<COMMA>width-size
+How do you specify the background position of an element?<COMMA>Use 'background-position'<COMMA>Use 'background-size'<COMMA>Use 'background-color'<COMMA>Use 'background-repeat'
+How do you set the margin to 10 pixels on the top, 20 pixels on the right, 30 pixels on the bottom, and 40 pixels on the left?<COMMA>margin: 10px 20px 30px 40px<COMMA>margin: 10px 40px 30px 20px<COMMA>margin: 10px 20px 30px 40px<COMMA>margin: 10px 20px 40px 30px
+How do you specify the visibility of an element in CSS?<COMMA>Use 'visibility'<COMMA>Use 'display'<COMMA>Use 'opacity'<COMMA>Use 'overflow'
+What does the 'display' property do?<COMMA>Specifies the display behavior of an element (e.g., block, inline)<COMMA>Sets the font size<COMMA>Sets the color of the text<COMMA>Sets the size of the element
+How do you create a CSS rule that targets an element based on its nth-child position?<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+What does the `overflow-x` property do?<COMMA>Controls horizontal overflow of content<COMMA>Sets vertical overflow<COMMA>Defines element size<COMMA>Adjusts content visibility
+How do you set the grid gap to 20 pixels?<COMMA>grid-gap: 20px<COMMA>gap: 20px<COMMA>grid-spacing: 20px<COMMA>spacing: 20px
+How do you apply a gradient background to an element?<COMMA>background: linear-gradient(to right, red, blue)<COMMA>background-color: gradient(red, blue)<COMMA>gradient: red to blue<COMMA>background-gradient: red blue
+What property is used to set the background color to wheat?<COMMA>background-color: wheat<COMMA>bg-color: wheat<COMMA>background: wheat<COMMA>color: wheat
+How do you set the text color to light pink?<COMMA>color: lightpink<COMMA>text-color: lightpink<COMMA>font-color: lightpink<COMMA>text: lightpink
+How do you apply styles to child elements?<COMMA>element > child { }<COMMA>element :child { }<COMMA>element + child { }<COMMA>element * child { }
+How do you set the text alignment to right?<COMMA>text-align: right<COMMA>text-align: end<COMMA>text-right: true<COMMA>align-text: right
+How do you set the background color to light pink?<COMMA>background-color: lightpink<COMMA>bg-color: lightpink<COMMA>background: lightpink<COMMA>color: lightpink
+What property is used to set the text shadow to 6 pixels horizontal, 6 pixels vertical, and rgba(255, 20, 147, 0.4)?<COMMA>text-shadow: 6px 6px rgba(255, 20, 147, 0.4)<COMMA>shadow: 6px 6px rgba(255, 20, 147, 0.4)<COMMA>text-effect: 6px 6px rgba(255, 20, 147, 0.4)<COMMA>font-shadow: 6px 6px rgba(255, 20, 147, 0.4)
+How do you set the text color to light blue?<COMMA>color: lightblue<COMMA>text-color: lightblue<COMMA>font-color: lightblue<COMMA>text: lightblue
+What is the purpose of the 'list-style-type' property?<COMMA>Sets the type of list item marker<COMMA>Sets the color of list items<COMMA>Adjusts the padding of list items<COMMA>Controls the alignment of list items
+What property is used to set the grid column gap to 15 pixels?<COMMA>grid-column-gap: 15px<COMMA>gap: 15px<COMMA>grid-spacing: 15px<COMMA>column-gap: 15px
+What property is used to set the background color to navy?<COMMA>background-color: navy<COMMA>bg-color: navy<COMMA>background: navy<COMMA>color: navy
+What does the 'font-size' property do?<COMMA>Sets the size of the font<COMMA>Sets the style of the font<COMMA>Sets the weight of the font<COMMA>Sets the color of the font
+Which property is used to set the display style of an element to none?<COMMA>display: none<COMMA>visibility: hidden<COMMA>position: none<COMMA>float: none
+How do you create a CSS rule that applies to a specific attribute value?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the universal selector
+What does the `box-sizing` property do?<COMMA>Controls how the total width and height of an element is calculated<COMMA>Sets the size of the box<COMMA>Adjusts box shadow<COMMA>Defines box position
+What property is used to set the background color to white?<COMMA>background-color: white<COMMA>bg-color: white<COMMA>background: white<COMMA>color: white
+How do you set the text color to green?<COMMA>color: green<COMMA>text-color: green<COMMA>font-color: green<COMMA>text: green
+How do you set the background color to lightgray?<COMMA>background-color: lightgray<COMMA>bg-color: lightgray<COMMA>background: lightgray<COMMA>color: lightgray
+What property is used to set the spacing between rows in a multi-column layout?<COMMA>column-gap<COMMA>gap<COMMA>row-gap<COMMA>column-spacing
+What property is used to set the color of the border?<COMMA>border-color<COMMA>border<COMMA>color<COMMA>border-style
+Which property controls the transparency of an element?<COMMA>opacity<COMMA>visibility<COMMA>background-color<COMMA>filter
+What is the purpose of the 'max-width' property?<COMMA>Sets the maximum width of an element<COMMA>Sets the minimum width of an element<COMMA>Sets the width of an element<COMMA>Sets the height of an element
+What is the purpose of the 'text-decoration' property?<COMMA>Sets decorations on text (e.g., underline)<COMMA>Sets the font size<COMMA>Sets the text color<COMMA>Sets the text alignment
+Which property is used to set the size of a border?<COMMA>border-width<COMMA>border<COMMA>border-size<COMMA>border-style
+What does the `grid-column` property do in CSS Grid?<COMMA>Defines the size and location of a grid item across columns<COMMA>Sets the number of columns<COMMA>Controls grid spacing<COMMA>Aligns grid items
+What property is used to set the grid template columns to 3 equal parts?<COMMA>grid-template-columns: repeat(3, 1fr)<COMMA>grid-columns: 3<COMMA>grid-template: columns 3<COMMA>columns: 3
+How do you specify the maximum height of an element?<COMMA>Use 'max-height'<COMMA>Use 'min-height'<COMMA>Use 'height'<COMMA>Use 'width'
+How do you create a grid layout with rows of varying heights?<COMMA>grid-template-rows: 100px auto 200px<COMMA>rows: 100px 200px<COMMA>grid-rows: auto<COMMA>display: grid; row-height: varying
+How do you set a border to an element with a specific width?<COMMA>Use 'border-width: width'<COMMA>Use 'border: width color style'<COMMA>Use 'border-color: color'<COMMA>Use 'border-style: style'
+How do you create a grid layout with three columns of equal width?<COMMA>grid-template-columns: repeat(3, 1fr)<COMMA>grid-columns: equal<COMMA>display: grid; columns: 3<COMMA>grid-template: 3columns
+How do you create a border with a double style?<COMMA>border-style: double<COMMA>border: double<COMMA>border-color: double<COMMA>border-thickness: double
+How do you adjust the space between lines of text?<COMMA>line-height<COMMA>text-spacing<COMMA>letter-spacing<COMMA>word-spacing
+How do you create a CSS rule for the last element in a container?<COMMA>:last-of-type<COMMA>:last<COMMA>:end<COMMA>:final
+How do you set the border radius to 20 pixels on the top-left and bottom-right corners?<COMMA>border-radius: 20px 0 20px 0<COMMA>border-radius: 20px 20px 0 0<COMMA>border-radius: 20px<COMMA>corner-radius: 20px
+What property is used to create space between items in a flex container?<COMMA>gap<COMMA>item-spacing<COMMA>space-between<COMMA>flex-gap
+What property is used to set the grid item to span multiple columns?<COMMA>grid-column: span 2<COMMA>column-span: 2<COMMA>item-column: 2<COMMA>grid-span: 2
+How do you create a responsive design for different screen sizes?<COMMA>Media queries<COMMA>Responsive layout<COMMA>Flexible grid<COMMA>Adaptive design
+Which property is used to set the background image to cover the entire element?<COMMA>background-size: cover<COMMA>background: cover<COMMA>background-image: cover<COMMA>bg-size: cover
+How do you set the background color to light coral?<COMMA>background-color: lightcoral<COMMA>bg-color: lightcoral<COMMA>background: lightcoral<COMMA>color: lightcoral
+Which property is used to adjust the space between words?<COMMA>word-spacing<COMMA>letter-spacing<COMMA>line-height<COMMA>text-spacing
+What property is used to set the height to 100 pixels?<COMMA>height: 100px<COMMA>element-height: 100px<COMMA>size: 100px<COMMA>height: 100
+What property is used to set the shadow of an element?<COMMA>box-shadow<COMMA>shadow<COMMA>element-shadow<COMMA>effect-shadow
+What does the 'border-collapse' property do in a table?<COMMA>Specifies whether table borders are collapsed into a single border<COMMA>Specifies the width of the table borders<COMMA>Specifies the color of the table borders<COMMA>Specifies the style of the table borders
+How do you create a style that applies to the last child element?<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+How do you create a CSS rule for all elements with a specific attribute?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the universal selector
+What property is used to control the text alignment in a flex container?<COMMA>align-items<COMMA>text-align<COMMA>justify-content<COMMA>align-content
+How do you apply styles to the first line of a block of text?<COMMA>Use the '::first-line' pseudo-element<COMMA>Use the '::first-letter' pseudo-element<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class
+What does the 'grid-template' property do in a CSS grid?<COMMA>Defines both rows and columns in a grid<COMMA>Defines only rows in a grid<COMMA>Defines only columns in a grid<COMMA>Sets the alignment of grid items
+How do you create a CSS rule for the first child element in a container?<COMMA>:first-child<COMMA>:first<COMMA>:start<COMMA>:beginning
+What does the `overflow-y` property do?<COMMA>Controls vertical overflow of content<COMMA>Sets horizontal overflow<COMMA>Adjusts background overflow<COMMA>Content visibility
+How do you set the padding to 5 pixels on the top and 10 pixels on the left and right?<COMMA>padding: 5px 10px<COMMA>padding: 5px 10px 10px<COMMA>padding: 10px 5px<COMMA>padding: 5px 10px 5px
+How do you set the border style of an element to dotted?<COMMA>border-style: dotted<COMMA>border: dotted<COMMA>border-color: dotted<COMMA>border-thickness: dotted
+How do you set the space between an element's border and its content?<COMMA>padding<COMMA>margin<COMMA>border-spacing<COMMA>gap
+How do you create a CSS rule for the last child element?<COMMA>:last-child<COMMA>:end-child<COMMA>:final-child<COMMA>:last-of-type
+What is the purpose of the 'transition' property?<COMMA>Defines how property changes are animated<COMMA>Sets the border style<COMMA>Adjusts the element's padding<COMMA>Controls the visibility of an element
+What is the function of the 'text-indent' property?<COMMA>Sets the indentation of the first line of text<COMMA>Sets the alignment of the text<COMMA>Sets the color of the text<COMMA>Sets the spacing between lines of text
+What does the `visibility` property do in CSS?<COMMA>Controls whether an element is visible or hidden<COMMA>Sets element size<COMMA>Adjusts border style<COMMA>Defines element opacity
+What property is used to set the grid gap to 20 pixels?<COMMA>grid-gap: 20px<COMMA>gap: 20px<COMMA>grid-spacing: 20px<COMMA>spacing: 20px
+How do you make text appear as a block element?<COMMA>display: block<COMMA>visibility: block<COMMA>position: block<COMMA>float: block
+How do you set the background color to olive?<COMMA>background-color: olive<COMMA>bg-color: olive<COMMA>background: olive<COMMA>color: olive
+How do you set the background color to green?<COMMA>background-color: green<COMMA>bg-color: green<COMMA>background: green<COMMA>color: green
+How do you apply a CSS rule to all elements of a certain type?<COMMA>element { }<COMMA>.element { }<COMMA>#element { }<COMMA>element-class { }
+What is the purpose of the 'background-attachment' property?<COMMA>Specifies whether the background image scrolls with the page<COMMA>Sets the size of the background image<COMMA>Sets the position of the background image<COMMA>Specifies how the background image should be repeated
+How do you set the width to 80 pixels?<COMMA>width: 80px<COMMA>size: 80px<COMMA>element-width: 80px<COMMA>width: 80
+What property is used to set the border style to solid?<COMMA>border-style: solid<COMMA>border: solid<COMMA>border-color: solid<COMMA>border-thickness: solid
+How do you set the font weight to bold?<COMMA>font-weight: bold<COMMA>font-style: bold<COMMA>text-weight: bold<COMMA>font: bold
+How do you create a multi-column layout with a specific number of columns?<COMMA>column-count<COMMA>columns<COMMA>multi-columns<COMMA>count-columns
+How do you apply a CSS style to an element with a specific ID?<COMMA>#id { }<COMMA>id { }<COMMA>.id { }<COMMA>element#id { }
+How do you set the display property to inline-flex?<COMMA>display: inline-flex<COMMA>display: block<COMMA>display: inline<COMMA>display: flex
+What does the `overflow-x` property control?<COMMA>Horizontal overflow of content<COMMA>Vertical overflow of content<COMMA>Background overflow<COMMA>Content visibility
+How do you set the font style to normal?<COMMA>font-style: normal<COMMA>font-weight: normal<COMMA>text-style: normal<COMMA>font: normal
+What does the 'align-self' property do in a flex container?<COMMA>Allows the default alignment to be overridden for individual flex items<COMMA>Aligns all flex items along the cross axis<COMMA>Sets the direction of flex items<COMMA>Controls the wrapping of flex items
+What property is used to set the text color to light coral?<COMMA>color: lightcoral<COMMA>text-color: lightcoral<COMMA>font-color: lightcoral<COMMA>text: lightcoral
+What does the 'font-style' property do?<COMMA>Sets the style of the font (e.g., italic)<COMMA>Sets the size of the font<COMMA>Sets the weight of the font<COMMA>Sets the family of the font
+How do you create a CSS grid layout?<COMMA>display: grid<COMMA>display: flex<COMMA>layout: grid<COMMA>grid: true
+How do you set the display style of an element to inline?<COMMA>display: inline<COMMA>visibility: inline<COMMA>position: inline<COMMA>float: inline
+How do you set the style of visited links?<COMMA>:visited<COMMA>:link<COMMA>:hover<COMMA>:active
+What is the purpose of the 'clip' property?<COMMA>Defines a clipping region for an element<COMMA>Sets the background color<COMMA>Sets the border width<COMMA>Sets the font size
+How do you make an element's background color transparent?<COMMA>background-color: rgba(0, 0, 0, 0)<COMMA>background: transparent<COMMA>color: transparent<COMMA>bg-color: none
+How do you apply a CSS class to an element?<COMMA>.class { }<COMMA>class { }<COMMA>#class { }<COMMA>element.class { }
+What does the `opacity` property do?<COMMA>Sets the transparency level of an element<COMMA>Adjusts the border color<COMMA>Controls element size<COMMA>Sets the visibility of an element
+How do you set a border for all sides of an element?<COMMA>border<COMMA>border-all<COMMA>all-border<COMMA>border-style
+How do you create a CSS rule that applies to elements based on their ID?<COMMA>Use the '#' prefix followed by the ID name<COMMA>Use the '.' prefix followed by the ID name<COMMA>Use the 'id' keyword<COMMA>Use the '@' symbol followed by the ID name
+How do you set the width of an element to 50% of its parent?<COMMA>width: 50%<COMMA>size: 50%<COMMA>parent-width: 50%<COMMA>half-width: true
+What property is used to define a space between grid columns?<COMMA>column-gap<COMMA>grid-gap<COMMA>spacing<COMMA>item-gap
+What property is used to control the spacing between grid items?<COMMA>gap<COMMA>grid-gap<COMMA>item-spacing<COMMA>spacing
+What does the `object-fit` property do?<COMMA>Defines how an element's content should fit within its box<COMMA>Sets element size<COMMA>Controls border size<COMMA>Adjusts content overflow
+How do you add a border to an element?<COMMA>border<COMMA>border-style<COMMA>outline<COMMA>edge
+Which CSS property is used to control the space between elements?<COMMA>margin<COMMA>padding<COMMA>border<COMMA>width
+How do you create a CSS rule that applies to elements with a specific attribute value?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the universal selector
+What property is used to set the space between an element's border and its content?<COMMA>padding<COMMA>margin<COMMA>border-spacing<COMMA>gap
+What is the purpose of the 'grid-gap' property?<COMMA>Sets the gaps (gutters) between rows and columns in a grid<COMMA>Defines the size of the grid items<COMMA>Specifies the alignment of the grid items<COMMA>Sets the background color of the grid
+What property is used to set the background size to auto?<COMMA>background-size: auto<COMMA>background: auto<COMMA>background-image: auto<COMMA>background-attachment: auto
+What does the `writing-mode` property do?<COMMA>Defines the direction in which text and other content flows<COMMA>Sets text color<COMMA>Controls text alignment<COMMA>Adjusts text decoration
+What property is used to create space between grid items?<COMMA>gap<COMMA>grid-gap<COMMA>spacing<COMMA>item-spacing
+How do you set a border to an element with a specific color and width?<COMMA>Use 'border: width color style'<COMMA>Use 'border-color: color'<COMMA>Use 'border-width: width'<COMMA>Use 'border-style: style'
+How do you set the font size to 14 pixels?<COMMA>font-size: 14px<COMMA>text-size: 14px<COMMA>size: 14px<COMMA>font-size: 14
+How do you create a CSS rule that applies to the first element of its type?<COMMA>Use the ':first-of-type' pseudo-class<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class
+What does the 'gap' property do in a CSS grid or flex container?<COMMA>Defines the space between grid items or flex items<COMMA>Sets the size of the items<COMMA>Sets the color of the items<COMMA>Sets the alignment of the items
+What does the 'letter-spacing' property do?<COMMA>Sets the space between characters in text<COMMA>Sets the font size<COMMA>Sets the line height<COMMA>Sets the text color
+What is the purpose of the 'flex-basis' property?<COMMA>Specifies the initial size of a flex item before any space distribution<COMMA>Specifies the alignment of flex items<COMMA>Specifies the direction of flex items<COMMA>Specifies the wrapping of flex items
+What property is used to set the border style of an element?<COMMA>border-style<COMMA>border<COMMA>border-color<COMMA>border-width
+How do you create a CSS rule for a link that has been visited?<COMMA>Use the ':visited' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':focus' pseudo-class
+What does the 'resize' property do?<COMMA>Controls the resizability of an element<COMMA>Sets the width of an element<COMMA>Sets the height of an element<COMMA>Sets the padding of an element
+How do you apply a style to every even child element?<COMMA>:nth-child(even)<COMMA>:even<COMMA>:nth-of-type(even)<COMMA>:even-child
+What property is used to set the color of links when hovered?<COMMA>a:hover{ color: ... }<COMMA>a:hover{ background-color: ... }<COMMA>a:hover{ font-color: ... }<COMMA>a:hover{ text-color: ... }
+How do you create a CSS rule that applies to an element based on its class?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the 'class' keyword<COMMA>Use the '@' symbol followed by the class name
+What property is used to control the border color?<COMMA>border-color<COMMA>border<COMMA>color<COMMA>border-style
+What property is used to create space between flex items?<COMMA>margin<COMMA>gap<COMMA>padding<COMMA>spacing
+How do you style the first letter of a paragraph?<COMMA>Use the '::first-letter' pseudo-element<COMMA>Use the '::first-line' pseudo-element<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class
+What property is used to set the display mode of an element to inline-block?<COMMA>display: inline-block<COMMA>display: block-inline<COMMA>inline-block: true<COMMA>block-inline: display
+What does the `text-shadow` property do?<COMMA>Adds shadow to text<COMMA>Changes text color<COMMA>Adjusts text size<COMMA>Aligns text
+What is the purpose of the 'align-items' property in a flex container?<COMMA>Aligns items along the cross axis<COMMA>Aligns items along the main axis<COMMA>Controls the wrapping of flex items<COMMA>Sets the direction of flex items
+How do you hide an element while still allowing it to occupy space?<COMMA>Use 'visibility: hidden'<COMMA>Use 'display: none'<COMMA>Use 'opacity: 0'<COMMA>Use 'position: absolute'
+What property is used to create space inside an element between its content and its border?<COMMA>padding<COMMA>margin<COMMA>space<COMMA>border-spacing
+What property is used to set the text alignment?<COMMA>text-align<COMMA>align-text<COMMA>text-position<COMMA>alignment
+What property is used to set the font size to larger?<COMMA>font-size: larger<COMMA>text-size: larger<COMMA>size: larger<COMMA>font: larger
+How do you set the background color to yellow?<COMMA>background-color: yellow<COMMA>bg-color: yellow<COMMA>background: yellow<COMMA>color: yellow
+What is the purpose of the 'display' property in CSS?<COMMA>To control the layout of elements<COMMA>To set the color of text<COMMA>To change the font size<COMMA>To adjust the margin of elements
+What is the purpose of the 'font-style' property?<COMMA>Sets the style of the font (e.g., italic)<COMMA>Sets the size of the font<COMMA>Sets the weight of the font<COMMA>Sets the family of the font
+How do you create a CSS class for multiple elements?<COMMA>.class { }<COMMA>element.class { }<COMMA>#class { }<COMMA>class { }
+How do you set the text color to red?<COMMA>color: red<COMMA>text-color: red<COMMA>font-color: red<COMMA>text: red
+How do you set the margin of an element?<COMMA>Use 'margin'<COMMA>Use 'padding'<COMMA>Use 'border'<COMMA>Use 'spacing'
+How do you set the position of an element to relative?<COMMA>position: relative<COMMA>position: absolute<COMMA>position: fixed<COMMA>position: static
+How do you set the background image to repeat vertically only?<COMMA>background-repeat: repeat-y<COMMA>background-repeat: vertical<COMMA>background-repeat: repeat<COMMA>background: repeat-y
+How do you create a CSS rule for an element when it is hovered over?<COMMA>:hover<COMMA>:focus<COMMA>:active<COMMA>:visited
+How do you set the grid template columns to 3 equal columns?<COMMA>grid-template-columns: repeat(3, 1fr)<COMMA>grid-columns: 3<COMMA>grid-template: 3 columns<COMMA>columns: 3
+How do you set the text shadow to 5 pixels horizontal, 5 pixels vertical, and rgba(128, 0, 128, 0.5)?<COMMA>text-shadow: 5px 5px rgba(128, 0, 128, 0.5)<COMMA>shadow: 5px 5px rgba(128, 0, 128, 0.5)<COMMA>text-effect: 5px 5px rgba(128, 0, 128, 0.5)<COMMA>font-shadow: 5px 5px rgba(128, 0, 128, 0.5)
+How do you set a background image to cover the entire element?<COMMA>background-size: cover<COMMA>background: cover<COMMA>background-image: cover<COMMA>bg-size: cover
+What property is used to set the border color of an element?<COMMA>border-color<COMMA>border<COMMA>color<COMMA>border-style
+How do you create a CSS rule that applies to all elements of a specific type?<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the attribute selector
+What is the default value of the 'box-sizing' property?<COMMA>content-box<COMMA>border-box<COMMA>padding-box<COMMA>margin-box
+How do you set the background color of an element to transparent?<COMMA>background-color: transparent<COMMA>background: transparent<COMMA>bg-color: transparent<COMMA>color: transparent
+How do you specify the border color in CSS?<COMMA>Use 'border-color'<COMMA>Use 'border-width'<COMMA>Use 'border-style'<COMMA>Use 'border'
+What is the default value of the 'position' property?<COMMA>static<COMMA>relative<COMMA>absolute<COMMA>fixed
+What property is used to set the height of a border?<COMMA>border-height<COMMA>border<COMMA>height<COMMA>border-size
+How do you create a CSS rule that applies to the first child element?<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+How do you specify a background image in CSS?<COMMA>Use 'background-image'<COMMA>Use 'background-color'<COMMA>Use 'background-position'<COMMA>Use 'background-size'
+What property is used to control the spacing between words in a text?<COMMA>word-spacing<COMMA>letter-spacing<COMMA>line-spacing<COMMA>text-spacing
+What does the 'background-size' property do?<COMMA>Sets the size of the background image<COMMA>Sets the size of the element<COMMA>Sets the color of the background<COMMA>Sets the position of the background
+How do you set the background color to dark blue?<COMMA>background-color: darkblue<COMMA>bg-color: darkblue<COMMA>background: darkblue<COMMA>color: darkblue
+How do you set the border style to solid with a width of 2 pixels?<COMMA>border-style: solid; border-width: 2px<COMMA>border: solid 2px<COMMA>border-style: solid<COMMA>border: 2px solid
+What does the 'text-decoration' property do?<COMMA>Adds decorations to text such as underline<COMMA>Sets the font size<COMMA>Sets the text color<COMMA>Sets the text alignment
+How do you set the font weight to 100?<COMMA>font-weight: 100<COMMA>text-weight: 100<COMMA>font-style: 100<COMMA>weight: 100
+How do you create a layout with a fixed header and a scrollable content area?<COMMA>position: fixed for header, overflow: auto for content<COMMA>display: flex; flex-direction: column<COMMA>position: sticky for header, overflow: hidden for content<COMMA>header: fixed; content: scroll
+What property is used to set the position of an element to absolute?<COMMA>position: absolute<COMMA>element-position: absolute<COMMA>positioning: absolute<COMMA>absolute-position: true
+How do you set the border style to dashed?<COMMA>border-style: dashed<COMMA>border: dashed<COMMA>border-color: dashed<COMMA>border-thickness: dashed
+What does the `box-shadow` property do in CSS?<COMMA>Adds shadow effects around an element<COMMA>Sets the border color<COMMA>Adjusts element size<COMMA>Controls background color
+How do you set the padding to 25 pixels on all sides?<COMMA>padding: 25px<COMMA>padding: 25px 0<COMMA>padding: 25px 25px<COMMA>padding: 0 25px
+How do you apply a style to an element that is the first child of its parent?<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+What does the `flex-shrink` property do in Flexbox?<COMMA>Defines how much a flex item will shrink relative to the rest<COMMA>Sets the width of flex items<COMMA>Aligns flex items<COMMA>Adjusts spacing
+How do you create a CSS rule that targets a specific element type?<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the attribute selector
+What property is used to set the border radius for the bottom-right corner?<COMMA>border-bottom-right-radius<COMMA>bottom-right-radius<COMMA>border-radius-bottom-right<COMMA>radius-bottom-right
+What property is used to set the position of an element to fixed?<COMMA>position: fixed<COMMA>position: absolute<COMMA>position: relative<COMMA>position: static
+What is the purpose of the 'flex-direction' property?<COMMA>Defines the direction in which flex items are placed in a flex container<COMMA>Aligns flex items along the cross axis<COMMA>Controls the wrapping of flex items<COMMA>Specifies the alignment of flex items along the main axis
+What does the `letter-spacing` property do?<COMMA>Adjusts the space between characters in text<COMMA>Sets font size<COMMA>Defines text color<COMMA>Controls text alignment
+How do you set the width to 100 pixels?<COMMA>width: 100px<COMMA>size: 100px<COMMA>element-width: 100px<COMMA>width: 100
+How do you specify the text decoration in CSS?<COMMA>Use 'text-decoration'<COMMA>Use 'text-align'<COMMA>Use 'text-transform'<COMMA>Use 'text-indent'
+What does the `flex-basis` property do in Flexbox?<COMMA>Defines the initial size of a flex item<COMMA>Sets the alignment of flex items<COMMA>Adjusts the spacing between flex items<COMMA>Controls the width of flex items
+How do you set the border radius for the top-left corner?<COMMA>border-top-left-radius<COMMA>border-radius-top-left<COMMA>top-left-radius<COMMA>radius-top-left
+How do you create a CSS rule for the first of a specific type of child element?<COMMA>:first-of-type<COMMA>:first<COMMA>:beginning<COMMA>:start
+How do you set the background color to transparent?<COMMA>background-color: transparent<COMMA>bg-color: transparent<COMMA>background: transparent<COMMA>color: transparent
+How do you apply different styles for different screen sizes?<COMMA>Use media queries<COMMA>Use the 'display' property<COMMA>Use the 'float' property<COMMA>Use the 'position' property
+What does the 'flex-wrap' property do?<COMMA>Controls whether flex items should wrap onto multiple lines<COMMA>Aligns flex items along the cross axis<COMMA>Sets the direction of flex items<COMMA>Controls the wrapping of flex items
+What property is used to set the text shadow to 3 pixels horizontal, 3 pixels vertical, and rgba(255, 255, 255, 0.2)?<COMMA>text-shadow: 3px 3px rgba(255, 255, 255, 0.2)<COMMA>shadow: 3px 3px rgba(255, 255, 255, 0.2)<COMMA>text-effect: 3px 3px rgba(255, 255, 255, 0.2)<COMMA>font-shadow: 3px 3px rgba(255, 255, 255, 0.2)
+How do you create a border with a dashed style?<COMMA>border-style: dashed<COMMA>border: dashed<COMMA>border-color: dashed<COMMA>border-thickness: dashed
+How do you set the border style to double with a color of red?<COMMA>border-style: double; border-color: red<COMMA>border: double red<COMMA>border-color: red; border: double<COMMA>border-thickness: double; border-color: red
+How do you create a CSS rule that applies to all elements with a specific pseudo-class?<COMMA>Use the pseudo-class selector<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector
+What property is used to set the border style to dotted?<COMMA>border-style: dotted<COMMA>border: dotted<COMMA>border-color: dotted<COMMA>border-thickness: dotted
+How do you set the padding to 12 pixels on the top and bottom, and 24 pixels on the left and right?<COMMA>padding: 12px 24px<COMMA>padding: 24px 12px<COMMA>padding: 12px 24px 12px<COMMA>padding: 24px 12px 24px
+What does the 'align-items' property do in a flex container?<COMMA>Aligns flex items along the cross axis<COMMA>Aligns flex items along the main axis<COMMA>Sets the direction of flex items<COMMA>Controls the wrapping of flex items
+How do you apply a style to every second item in a list?<COMMA>li:nth-child(2n) { }<COMMA>li:nth-child(2) { }<COMMA>li:nth-of-type(2n) { }<COMMA>li:nth-of-type(2) { }
+What is the purpose of the 'z-index' property?<COMMA>Sets the stacking order of positioned elements<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the position of an element
+What does the `text-transform` property do?<COMMA>Controls the capitalization of text<COMMA>Sets the text size<COMMA>Aligns text<COMMA>Adjusts text spacing
+How do you set the border color to blue?<COMMA>border-color: blue<COMMA>border: blue<COMMA>color: blue<COMMA>border-style: blue
+How do you create a style that applies to an element when it is being hovered?<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':visited' pseudo-class
+How do you specify the display type of an element in CSS?<COMMA>Use 'display'<COMMA>Use 'visibility'<COMMA>Use 'opacity'<COMMA>Use 'position'
+How do you set the maximum width of an element?<COMMA>max-width<COMMA>width-max<COMMA>maximum-width<COMMA>width-limit
+How do you set the background color to lightblue?<COMMA>background-color: lightblue<COMMA>bg-color: lightblue<COMMA>background: lightblue<COMMA>color: lightblue
+How do you specify the overflow behavior of an element in CSS?<COMMA>Use 'overflow'<COMMA>Use 'visibility'<COMMA>Use 'clip'<COMMA>Use 'display'
+How do you specify the background image in CSS?<COMMA>Use 'background-image'<COMMA>Use 'background-color'<COMMA>Use 'background-position'<COMMA>Use 'background-size'
+What is the purpose of the 'display' property?<COMMA>Specifies the display behavior of an element<COMMA>Sets the width of an element<COMMA>Sets the height of an element<COMMA>Sets the color of an element
+How do you set the border style to groove?<COMMA>border-style: groove<COMMA>border: groove<COMMA>border-color: groove<COMMA>border-thickness: groove
+What property is used to set the border style to inset?<COMMA>border-style: inset<COMMA>border: inset<COMMA>border-color: inset<COMMA>border-thickness: inset
+How do you specify the border radius in CSS?<COMMA>Use 'border-radius'<COMMA>Use 'border-width'<COMMA>Use 'border-color'<COMMA>Use 'border-style'
+How do you set the width of an element to 100% of its parent?<COMMA>width: 100%<COMMA>size: 100%<COMMA>full-width: true<COMMA>parent-width: 100%
+What property is used to set the space between rows in a grid layout?<COMMA>row-gap<COMMA>gap<COMMA>grid-gap<COMMA>spacing
+What property is used to control the horizontal alignment of grid items?<COMMA>justify-items<COMMA>align-items<COMMA>grid-align<COMMA>justify-content
+How do you set the border style to dotted?<COMMA>border-style: dotted<COMMA>border: dotted<COMMA>border-color: dotted<COMMA>border-thickness: dotted
+How do you apply a style to a specific nth child element?<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+What property is used to create a gradient background?<COMMA>background: linear-gradient(...)<COMMA>background-image: gradient(...)<COMMA>bg-gradient: linear(...)<COMMA>gradient-background: linear(...)
+What is the purpose of the 'border-radius' property?<COMMA>Rounds the corners of an element<COMMA>Sets the width of the border<COMMA>Sets the style of the border<COMMA>Sets the color of the border
+How do you set the margin to 0 on all sides?<COMMA>margin: 0<COMMA>padding: 0<COMMA>margin-all: 0<COMMA>space: 0
+What property is used to create space inside an element's border?<COMMA>padding<COMMA>margin<COMMA>border-spacing<COMMA>gap
+What property is used to set the line height to 2?<COMMA>line-height: 2<COMMA>text-height: 2<COMMA>height: 2<COMMA>line-spacing: 2
+How do you create a CSS rule for an element's pseudo-element?<COMMA>Use the pseudo-element selector<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector
+How do you set the width of an element to 75 pixels?<COMMA>width: 75px<COMMA>size: 75px<COMMA>width: 75<COMMA>fixed-width: 75px
+How do you set the padding to 10 pixels on the top and 15 pixels on the right, bottom, and left?<COMMA>padding: 10px 15px<COMMA>padding: 15px 10px<COMMA>padding: 10px 15px 10px 15px<COMMA>padding: 15px 10px 15px 10px
+How do you make an element's background color semi-transparent?<COMMA>background-color: rgba<COMMA>background: rgba<COMMA>bg-color: rgba<COMMA>color: rgba
+What property is used to set the size of a grid item?<COMMA>grid-area<COMMA>grid-item-size<COMMA>item-size<COMMA>size
+How do you set the line height to 1.5 times the font size?<COMMA>line-height: 1.5<COMMA>font-line: 1.5<COMMA>text-height: 1.5<COMMA>line-spacing: 1.5
+What property is used to set the font size to 10 pixels?<COMMA>font-size: 10px<COMMA>text-size: 10px<COMMA>size: 10px<COMMA>font-size: 10
+How do you specify the text color in CSS?<COMMA>Use 'color'<COMMA>Use 'background-color'<COMMA>Use 'border-color'<COMMA>Use 'font-size'
+What property is used to set the text color to white?<COMMA>color: white<COMMA>text-color: white<COMMA>font-color: white<COMMA>text: white
+What does the 'filter' property do?<COMMA>Applies graphical effects like blur or brightness to an element<COMMA>Sets the background color<COMMA>Sets the font size<COMMA>Sets the border width
+How do you specify the font family in CSS?<COMMA>Use 'font-family'<COMMA>Use 'font-size'<COMMA>Use 'font-weight'<COMMA>Use 'font-style'
+What is the default value of the 'float' property?<COMMA>none<COMMA>left<COMMA>right<COMMA>center
+What property is used to set the display property to none?<COMMA>display: none<COMMA>display: block<COMMA>display: hidden<COMMA>display: off
+What property is used to set the text decoration to overline?<COMMA>text-decoration: overline<COMMA>text-style: overline<COMMA>font-decoration: overline<COMMA>overline: true
+How do you set the box model to include padding and border in the element's total width and height?<COMMA>box-sizing: border-box<COMMA>box-model: border-box<COMMA>model-box: border<COMMA>element-box: border
+What does the `align-self` property do in Flexbox?<COMMA>Overrides the align-items property for a single item<COMMA>Sets the alignment of all items<COMMA>Adjusts item spacing<COMMA>Changes item size
+What property is used to create space between the grid rows?<COMMA>row-gap<COMMA>grid-gap<COMMA>spacing<COMMA>item-gap
+What property is used to set the display of an element to inline?<COMMA>display: inline<COMMA>visibility: inline<COMMA>float: inline<COMMA>position: inline
+What does the 'grid-template-columns' property do in a CSS grid?<COMMA>Defines the number and size of columns<COMMA>Defines the number and size of rows<COMMA>Defines the gap between columns<COMMA>Defines the alignment of grid items
+What property is used to set the height of the bottom margin?<COMMA>margin-bottom<COMMA>bottom-margin<COMMA>margin<COMMA>spacing
+How do you create a CSS rule that applies to the last child element?<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+What property is used to set the border width?<COMMA>border-width<COMMA>border-thickness<COMMA>border-style<COMMA>border-color
+What does the 'grid-template-rows' property do in a CSS grid?<COMMA>Defines the number and size of rows<COMMA>Defines the number and size of columns<COMMA>Defines the gap between rows<COMMA>Defines the alignment of grid items
+How do you set the text color to lavender?<COMMA>color: lavender<COMMA>text-color: lavender<COMMA>font-color: lavender<COMMA>text: lavender
+What does the `background-position` property do?<COMMA>Sets the position of a background image<COMMA>Controls the size of a background image<COMMA>Defines the color of a background image<COMMA>Sets background image repeat
+How do you set the font style to italic?<COMMA>font-style: italic<COMMA>font-weight: italic<COMMA>font: italic<COMMA>text-style: italic
+What is the purpose of the 'resize' property?<COMMA>Controls the resizability of an element<COMMA>Sets the width of an element<COMMA>Sets the height of an element<COMMA>Sets the padding of an element
+How do you set the background color using RGB values?<COMMA>background-color: rgb<COMMA>background: rgb<COMMA>bg-color: rgb<COMMA>color: rgb
+How do you create a responsive design for different devices?<COMMA>Media queries<COMMA>Flexible layout<COMMA>Viewport settings<COMMA>Responsive grid
+How do you set the padding to 20 pixels on all sides?<COMMA>padding: 20px<COMMA>padding: 20px 0<COMMA>padding: 20px 20px<COMMA>padding: 0 20px
+What is the purpose of the 'grid-template-areas' property?<COMMA>Defines named areas within a grid<COMMA>Defines the number of rows in a grid<COMMA>Defines the number of columns in a grid<COMMA>Sets the alignment of grid items
+How do you set the padding to 15 pixels on all sides?<COMMA>padding: 15px<COMMA>padding-all: 15px<COMMA>padding: 15px 15px<COMMA>space: 15px
+How do you create rounded corners for an element?<COMMA>border-radius<COMMA>corner-radius<COMMA>radius<COMMA>round-corner
+How do you apply a CSS class to a specific element?<COMMA>.class { }<COMMA>element.class { }<COMMA>#class { }<COMMA>element { class: class; }
+What property is used to set the border style to ridge?<COMMA>border-style: ridge<COMMA>border: ridge<COMMA>border-color: ridge<COMMA>border-thickness: ridge
+What property is used to set the space between an element's content and its border?<COMMA>padding<COMMA>margin<COMMA>border-spacing<COMMA>gap
+How do you create a CSS rule for every even child element?<COMMA>:nth-child(even)<COMMA>:even<COMMA>:nth-of-type(even)<COMMA>:even-child
+Which property is used to set the position of a background image?<COMMA>background-position<COMMA>bg-position<COMMA>position<COMMA>background
+How do you set the border style to double?<COMMA>border-style: double<COMMA>border: double<COMMA>border-color: double<COMMA>border-thickness: double
+What property is used to control the size of the grid columns?<COMMA>grid-template-columns<COMMA>columns<COMMA>grid-columns<COMMA>column-size
+What property is used to set the distance between elements?<COMMA>margin<COMMA>padding<COMMA>space<COMMA>border
+How do you set the height of an element to 200 pixels?<COMMA>height: 200px<COMMA>size: 200px<COMMA>element-height: 200px<COMMA>height: 200
+How do you set a background image to repeat only horizontally?<COMMA>background-repeat: repeat-x<COMMA>background: repeat-x<COMMA>bg-repeat: horizontal<COMMA>repeat: x
+How can you create a circular shape?<COMMA>border-radius: 50%<COMMA>border: circle<COMMA>shape: circle<COMMA>radius: 50%
+How do you set the background image to a local file?<COMMA>background-image: url('localfile.jpg')<COMMA>background: url('localfile.jpg')<COMMA>bg-image: url('localfile.jpg')<COMMA>image: url('localfile.jpg')
+How do you create a CSS rule that applies to the first child of its parent?<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+How do you create a CSS rule for all elements of a specific type?<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the attribute selector
+What does the `font-family` property do?<COMMA>Sets the font family for text<COMMA>Adjusts the size of text<COMMA>Sets the color of text<COMMA>Controls the weight of text
+How do you specify the list style type in CSS?<COMMA>Use 'list-style-type'<COMMA>Use 'list-style-position'<COMMA>Use 'list-style'<COMMA>Use 'list-style-image'
+How do you set a background image for an element?<COMMA>Use the 'background-image' property<COMMA>Use the 'background-color' property<COMMA>Use the 'color' property<COMMA>Use the 'border-image' property
+How do you create a CSS rule that applies to all elements of a specific class?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the 'class' keyword<COMMA>Use the '@' symbol followed by the class name
+What does the 'flex-direction' property do in a flex container?<COMMA>Defines the direction of the flex items<COMMA>Sets the alignment of flex items<COMMA>Controls the wrapping of flex items<COMMA>Defines the size of flex items
+What does the 'list-style-type' property do?<COMMA>Specifies the type of list item marker (e.g., disc, circle)<COMMA>Sets the color of the list items<COMMA>Sets the size of the list items<COMMA>Sets the alignment of the list items
+How do you set the display property to grid?<COMMA>display: grid<COMMA>display: flex<COMMA>layout: grid<COMMA>grid: display
+How do you set the padding to 10 pixels on all sides?<COMMA>padding: 10px<COMMA>margin: 10px<COMMA>padding-all: 10px<COMMA>space: 10px
+How do you create a rounded button?<COMMA>border-radius<COMMA>border<COMMA>padding<COMMA>border-style
+What is the purpose of the 'font-variant' property?<COMMA>Specifies alternative forms of text such as small-caps<COMMA>Sets the size of the font<COMMA>Sets the weight of the font<COMMA>Sets the color of the font
+How do you set the text color to light salmon?<COMMA>color: lightsalmon<COMMA>text-color: lightsalmon<COMMA>font-color: lightsalmon<COMMA>text: lightsalmon
+How do you create a CSS class that applies to multiple elements?<COMMA>.class { }<COMMA>element.class { }<COMMA>#class { }<COMMA>class { }
+What property is used to control the alignment of text inside an element?<COMMA>text-align<COMMA>text-indent<COMMA>text-transform<COMMA>font-style
+What property is used to control the visibility of text?<COMMA>visibility<COMMA>text-visibility<COMMA>opacity<COMMA>display
+What property is used to set the font family of text?<COMMA>font-family<COMMA>font<COMMA>text-family<COMMA>typeface
+How do you set the margin to 0 on the left and right, and 10 pixels on the top and bottom?<COMMA>margin: 10px 0<COMMA>margin: 0 10px<COMMA>margin: 0 10px 10px 0<COMMA>margin: 10px 0 10px 0
+Which property is used to change the background color?<COMMA>background-color<COMMA>color<COMMA>background<COMMA>bgcolor
+How do you apply a style to an element when it is being hovered?<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':visited' pseudo-class
+Which property is used to control the visibility of an element?<COMMA>visibility<COMMA>display<COMMA>opacity<COMMA>hidden
+What does the 'transition' property do?<COMMA>Specifies the transition effects for a property<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the background color of an element
+What does the 'z-index' property control?<COMMA>Stacking order of elements<COMMA>Element size<COMMA>Element margin<COMMA>Element padding
+What property is used to set the text color to dark olive green?<COMMA>color: darkolivegreen<COMMA>text-color: darkolivegreen<COMMA>font-color: darkolivegreen<COMMA>text: darkolivegreen
+How do you change the cursor to a pointer when hovering over a link?<COMMA>cursor: pointer<COMMA>cursor: hand<COMMA>cursor: click<COMMA>cursor: link
+How do you set the border width to 3 pixels?<COMMA>border-width: 3px<COMMA>border: 3px<COMMA>border-size: 3px<COMMA>width: 3px
+How do you set the background color of an element to gray?<COMMA>background-color: gray<COMMA>bg-color: gray<COMMA>background: gray<COMMA>color: gray
+What property is used to set the text transformation to capitalize?<COMMA>text-transform: capitalize<COMMA>text-case: capitalize<COMMA>text-style: capitalize<COMMA>text-transform: caps
+How do you apply a gradient background with multiple colors?<COMMA>background: linear-gradient(color1, color2, color3)<COMMA>background: gradient(color1, color2, color3)<COMMA>background-image: linear-gradient(color1, color2, color3)<COMMA>bg-gradient: color1, color2, color3
+What property is used to set the border radius for all corners of an element?<COMMA>border-radius<COMMA>corner-radius<COMMA>radius<COMMA>round-border
+How do you set the font size to 16 pixels?<COMMA>font-size: 16px<COMMA>font-size: 16<COMMA>size: 16px<COMMA>text-size: 16px
+How do you set the border radius to 50%?<COMMA>border-radius: 50%<COMMA>radius: 50%<COMMA>corner-radius: 50%<COMMA>border-corner: 50%
+How do you apply a style to an element when it is being focused?<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':visited' pseudo-class
+How do you set the margin to auto for vertical centering?<COMMA>margin: auto 0<COMMA>margin: 0 auto<COMMA>center: auto<COMMA>margin: auto
+What is the purpose of the 'line-height' property?<COMMA>Sets the amount of space between lines of text<COMMA>Sets the font size<COMMA>Sets the text color<COMMA>Sets the text alignment
+How do you set the height of an element to be 100% of its parent?<COMMA>Use 'height: 100%'<COMMA>Use 'height: auto'<COMMA>Use 'height: 100vh'<COMMA>Use 'height: 100px'
+How do you create a CSS animation?<COMMA>Use the 'animation' property with keyframes<COMMA>Use the 'transition' property<COMMA>Use the 'transform' property<COMMA>Use the 'opacity' property
+How do you create a CSS rule for elements with a specific class?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the 'class' keyword<COMMA>Use the '@' symbol followed by the class name
+What property is used to create a multi-column layout?<COMMA>columns<COMMA>column-count<COMMA>multi-column<COMMA>column-style
+How do you specify the spacing between grid items?<COMMA>Use 'gap'<COMMA>Use 'padding'<COMMA>Use 'margin'<COMMA>Use 'spacing'
+How do you set the background color to light blue?<COMMA>background-color: lightblue<COMMA>bg-color: lightblue<COMMA>background: lightblue<COMMA>color: lightblue
+What is the purpose of the 'text-transform' property?<COMMA>Controls the capitalization of text<COMMA>Sets the font weight<COMMA>Sets the text color<COMMA>Sets the font family
+What is the function of the 'transform' property?<COMMA>Applies 2D or 3D transformations to an element<COMMA>Changes the size of the element<COMMA>Sets the color of the element<COMMA>Adjusts the margin of the element
+What does the `box-shadow` property do?<COMMA>Adds shadow effects around an element<COMMA>Sets the size of an element<COMMA>Adjusts the border<COMMA>Controls background color
+What is the purpose of the 'grid-template-columns' property?<COMMA>Defines the size of the columns in a grid<COMMA>Defines the size of the rows in a grid<COMMA>Sets the gap between columns<COMMA>Defines the number of items in a grid
+What property is used to set the style of a list marker?<COMMA>list-style-type<COMMA>marker-style<COMMA>list-style<COMMA>style
+What property is used to set the text decoration to none?<COMMA>text-decoration: none<COMMA>text-style: none<COMMA>font-decoration: none<COMMA>none: text-decoration
+What does the 'justify-items' property do in a CSS grid?<COMMA>Aligns grid items along the inline (row) axis<COMMA>Aligns grid items along the block (column) axis<COMMA>Sets the size of grid items<COMMA>Defines the grid template columns
+What property is used to set the size of an element's border?<COMMA>border-width<COMMA>border<COMMA>border-size<COMMA>border-thickness
+How do you set the background position to center?<COMMA>background-position: center<COMMA>bg-position: center<COMMA>background: center<COMMA>position: center
+How do you set the font size to 24 pixels?<COMMA>font-size: 24px<COMMA>font-size: 24<COMMA>size: 24px<COMMA>text-size: 24px
+How do you set the text color in CSS?<COMMA>Use 'color'<COMMA>Use 'background-color'<COMMA>Use 'border-color'<COMMA>Use 'font-size'
+How do you center-align text in a block-level element?<COMMA>text-align: center<COMMA>align-text: center<COMMA>center-text: true<COMMA>text-center: true
+How do you set the text color to teal?<COMMA>color: teal<COMMA>text-color: teal<COMMA>font-color: teal<COMMA>text: teal
+How do you set the border width to 3 pixels on the top and bottom, and 5 pixels on the left and right?<COMMA>border-width: 3px 5px<COMMA>border: 3px 5px<COMMA>border-width: 5px 3px<COMMA>border: 5px 3px
+What property is used to set the text alignment to left?<COMMA>text-align: left<COMMA>text-align: start<COMMA>text-left: true<COMMA>align-text: left
+How do you set the grid template columns to repeat 3 times with 100 pixels each?<COMMA>grid-template-columns: repeat(3, 100px)<COMMA>grid-columns: repeat(3, 100px<COMMA>grid-template: columns 3 100px<COMMA>columns: repeat(3, 100px)
+How do you set the display of an element to none?<COMMA>display: none<COMMA>visibility: hidden<COMMA>opacity: 0<COMMA>hidden: true
+What property controls the space between columns in a multi-column layout?<COMMA>column-gap<COMMA>column-spacing<COMMA>gap<COMMA>space
+What does the `grid-template-areas` property do?<COMMA>Defines named grid areas<COMMA>Sets the number of rows<COMMA>Defines grid column sizes<COMMA>Controls grid item alignment
+How do you make an element take up the full width of its parent?<COMMA>Use 'width: 100%'<COMMA>Use 'width: auto'<COMMA>Use 'width: 50%'<COMMA>Use 'width: 100px'
+What is the default value of the `display` property?<COMMA>block<COMMA>inline<COMMA>flex<COMMA>grid
+What property is used to control the spacing between flex items?<COMMA>gap<COMMA>margin<COMMA>padding<COMMA>spacing
+How do you set the text color to orange?<COMMA>color: orange<COMMA>text-color: orange<COMMA>font-color: orange<COMMA>text: orange
+What property is used to set the border style to dashed?<COMMA>border-style: dashed<COMMA>border: dashed<COMMA>border-color: dashed<COMMA>border-thickness: dashed
+How do you specify the font weight in CSS?<COMMA>Use 'font-weight'<COMMA>Use 'font-size'<COMMA>Use 'font-family'<COMMA>Use 'font-style'
+How do you apply a style to the first child of an element?<COMMA>:first-child<COMMA>:first<COMMA>:start<COMMA>:beginning
+What property is used to set the text color to dark red?<COMMA>color: darkred<COMMA>text-color: darkred<COMMA>font-color: darkred<COMMA>text: darkred
+What property is used to add padding inside an element?<COMMA>padding<COMMA>margin<COMMA>space<COMMA>inner-space
+How do you apply a style to the last item in a list?<COMMA>:last-child<COMMA>:last-item<COMMA>:final-child<COMMA>:last
+How do you create a CSS rule for the first element in a container?<COMMA>:first-of-type<COMMA>:first<COMMA>:start<COMMA>:beginning
+How do you set the border width to 5 pixels on all sides?<COMMA>border-width: 5px<COMMA>border: 5px<COMMA>border-size: 5px<COMMA>border-thickness: 5px
+What property is used to set the font style to oblique?<COMMA>font-style: oblique<COMMA>text-style: oblique<COMMA>font: oblique<COMMA>font-weight: oblique
+What property is used to set the background color to light steel blue?<COMMA>background-color: lightsteelblue<COMMA>bg-color: lightsteelblue<COMMA>background: lightsteelblue<COMMA>color: lightsteelblue
+What does the `position` property do?<COMMA>Sets the positioning method for an element<COMMA>Adjusts element size<COMMA>Controls element color<COMMA>Defines element alignment
+How do you create a grid layout with specific column sizes?<COMMA>grid-template-columns<COMMA>columns<COMMA>grid-columns<COMMA>layout-columns
+What property is used to set the space between columns in a grid layout?<COMMA>column-gap<COMMA>gap<COMMA>row-gap<COMMA>column-spacing
+What does the `grid-template-columns` property do in CSS Grid?<COMMA>Defines the size and number of columns in a grid<COMMA>Sets the number of rows<COMMA>Controls column alignment<COMMA>Adjusts column spacing
+How do you change the font family of an element?<COMMA>Use the 'font-family' property<COMMA>Use the 'font-size' property<COMMA>Use the 'font-weight' property<COMMA>Use the 'text-transform' property
+What is the purpose of the 'grid-auto-flow' property?<COMMA>Controls the auto-placement of grid items<COMMA>Defines the size of the grid<COMMA>Specifies the gap between grid items<COMMA>Aligns grid items along the axis
+How do you create a CSS rule that applies to elements with a specific class?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the 'class' keyword<COMMA>Use the '@' symbol followed by the class name
+What property is used to set the visibility of an element?<COMMA>visibility<COMMA>display<COMMA>opacity<COMMA>show
+What does the 'grid-template-areas' property do in a CSS grid?<COMMA>Defines named grid areas<COMMA>Defines the number and size of rows<COMMA>Defines the number and size of columns<COMMA>Defines the alignment of grid items
+Which property is used to set the size of a font?<COMMA>font-size<COMMA>text-size<COMMA>size<COMMA>font
+What is the purpose of the 'background-clip' property?<COMMA>Specifies the background area to which the background color is applied<COMMA>Sets the background color<COMMA>Sets the background size<COMMA>Sets the background position
+What does the 'border-color' property do?<COMMA>Sets the color of the border<COMMA>Sets the width of the border<COMMA>Sets the style of the border<COMMA>Sets the background color of an element
+How do you set the padding to 5 pixels on all sides?<COMMA>padding: 5px<COMMA>padding-all: 5px<COMMA>padding: 5px 5px<COMMA>space: 5px
+What property is used to set the height of a flex container?<COMMA>height<COMMA>flex-height<COMMA>container-height<COMMA>flex-size
+How do you create a CSS rule for elements with a specific attribute value?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the type selector
+How do you create a flex container with items aligned to the center of the container?<COMMA>align-items: center<COMMA>justify-content: center<COMMA>align-content: center<COMMA>center-align: true
+How do you set the margin to auto?<COMMA>margin: auto<COMMA>padding: auto<COMMA>space: auto<COMMA>margin-auto: true
+How do you create a circular border around an element?<COMMA>border-radius: 50%<COMMA>border-radius: 100%<COMMA>border: circle<COMMA>border-style: round
+How do you set the position of an element to be fixed relative to the viewport?<COMMA>Use 'position: fixed'<COMMA>Use 'position: absolute'<COMMA>Use 'position: relative'<COMMA>Use 'position: static'
+What property controls the alignment of text within an element?<COMMA>text-align<COMMA>align-text<COMMA>text-position<COMMA>text-style
+What does the `align-self` property do?<COMMA>Aligns a flex item within its flex container<COMMA>Aligns all flex items<COMMA>Sets item size<COMMA>Adjusts spacing
+What property is used to set the padding of an element?<COMMA>padding<COMMA>margin<COMMA>border-spacing<COMMA>gap
+How do you create a CSS rule that applies to the first child of an element?<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+How do you apply a style to an element when it is focused?<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':visited' pseudo-class<COMMA>Use the ':active' pseudo-class
+What is the purpose of the 'object-fit' property?<COMMA>Controls how an element's content is resized to fit its container<COMMA>Sets the width of an element<COMMA>Sets the height of an element<COMMA>Controls the alignment of an element
+What is the purpose of the 'contain' property?<COMMA>Controls what the browser should optimize for an element<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the position of an element
+What does the `flex` property control in Flexbox?<COMMA>Flex grow, shrink, and basis<COMMA>Flex direction<COMMA>Flex wrap<COMMA>Flex alignment
+How do you set the text color to yellow?<COMMA>color: yellow<COMMA>text-color: yellow<COMMA>font-color: yellow<COMMA>text: yellow
+What property is used to set the background image of an element?<COMMA>background-image<COMMA>background<COMMA>bg-image<COMMA>image
+What property is used to set the text alignment to right?<COMMA>text-align: right<COMMA>text-align: end<COMMA>text-right: true<COMMA>align-text: right
+Which property is used to control the space between flex items?<COMMA>gap<COMMA>margin<COMMA>padding<COMMA>spacing
+What does the 'box-shadow' property do?<COMMA>Adds shadow effects around an element<COMMA>Sets the background color<COMMA>Changes the border style<COMMA>Controls the size of an element
+What property is used to set the text color to purple?<COMMA>color: purple<COMMA>text-color: purple<COMMA>font-color: purple<COMMA>text: purple
+How do you create a CSS rule for elements based on their class?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the 'class' keyword<COMMA>Use the '@' symbol followed by the class name
+What does the 'color' property do?<COMMA>Sets the color of the text<COMMA>Sets the background color<COMMA>Sets the border color<COMMA>Sets the font size
+What does the `border-radius` property do?<COMMA>Rounds the corners of an element's border<COMMA>Sets the border style<COMMA>Adjusts border color<COMMA>Controls border width
+How do you set the text shadow to 8 pixels horizontal, 8 pixels vertical, and rgba(255, 255, 0, 0.5)?<COMMA>text-shadow: 8px 8px rgba(255, 255, 0, 0.5)<COMMA>shadow: 8px 8px rgba(255, 255, 0, 0.5)<COMMA>text-effect: 8px 8px rgba(255, 255, 0, 0.5)<COMMA>font-shadow: 8px 8px rgba(255, 255, 0, 0.5)
+How do you set the background image to cover the entire element?<COMMA>background-size: cover<COMMA>background: cover<COMMA>background-image: cover<COMMA>image-cover: true
+What does the 'overflow-x' property do?<COMMA>Specifies the horizontal overflow behavior<COMMA>Specifies the vertical overflow behavior<COMMA>Sets the width of the element<COMMA>Sets the height of the element
+How do you set the width to auto?<COMMA>width: auto<COMMA>size: auto<COMMA>element-width: auto<COMMA>width-auto: true
+What property is used to set the text alignment to center?<COMMA>text-align: center<COMMA>align-text: center<COMMA>center-text<COMMA>text-position: center
+How do you set the text shadow to 6 pixels horizontal, 6 pixels vertical, and rgba(0, 255, 0, 0.5)?<COMMA>text-shadow: 6px 6px rgba(0, 255, 0, 0.5)<COMMA>shadow: 6px 6px rgba(0, 255, 0, 0.5)<COMMA>text-effect: 6px 6px rgba(0, 255, 0, 0.5)<COMMA>font-shadow: 6px 6px rgba(0, 255, 0, 0.5)
+What does the 'outline' property do?<COMMA>Adds an outline around an element<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the font size of an element
+How do you select an element with id "header"?<COMMA>#header<COMMA>.header<COMMA>header<COMMA>id-header
+How do you set the height of an element to 100 pixels?<COMMA>height: 100px<COMMA>size: 100px<COMMA>height: 100<COMMA>pixel-height: 100
+What property is used to set the height to 50% of its parent element?<COMMA>height: 50%<COMMA>element-height: 50%<COMMA>size: 50%<COMMA>height-auto: true
+What does the `background-clip` property do?<COMMA>Defines how far the background extends within an element<COMMA>Sets the background color<COMMA>Controls background image size<COMMA>Adjusts background position
+How do you specify the text alignment in CSS?<COMMA>Use 'text-align'<COMMA>Use 'text-indent'<COMMA>Use 'line-height'<COMMA>Use 'text-transform'
+How do you set the text shadow to 2 pixels horizontal and 2 pixels vertical with a blur of 5 pixels?<COMMA>text-shadow: 2px 2px 5px<COMMA>shadow: 2px 2px 5px<COMMA>text-effect: 2px 2px 5px<COMMA>text-shadow: 5px 2px 2px
+How can you apply a style to multiple elements?<COMMA>element1, element2 { }<COMMA>element1 element2 { }<COMMA>element1 & element2 { }<COMMA>element1 | element2 { }
+How do you specify the width of an element in CSS?<COMMA>Use 'width'<COMMA>Use 'height'<COMMA>Use 'max-width'<COMMA>Use 'min-width'
+What does the 'text-align' property do?<COMMA>Aligns the text within an element<COMMA>Sets the size of the text<COMMA>Sets the color of the text<COMMA>Sets the background color of the text
+What does the `max-width` property do?<COMMA>Sets the maximum width of an element<COMMA>Sets the width of an element<COMMA>Adjusts element size<COMMA>Defines minimum width
+How do you specify the background size in CSS?<COMMA>Use 'background-size'<COMMA>Use 'background-position'<COMMA>Use 'background-color'<COMMA>Use 'background-repeat'
+What does the `display: inline-block` property do?<COMMA>Displays an element as an inline-level block container<COMMA>Displays an element as a block container<COMMA>Displays an element as an inline container<COMMA>Displays an element as a flex container
+What does the `text-overflow` property do?<COMMA>Controls how overflowed text is displayed<COMMA>Sets the size of text<COMMA>Aligns text<COMMA>Adjusts text color
+Which CSS property is used to change the background color of an element?<COMMA>background-color<COMMA>color<COMMA>border-color<COMMA>font-color
+What does the `border-spacing` property do in tables?<COMMA>Sets the distance between table cells<COMMA>Adjusts table borders<COMMA>Controls cell size<COMMA>Sets border style
+What is the purpose of the 'opacity' property?<COMMA>Sets the transparency level of an element<COMMA>Sets the color of an element<COMMA>Sets the size of an element<COMMA>Sets the position of an element
+How do you set the border radius to 15 pixels on the top-left and bottom-right corners, and 5 pixels on the top-right and bottom-left corners?<COMMA>border-radius: 15px 5px<COMMA>border-radius: 15px 5px 15px 5px<COMMA>border-radius: 15px 5px 5px 15px<COMMA>border-radius: 15px 5px 15px
+How do you apply a box shadow to an element?<COMMA>Use the 'box-shadow' property<COMMA>Use the 'text-shadow' property<COMMA>Use the 'shadow' property<COMMA>Use the 'filter' property
+How do you create a CSS class that targets all `<h1>` elements?<COMMA>h1 { }<COMMA>all-h1 { }<COMMA>.h1 { }<COMMA>header { }
+How do you set the text transformation to uppercase?<COMMA>text-transform: uppercase<COMMA>text-case: uppercase<COMMA>text-style: uppercase<COMMA>text-transform: caps
+What property is used to set the text shadow?<COMMA>text-shadow<COMMA>shadow<COMMA>font-shadow<COMMA>text-effect
+What property is used to set the font style?<COMMA>font-style<COMMA>text-style<COMMA>font<COMMA>style
+How do you set the border style to ridge?<COMMA>border-style: ridge<COMMA>border: ridge<COMMA>border-color: ridge<COMMA>border-thickness: ridge
+What property is used to set the font family of an element?<COMMA>font-family<COMMA>font<COMMA>text-family<COMMA>typeface
+How do you make an element's text uppercase?<COMMA>Use 'text-transform: uppercase'<COMMA>Use 'text-transform: lowercase'<COMMA>Use 'text-transform: capitalize'<COMMA>Use 'text-transform: none'
+How do you create a CSS rule that applies to elements with a specific ID?<COMMA>Use the '#' prefix followed by the ID name<COMMA>Use the '.' prefix followed by the ID name<COMMA>Use the 'id' keyword<COMMA>Use the '@' symbol followed by the ID name
+What property is used to set the display property to inline-block?<COMMA>display: inline-block<COMMA>display: block<COMMA>display: inline<COMMA>display: flex
+What property is used to set the height of an element to 100%?<COMMA>height: 100%<COMMA>size: 100%<COMMA>element-height: 100%<COMMA>auto-height: 100%
+How do you create a grid layout with evenly spaced rows?<COMMA>grid-template-rows: repeat(auto-fill, 1fr)<COMMA>grid-rows: equal<COMMA>rows: auto<COMMA>display: grid; rows: equal
+How do you set the height to 50% of the parent container?<COMMA>height: 50%<COMMA>size: 50%<COMMA>element-height: 50%<COMMA>height-percentage: 50%
+What property is used to set the text shadow to 5 pixels horizontal, 5 pixels vertical, and rgba(255, 255, 255, 0.7)?<COMMA>text-shadow: 5px 5px rgba(255, 255, 255, 0.7)<COMMA>shadow: 5px 5px rgba(255, 255, 255, 0.7)<COMMA>text-effect: 5px 5px rgba(255, 255, 255, 0.7)<COMMA>font-shadow: 5px 5px rgba(255, 255, 255, 0.7)
+What is the default value of the 'position' property for an element?<COMMA>static<COMMA>relative<COMMA>absolute<COMMA>fixed
+How do you set the border radius to 10 pixels on all corners?<COMMA>border-radius: 10px<COMMA>radius: 10px<COMMA>corner-radius: 10px<COMMA>border-corner: 10px
+How do you set the font style to inherit?<COMMA>font-style: inherit<COMMA>text-style: inherit<COMMA>font: inherit<COMMA>text-font: inherit
+How do you set the font size to 20 pixels?<COMMA>font-size: 20px<COMMA>text-size: 20px<COMMA>size: 20px<COMMA>font-size: 20
+How do you apply a CSS style to an element when it is focused?<COMMA>:focus<COMMA>:hover<COMMA>:active<COMMA>:visited
+What property is used to control the text alignment in an element?<COMMA>text-align<COMMA>align-text<COMMA>text-position<COMMA>alignment
+How do you create a CSS rule for every odd child element?<COMMA>:nth-child(odd)<COMMA>:odd<COMMA>:nth-of-type(odd)<COMMA>:odd-child
+How do you set the text color to purple?<COMMA>color: purple<COMMA>text-color: purple<COMMA>font-color: purple<COMMA>text: purple
+How do you set the text shadow to 4 pixels horizontal, 4 pixels vertical, and rgba(0, 255, 255, 0.6)?<COMMA>text-shadow: 4px 4px rgba(0, 255, 255, 0.6)<COMMA>shadow: 4px 4px rgba(0, 255, 255, 0.6)<COMMA>text-effect: 4px 4px rgba(0, 255, 255, 0.6)<COMMA>font-shadow: 4px 4px rgba(0, 255, 255, 0.6)
+How do you remove the underline from a link?<COMMA>text-decoration: none<COMMA>text-style: none<COMMA>link-decoration: none<COMMA>underline: none
+How do you specify the grid template rows in a CSS grid?<COMMA>Use 'grid-template-rows'<COMMA>Use 'grid-template-columns'<COMMA>Use 'grid-template-areas'<COMMA>Use 'grid-auto-flow'
+How do you apply a CSS style to an element when it is visited?<COMMA>Use the ':visited' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':active' pseudo-class
+Which property controls the spacing between grid items?<COMMA>gap<COMMA>grid-gap<COMMA>item-gap<COMMA>spacing
+How can you add a border to an element?<COMMA>Use the 'border' property<COMMA>Use the 'outline' property<COMMA>Use the 'background' property<COMMA>Use the 'box-shadow' property
+What property is used to set the height of an element to auto?<COMMA>height: auto<COMMA>size: auto<COMMA>element-height: auto<COMMA>auto-height: true
+What does the `justify-content` property do in a Flexbox container?<COMMA>Aligns items along the main axis<COMMA>Aligns items along the cross axis<COMMA>Sets item size<COMMA>Adjusts spacing
+How do you make an element's width 50% of its parent?<COMMA>width: 50%<COMMA>size: 50%<COMMA>width: half<COMMA>parent-width: 50%
+What property is used to set the border style to outset?<COMMA>border-style: outset<COMMA>border: outset<COMMA>border-color: outset<COMMA>border-thickness: outset
+How do you set the background color to slate gray?<COMMA>background-color: slategray<COMMA>bg-color: slategray<COMMA>background: slategray<COMMA>color: slategray
+What is the purpose of the 'word-break' property?<COMMA>Specifies how words should break when reaching the end of a line<COMMA>Sets the font size<COMMA>Sets the text color<COMMA>Sets the line height
+What property controls the visibility of an element?<COMMA>visibility<COMMA>display<COMMA>opacity<COMMA>show
+How do you create a style that applies to an element when it is active?<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':visited' pseudo-class
+How do you make an element's text italic?<COMMA>Use 'font-style: italic'<COMMA>Use 'font-weight: bold'<COMMA>Use 'text-transform: uppercase'<COMMA>Use 'text-decoration: underline'
+What does the 'visibility' property do?<COMMA>Controls the visibility of an element<COMMA>Sets the height of an element<COMMA>Sets the width of an element<COMMA>Sets the color of an element
+Which property controls the visibility of an element's text?<COMMA>visibility<COMMA>display<COMMA>opacity<COMMA>text-visibility
+What does the 'backface-visibility' property do?<COMMA>Specifies whether the back face of an element is visible when turned<COMMA>Sets the color of an element<COMMA>Sets the size of an element<COMMA>Sets the border of an element
+What does the 'grid-column' property do?<COMMA>Specifies how many columns an element should span in a grid<COMMA>Specifies how many rows an element should span in a grid<COMMA>Sets the gap between columns in a grid<COMMA>Aligns grid items along the row axis
+What does the 'background-position' property do?<COMMA>Specifies the position of the background image<COMMA>Sets the size of the background image<COMMA>Sets the color of the background image<COMMA>Specifies how the background image should be repeated
+How do you create a CSS rule that applies to an element based on its attribute?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the type selector
+How do you set the text color to gold?<COMMA>color: gold<COMMA>text-color: gold<COMMA>font-color: gold<COMMA>text: gold
+How can you apply a style to every element with a specific class?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the class keyword<COMMA>Use the '@' symbol followed by the class name
+How do you set the display style of an element to block?<COMMA>display: block<COMMA>visibility: block<COMMA>position: block<COMMA>float: block
+What property is used to set the color of a border?<COMMA>border-color<COMMA>color<COMMA>border<COMMA>border-style
+How do you create a multi-column layout with a width of 200 pixels each?<COMMA>column-width: 200px<COMMA>columns: 200px<COMMA>column-count: 3<COMMA>multi-column-width: 200px
+What does the 'white-space' property do?<COMMA>Controls how whitespace inside an element is handled<COMMA>Sets the font size<COMMA>Sets the background color<COMMA>Sets the margin of an element
+How do you specify the color of an element's text?<COMMA>Use 'color'<COMMA>Use 'background-color'<COMMA>Use 'border-color'<COMMA>Use 'font-size'
+What property is used to set the grid rows to equal heights?<COMMA>grid-template-rows: repeat(3, 1fr)<COMMA>grid-rows: 3<COMMA>grid-template: rows 3<COMMA>rows: 3
+Which property controls the width of the left and right margins?<COMMA>margin-left and margin-right<COMMA>margin<COMMA>margin-size<COMMA>spacing
+What does the 'flex-wrap' property do in a flex container?<COMMA>Specifies whether flex items should wrap onto multiple lines<COMMA>Specifies the alignment of flex items<COMMA>Specifies the direction of flex items<COMMA>Specifies the size of the flex container
+How do you set the display property to list-item?<COMMA>display: list-item<COMMA>display: block<COMMA>display: inline<COMMA>display: flex
+Which property is used to set the style of an element's border?<COMMA>border-style<COMMA>border<COMMA>border-type<COMMA>border-color
+How do you apply a border to an element?<COMMA>Use 'border'<COMMA>Use 'border-width'<COMMA>Use 'border-color'<COMMA>Use 'border-style'
+What is the purpose of the 'background-position' property?<COMMA>Sets the position of a background image<COMMA>Sets the size of a background image<COMMA>Sets the color of a background image<COMMA>Sets the repeat behavior of a background image
+How do you set the display of an element to inline-block?<COMMA>display: inline-block<COMMA>visibility: inline-block<COMMA>position: inline-block<COMMA>float: inline-block
+How do you specify the maximum width of an element?<COMMA>Use 'max-width'<COMMA>Use 'min-width'<COMMA>Use 'width'<COMMA>Use 'height'
+How do you specify the background repeat in CSS?<COMMA>Use 'background-repeat'<COMMA>Use 'background-size'<COMMA>Use 'background-position'<COMMA>Use 'background-attachment'
+How do you set the display property of an element to block?<COMMA>display: block<COMMA>visibility: block<COMMA>float: block<COMMA>position: block
+How do you set the background color to dark green?<COMMA>background-color: darkgreen<COMMA>bg-color: darkgreen<COMMA>background: darkgreen<COMMA>color: darkgreen
+What property is used to set the background color of an element?<COMMA>background-color<COMMA>bg-color<COMMA>background<COMMA>color
+How do you create a grid layout with three rows of different heights?<COMMA>grid-template-rows: 100px 200px 300px<COMMA>grid-rows: 100px 200px 300px<COMMA>display: grid; rows: 3<COMMA>grid-template: rows 100px 200px 300px
+How do you set a fixed padding for all sides of an element?<COMMA>padding<COMMA>padding-all<COMMA>all-padding<COMMA>spacing
+What property is used to set the size of the content box, including padding and border?<COMMA>box-sizing<COMMA>content-size<COMMA>box-size<COMMA>element-size
+How do you apply a background color to an element?<COMMA>Use 'background-color'<COMMA>Use 'background-image'<COMMA>Use 'background-size'<COMMA>Use 'background-repeat'
+What does the 'background' shorthand property do?<COMMA>Sets all background properties in one declaration<COMMA>Sets the border style<COMMA>Sets the color of the text<COMMA>Sets the font size
+How do you set the border style to hidden?<COMMA>border-style: hidden<COMMA>border: hidden<COMMA>border-color: hidden<COMMA>border-thickness: hidden
+What does the 'opacity' property do?<COMMA>Sets the transparency level of an element<COMMA>Sets the width of an element<COMMA>Sets the height of an element<COMMA>Sets the color of an element
+How do you specify the height of an element in CSS?<COMMA>Use 'height'<COMMA>Use 'width'<COMMA>Use 'padding'<COMMA>Use 'margin'
+What does the `font-variant` property do?<COMMA>Sets font variations like small-caps<COMMA>Defines font size<COMMA>Controls font weight<COMMA>Adjusts font style
+How do you create a style that applies to all elements of a specific class?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the 'class' keyword<COMMA>Use the '@' symbol followed by the class name
+How do you set a border for an element only on the top side?<COMMA>border-top<COMMA>top-border<COMMA>border: top<COMMA>border-style-top
+How do you make an element visible but transparent?<COMMA>opacity<COMMA>visibility<COMMA>background<COMMA>display
+What is the function of the 'vertical-align' property?<COMMA>Aligns inline or table-cell elements vertically<COMMA>Aligns block elements horizontally<COMMA>Controls the width of inline elements<COMMA>Adjusts the height of inline elements
+How do you create a CSS grid layout with two rows and two columns?<COMMA>grid-template-rows: 1fr 1fr; grid-template-columns: 1fr 1fr<COMMA>grid-layout: 2x2<COMMA>grid-template: 2x2<COMMA>grid-rows: 2; grid-columns: 2
+How do you create a CSS rule that applies to all elements?<COMMA>Use the '*' selector<COMMA>Use the '.' selector<COMMA>Use the '#' selector<COMMA>Use the 'html' selector
+How do you set a background color using RGBA values?<COMMA>background-color: rgba(<COMMA>background-color: rgb<COMMA>background: rgba<COMMA>bg-color: rgba
+What is the purpose of the 'clip-path' property?<COMMA>Defines a clipping region for an element<COMMA>Sets the background color<COMMA>Changes the border style<COMMA>Sets the size of the element
+What property is used to control the space between characters?<COMMA>letter-spacing<COMMA>word-spacing<COMMA>line-height<COMMA>text-spacing
+What property is used to control the space between flex items?<COMMA>gap<COMMA>item-spacing<COMMA>space-between<COMMA>flex-spacing
+What property is used to create a grid layout with specified column sizes?<COMMA>grid-template-columns<COMMA>grid-columns<COMMA>column-size<COMMA>column-width
+What property is used to set the border style to none?<COMMA>border-style: none<COMMA>border: none<COMMA>border-color: none<COMMA>border-thickness: none
+How do you create a flex container with items spaced evenly?<COMMA>justify-content: space-evenly<COMMA>align-items: space-evenly<COMMA>flex-space: evenly<COMMA>items-spacing: evenly
+What property is used to set the font size to 32 pixels?<COMMA>font-size: 32px<COMMA>text-size: 32px<COMMA>size: 32px<COMMA>font-size: 32
+What is the purpose of the 'overflow-y' property?<COMMA>Specifies the vertical overflow behavior<COMMA>Specifies the horizontal overflow behavior<COMMA>Sets the height of the element<COMMA>Sets the width of the element
+What property is used to set the width of an element to 100% of its parent?<COMMA>width: 100%<COMMA>size: 100%<COMMA>element-width: 100%<COMMA>width-percentage: 100%
+What property is used to set the font size to small caps?<COMMA>font-variant: small-caps<COMMA>text-transform: small-caps<COMMA>font-style: small-caps<COMMA>font-size: small-caps
+What property is used to set the shadow effect on text?<COMMA>text-shadow<COMMA>shadow<COMMA>font-shadow<COMMA>text-effect
+What is the purpose of the 'grid-template-rows' property?<COMMA>Defines the size of the rows in a grid<COMMA>Defines the size of the columns in a grid<COMMA>Sets the gap between rows<COMMA>Defines the number of items in a grid
+What property is used to set the text transformation to uppercase?<COMMA>text-transform: uppercase<COMMA>text-style: uppercase<COMMA>text-case: uppercase<COMMA>font-transform: uppercase
+How do you set the width of an element to 30 pixels?<COMMA>width: 30px<COMMA>size: 30px<COMMA>element-width: 30px<COMMA>width: 30
+How do you create a CSS rule for elements with a specific ID?<COMMA>Use the '#' prefix followed by the ID name<COMMA>Use the '.' prefix followed by the ID name<COMMA>Use the 'id' keyword<COMMA>Use the '@' symbol followed by the ID name
+What does the `visibility` property do?<COMMA>Controls whether an element is visible or hidden<COMMA>Sets the opacity of an element<COMMA>Aligns an element<COMMA>Defines element size
+What property is used to set the width of a flex container?<COMMA>width<COMMA>flex-width<COMMA>flex-size<COMMA>container-width
+How do you set the padding to 5 pixels on the top and bottom, and 15 pixels on the left and right?<COMMA>padding: 5px 15px<COMMA>padding: 15px 5px<COMMA>padding: 5px 15px 5px 15px<COMMA>padding: 15px 5px 15px 5px
+How do you set the text shadow to 7 pixels horizontal, 7 pixels vertical, and rgba(0, 0, 255, 0.4)?<COMMA>text-shadow: 7px 7px rgba(0, 0, 255, 0.4)<COMMA>shadow: 7px 7px rgba(0, 0, 255, 0.4)<COMMA>text-effect: 7px 7px rgba(0, 0, 255, 0.4)<COMMA>font-shadow: 7px 7px rgba(0, 0, 255, 0.4)
+How do you set the text decoration to underline?<COMMA>text-decoration: underline<COMMA>text-style: underline<COMMA>decoration: underline<COMMA>font-style: underline
+How do you set the display property to block?<COMMA>display: block<COMMA>display: inline-block<COMMA>display: flex<COMMA>display: grid
+How do you set the background color to tomato?<COMMA>background-color: tomato<COMMA>bg-color: tomato<COMMA>background: tomato<COMMA>color: tomato
+What is the purpose of the 'position' property?<COMMA>Controls the positioning of an element<COMMA>Sets the font size<COMMA>Adjusts the border width<COMMA>Changes the text color
+What property is used to set the width of a border?<COMMA>border-width<COMMA>border<COMMA>width<COMMA>border-size
+How do you specify the background image position in CSS?<COMMA>Use 'background-position'<COMMA>Use 'background-size'<COMMA>Use 'background-repeat'<COMMA>Use 'background-attachment'
+What does the `border-style` property do?<COMMA>Sets the style of the border<COMMA>Controls border color<COMMA>Sets border width<COMMA>Adjusts border spacing
+How do you make text bold in CSS?<COMMA>Use the 'font-weight' property<COMMA>Use the 'text-transform' property<COMMA>Use the 'font-style' property<COMMA>Use the 'text-decoration' property
+How do you set the font size to medium?<COMMA>font-size: medium<COMMA>text-size: medium<COMMA>size: medium<COMMA>font: medium
+What property is used to set the font size to 20 pixels?<COMMA>font-size: 20px<COMMA>text-size: 20px<COMMA>size: 20px<COMMA>font-size: 20
+How do you set the width of an element to 50 pixels?<COMMA>width: 50px<COMMA>size: 50px<COMMA>element-width: 50px<COMMA>width: 50
+How do you set the background image to no-repeat and center?<COMMA>background: no-repeat center<COMMA>background-repeat: no-repeat; background-position: center<COMMA>background-repeat: no-repeat; background-position: center<COMMA>background-image: no-repeat center
+How do you set the border width to 5 pixels?<COMMA>border-width: 5px<COMMA>border: 5px<COMMA>width: 5px<COMMA>border-size: 5px
+How do you make an element invisible but still occupy space?<COMMA>Use the 'visibility: hidden' property<COMMA>Use the 'display: none' property<COMMA>Use the 'opacity: 0' property<COMMA>Use the 'position: absolute' property
+What property is used to create a fixed position for an element?<COMMA>position: fixed<COMMA>position: absolute<COMMA>position: relative<COMMA>position: static
+What does the `grid-auto-flow` property do in CSS Grid?<COMMA>Controls the automatic placement of grid items<COMMA>Defines the grid size<COMMA>Sets the number of columns<COMMA>Aligns grid items
+How do you set the font weight to bolder?<COMMA>font-weight: bolder<COMMA>font-style: bolder<COMMA>text-weight: bolder<COMMA>font: bolder
+How do you center text horizontally within an element?<COMMA>text-align: center<COMMA>text-position: center<COMMA>align: center<COMMA>center-text: true
+Which property is used to change the font size of an element?<COMMA>font-size<COMMA>font-family<COMMA>line-height<COMMA>text-align
+How do you create a flexible grid layout?<COMMA>display: grid<COMMA>display: flex<COMMA>grid-template<COMMA>flex-template
+Which property is used to set the border radius of the bottom-right corner?<COMMA>border-bottom-right-radius<COMMA>border-radius-bottom-right<COMMA>bottom-right-radius<COMMA>radius-bottom-right
+What property is used to create a visual separator between items?<COMMA>border<COMMA>separator<COMMA>margin<COMMA>padding
+How do you apply a style to an element with multiple classes?<COMMA>Use both class names separated by a period<COMMA>Use a comma between class names<COMMA>Use a space between class names<COMMA>Use a plus sign between class names
+How do you create a border with a ridge style?<COMMA>border-style: ridge<COMMA>border: ridge<COMMA>border-color: ridge<COMMA>border-thickness: ridge
+How do you set the height to auto?<COMMA>height: auto<COMMA>size: auto<COMMA>element-height: auto<COMMA>height-auto: true
+What does the `display: flex` property do?<COMMA>Creates a flexible container<COMMA>Aligns text<COMMA>Sets an element's background<COMMA>Adjusts font size
+What property is used to set the width of a flex item to 50%?<COMMA>flex-basis: 50%<COMMA>width: 50%<COMMA>flex-width: 50%<COMMA>item-width: 50%
+How do you set the background color to indigo?<COMMA>background-color: indigo<COMMA>bg-color: indigo<COMMA>background: indigo<COMMA>color: indigo
+How do you create a CSS rule that applies to elements based on their attribute presence?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the type selector
+How do you set the font size to 32 pixels?<COMMA>font-size: 32px<COMMA>text-size: 32px<COMMA>size: 32px<COMMA>font-size: 32
+How do you apply a style to an element when it is hovered over?<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':visited' pseudo-class<COMMA>Use the ':active' pseudo-class
+How do you make text bold?<COMMA>font-weight: bold<COMMA>font-style: bold<COMMA>text-weight: bold<COMMA>font: bold
+What property is used to set the height of a grid item to span 2 rows?<COMMA>grid-row: span 2<COMMA>row-span: 2<COMMA>item-row: span 2<COMMA>span-row: 2
+What property is used to set the background size to contain?<COMMA>background-size: contain<COMMA>background: contain<COMMA>background-image: contain<COMMA>background-attachment: contain
+How do you set the width of an element to 100%?<COMMA>width: 100%<COMMA>size: 100%<COMMA>parent-width: 100%<COMMA>auto-width: 100%
+How do you set a CSS rule for an element when it is visited?<COMMA>:visited<COMMA>:link<COMMA>:hover<COMMA>:active
+What does the `line-height` property do?<COMMA>Sets the amount of space between lines of text<COMMA>Controls text color<COMMA>Defines text size<COMMA>Adjusts text alignment
+What does the 'position' property do?<COMMA>Specifies the positioning method of an element<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the border style
+What property is used to set the spacing between items in a Flexbox container?<COMMA>gap<COMMA>item-gap<COMMA>spacing<COMMA>margin
+How do you set the height of an element to a specific value?<COMMA>height<COMMA>size<COMMA>height-value<COMMA>specific-height
+How do you create a layout with three columns using CSS Grid?<COMMA>grid-template-columns: 1fr 1fr 1fr<COMMA>display: grid; columns: 3<COMMA>display: flex; flex-direction: row<COMMA>grid-columns: 3
+What does the 'overflow' property do?<COMMA>Controls how content that overflows its container is handled<COMMA>Sets the width of an element<COMMA>Adjusts the padding of an element<COMMA>Changes the font style of text
+What property is used to set the border width of an element?<COMMA>border-width<COMMA>border<COMMA>width<COMMA>border-size
+What does the 'grid-auto-flow' property do in a CSS grid?<COMMA>Controls how auto-placed items are flowed into the grid<COMMA>Defines the number of rows<COMMA>Defines the number of columns<COMMA>Sets the alignment of grid items
+Which property is used to control the layout of grid items?<COMMA>grid-template-areas<COMMA>layout<COMMA>grid-layout<COMMA>item-align
+How do you set the display property to table?<COMMA>display: table<COMMA>display: block<COMMA>display: inline<COMMA>display: grid
+How do you apply a border to the top and bottom of an element?<COMMA>border-top and border-bottom<COMMA>border: top-bottom<COMMA>top-border and bottom-border<COMMA>border-style: top-bottom
+What property is used to set the text decoration to line-through?<COMMA>text-decoration: line-through<COMMA>text-style: line-through<COMMA>font-decoration: line-through<COMMA>line-through: true
+How do you set the text color to black?<COMMA>color: black<COMMA>text-color: black<COMMA>font-color: black<COMMA>color: #000
+What property is used to create space between an element's border and its content?<COMMA>padding<COMMA>margin<COMMA>border-spacing<COMMA>gap
+How do you set the border width to 2 pixels on the top and bottom, and 4 pixels on the left and right?<COMMA>border-width: 2px 4px<COMMA>border: 2px 4px<COMMA>border-width: 4px 2px<COMMA>border: 4px 2px
+How do you set the background color to white?<COMMA>background-color: white<COMMA>bg-color: white<COMMA>background: white<COMMA>color: white
+What does the `justify-items` property do in Grid?<COMMA>Aligns grid items along the inline axis<COMMA>Aligns grid items along the block axis<COMMA>Defines grid template<COMMA>Adjusts grid size
+How do you set the text color to silver?<COMMA>color: silver<COMMA>text-color: silver<COMMA>font-color: silver<COMMA>text: silver
+What property is used to control the spacing between letters?<COMMA>letter-spacing<COMMA>word-spacing<COMMA>line-spacing<COMMA>text-spacing
+What is the default value of the 'display' property for a 'div' element?<COMMA>block<COMMA>inline<COMMA>flex<COMMA>grid
+How do you create a CSS rule for elements with a specific attribute?<COMMA>Use attribute selectors<COMMA>Use class selectors<COMMA>Use ID selectors<COMMA>Use type selectors
+How do you set a maximum height for an element?<COMMA>max-height<COMMA>height-max<COMMA>maximum-height<COMMA>height-limit
+What is the purpose of the 'text-shadow' property?<COMMA>Adds shadow effects to text<COMMA>Sets the background color<COMMA>Sets the text color<COMMA>Sets the font size
+What does the `grid-template-rows` property do in a grid layout?<COMMA>Defines the number and size of rows<COMMA>Sets the alignment of rows<COMMA>Controls the width of columns<COMMA>Adjusts item spacing
+What does the 'padding' property do?<COMMA>Sets the space inside the border of an element<COMMA>Sets the space outside the border of an element<COMMA>Sets the border width<COMMA>Sets the border color
+How do you create a CSS rule that applies to all elements with a specific class?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the 'class' keyword<COMMA>Use the '@' symbol followed by the class name
+What does the `grid-column` property do?<COMMA>Specifies how many columns an element should span<COMMA>Sets the number of columns in a grid<COMMA>Defines the column width<COMMA>Aligns columns
+What does the 'text-shadow' property do?<COMMA>Adds shadow effects to text<COMMA>Sets the background color<COMMA>Sets the text color<COMMA>Sets the font size
+What does the `border-collapse` property do in tables?<COMMA>Collapses table borders into a single border<COMMA>Separates table borders<COMMA>Adjusts table spacing<COMMA>Sets border style
+How do you create a CSS rule that applies to elements based on their attributes?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the type selector
+How do you create a CSS rule for elements that are not focused?<COMMA>Use the ':not(:focus)' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':active' pseudo-class
+How do you set the display property to flex?<COMMA>display: flex<COMMA>display: grid<COMMA>layout: flex<COMMA>flex: container
+How do you set the font size to 40 pixels?<COMMA>font-size: 40px<COMMA>text-size: 40px<COMMA>size: 40px<COMMA>font-size: 40
+How do you set the margin to 0 on the top and 10 pixels on the bottom?<COMMA>margin: 0 0 10px 0<COMMA>margin: 10px 0<COMMA>margin: 0 10px<COMMA>margin: 0 0 10px
+How do you change the text color of an element?<COMMA>Use the 'color' property<COMMA>Use the 'background-color' property<COMMA>Use the 'border-color' property<COMMA>Use the 'font-size' property
+How do you set the font weight to 300?<COMMA>font-weight: 300<COMMA>text-weight: 300<COMMA>weight: 300<COMMA>font-style: 300
+What is the function of the 'align-items' property in a flex container?<COMMA>Aligns items along the cross axis<COMMA>Aligns items along the main axis<COMMA>Sets the direction of items<COMMA>Controls the wrapping of items
+How do you set the width to 75% of the parent container?<COMMA>width: 75%<COMMA>size: 75%<COMMA>element-width: 75%<COMMA>width-percentage: 75%
+How do you set the background of an element to be fixed?<COMMA>background-attachment: fixed<COMMA>background: fixed<COMMA>bg-attachment: fixed<COMMA>attachment: fixed
+What property is used to set the font size to large?<COMMA>font-size: large<COMMA>text-size: large<COMMA>size: large<COMMA>font: large
+What property is used to set the margin of an element?<COMMA>margin<COMMA>padding<COMMA>border<COMMA>spacing
+What does the 'background-color' property do?<COMMA>Sets the background color of an element<COMMA>Sets the text color<COMMA>Sets the border color<COMMA>Sets the font size
+How do you create a border with rounded corners?<COMMA>border-radius<COMMA>corner-radius<COMMA>radius<COMMA>round-border
+How do you set a gradient background from top to bottom?<COMMA>background: linear-gradient(to bottom, color1, color2)<COMMA>background: gradient(top-bottom, color1, color2)<COMMA>background-image: linear-gradient(color1, color2)<COMMA>background-image: gradient(top-bottom, color1, color2)
+How do you create a CSS rule that targets elements based on their type?<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the attribute selector
+What does the `flex-direction` property do in Flexbox?<COMMA>Defines the direction of flex items<COMMA>Aligns items along the cross axis<COMMA>Controls item size<COMMA>Adjusts spacing
+What does the `transform` property do?<COMMA>Applies 2D or 3D transformations to an element<COMMA>Sets the size of an element<COMMA>Adjusts the position of an element<COMMA>Controls the visibility of an element
+How do you create a border with a dotted style?<COMMA>border-style: dotted<COMMA>border: dotted<COMMA>border-color: dotted<COMMA>border-thickness: dotted
+How do you create a CSS rule that applies to elements with a specific pseudo-class?<COMMA>Use the pseudo-class selector<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector
+What property is used to set the alignment of grid items?<COMMA>align-items<COMMA>justify-items<COMMA>grid-align<COMMA>align-content
+What does the `grid-template-columns` property do?<COMMA>Defines the size of columns in a grid<COMMA>Sets the number of columns<COMMA>Controls row size<COMMA>Aligns grid items
+What property is used to set the text alignment to center within a flex container?<COMMA>justify-content: center<COMMA>align-items: center<COMMA>text-align: center<COMMA>align-content: center
+How do you apply a style to a specific child element of a parent?<COMMA>Use a descendant selector<COMMA>Use a sibling selector<COMMA>Use an ID selector<COMMA>Use a class selector
+How do you set the border radius to 25 pixels?<COMMA>border-radius: 25px<COMMA>radius: 25px<COMMA>corner-radius: 25px<COMMA>border-corner: 25px
+Which CSS property is used to hide an element?<COMMA>display<COMMA>visibility<COMMA>opacity<COMMA>hide
+What property is used to set the alignment of items in a Flexbox container?<COMMA>align-items<COMMA>justify-items<COMMA>flex-align<COMMA>align-content
+What property is used to adjust the space between letters?<COMMA>letter-spacing<COMMA>text-spacing<COMMA>word-spacing<COMMA>line-height
+What property is used to set the margin to auto in a flex container?<COMMA>margin: auto<COMMA>auto-margin: true<COMMA>flex-margin: auto<COMMA>container-margin: auto
+What does the `text-align-last` property do?<COMMA>Specifies the text alignment of the last line in a block-level container<COMMA>Aligns all lines in a block-level container<COMMA>Defines text decoration<COMMA>Adjusts text size
+What property is used to set the background position?<COMMA>background-position<COMMA>bg-position<COMMA>position<COMMA>background
+What property is used to set the text alignment to justify?<COMMA>text-align: justify<COMMA>text-align: center<COMMA>text-justify: true<COMMA>justify-text: true
+How do you specify the line height of text in CSS?<COMMA>Use 'line-height'<COMMA>Use 'font-size'<COMMA>Use 'font-weight'<COMMA>Use 'text-align'
+How do you create a CSS rule for elements that are focused?<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':visited' pseudo-class
+What property is used to create space between rows in a grid layout?<COMMA>row-gap<COMMA>grid-gap<COMMA>spacing<COMMA>item-gap
+How do you set the margin to 20 pixels on all sides?<COMMA>margin: 20px<COMMA>padding: 20px<COMMA>margin-all: 20px<COMMA>space: 20px
+What does the 'flex-direction' property do?<COMMA>Defines the direction of flex items<COMMA>Aligns flex items along the cross axis<COMMA>Aligns flex items along the main axis<COMMA>Sets the size of flex items
+How do you set the grid rows to a minimum height of 50 pixels?<COMMA>grid-auto-rows: minmax(50px, auto)<COMMA>grid-template-rows: minmax(50px, auto)<COMMA>grid-rows: minmax(50px, auto)<COMMA>rows: minmax(50px, auto)
+What property is used to set the shadow effect on an element?<COMMA>box-shadow<COMMA>shadow<COMMA>element-shadow<COMMA>effect-shadow
+What is the purpose of the 'flex-grow' property?<COMMA>Specifies how much a flex item will grow relative to the rest of the flex items<COMMA>Specifies the width of a flex item<COMMA>Specifies the alignment of a flex item<COMMA>Specifies the wrapping of flex items
+How do you set the alignment of text within an element?<COMMA>text-align<COMMA>align-text<COMMA>text-position<COMMA>text-style
+What property is used to create a border around an element?<COMMA>border<COMMA>border-width<COMMA>border-style<COMMA>border-color
+What does the 'justify-content' property do in a flex container?<COMMA>Aligns flex items along the main axis<COMMA>Aligns flex items along the cross axis<COMMA>Sets the direction of flex items<COMMA>Controls the wrapping of flex items
+How do you set the font weight to 800?<COMMA>font-weight: 800<COMMA>text-weight: 800<COMMA>weight: 800<COMMA>font-style: 800
+How do you create a grid layout with equal column sizes?<COMMA>grid-template-columns: repeat(auto-fill, minmax(0, 1fr))<COMMA>grid-columns: equal<COMMA>grid-template: equal-columns<COMMA>display: grid
+How do you create a flex container with items aligned to the start of the container?<COMMA>align-items: flex-start<COMMA>justify-content: flex-start<COMMA>align-content: flex-start<COMMA>items-align: start
+How do you set the margin to 0 pixels on all sides?<COMMA>margin: 0<COMMA>margin: 0px<COMMA>margin: 0 0<COMMA>margin: 0px 0px
+How do you set the border style to outset?<COMMA>border-style: outset<COMMA>border: outset<COMMA>border-color: outset<COMMA>border-thickness: outset
+How do you set the text decoration to blink?<COMMA>text-decoration: blink<COMMA>text-style: blink<COMMA>font-decoration: blink<COMMA>blink: true
+How do you set the text color to brown?<COMMA>color: brown<COMMA>text-color: brown<COMMA>font-color: brown<COMMA>text: brown
+How do you set the padding to 12 pixels on the top, 8 pixels on the right, 12 pixels on the bottom, and 8 pixels on the left?<COMMA>padding: 12px 8px<COMMA>padding: 12px 8px 12px 8px<COMMA>padding: 12px 8px 8px 12px<COMMA>padding: 8px 12px
+How do you create a style that applies to all elements with a specific attribute?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the type selector
+How do you set the border color to black?<COMMA>border-color: black<COMMA>border: black<COMMA>color: black<COMMA>border-style: black
+How do you create a CSS rule for elements with a specific attribute and value?<COMMA>Use attribute selectors<COMMA>Use class selectors<COMMA>Use ID selectors<COMMA>Use type selectors
+What does the `border-collapse` property do for tables?<COMMA>Specifies whether table borders should be collapsed or separated<COMMA>Defines border color<COMMA>Controls border width<COMMA>Adjusts border style
+How do you create a CSS rule for every third child element?<COMMA>:nth-child(3n)<COMMA>:third-child<COMMA>:nth-of-type(3)<COMMA>:third
+What property is used to set the size of an element's content box?<COMMA>box-sizing<COMMA>content-size<COMMA>size<COMMA>box-size
+What property is used to set the padding to 15 pixels on the top and bottom, and 10 pixels on the left and right?<COMMA>padding: 15px 10px<COMMA>padding: 10px 15px<COMMA>padding: 15px 10px 10px 15px<COMMA>padding: 10px 15px 10px
+What is the purpose of the 'float' property?<COMMA>Controls the horizontal positioning of an element<COMMA>Sets the width of an element<COMMA>Sets the height of an element<COMMA>Controls the vertical positioning of an element
+How do you set the padding to 12 pixels on the top and bottom, and 8 pixels on the left and right?<COMMA>padding: 12px 8px<COMMA>padding: 8px 12px<COMMA>padding: 12px 8px 12px 8px<COMMA>padding: 8px 12px 8px 12px
+What is the purpose of the 'white-space' property?<COMMA>Controls how whitespace inside an element is handled<COMMA>Sets the color of the text<COMMA>Sets the size of the text<COMMA>Sets the background color of the text
+How do you set the margin to 5 pixels on all sides?<COMMA>margin: 5px<COMMA>padding: 5px<COMMA>margin-all: 5px<COMMA>space: 5px
+How do you specify the margin of an element in CSS?<COMMA>Use 'margin'<COMMA>Use 'padding'<COMMA>Use 'border'<COMMA>Use 'outline'
+What property is used to set the height of an element to 100% of its parent?<COMMA>height: 100%<COMMA>size: 100%<COMMA>element-height: 100%<COMMA>height: full
+What property is used to set the border radius to 10 pixels on the top-left and bottom-right corners?<COMMA>border-radius: 10px 0 0 10px<COMMA>radius: 10px 0 0 10px<COMMA>corner-radius: 10px 0 0 10px<COMMA>border-corner: 10px 0 0 10px
+How do you set the width of an element to 50%?<COMMA>width: 50%<COMMA>size: 50%<COMMA>element-width: 50%<COMMA>width-percentage: 50%
+What does the `border-image` property do?<COMMA>Sets an image as the border of an element<COMMA>Defines the border color<COMMA>Adjusts border style<COMMA>Controls border width
+How do you apply a style to all `<p>` elements?<COMMA>p { }<COMMA>paragraph { }<COMMA>text { }<COMMA>p-text { }
+What is the purpose of the 'transform' property?<COMMA>Applies 2D or 3D transformations to an element<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the position of an element
+What does the `float` property do?<COMMA>Allows elements to be pushed to the left or right<COMMA>Controls text alignment<COMMA>Sets the position<COMMA>Defines font size
+What property is used to set the grid row to span multiple rows?<COMMA>grid-row: span 2<COMMA>row-span: 2<COMMA>item-row: 2<COMMA>grid-span: 2
+What property is used to set the text decoration to underline?<COMMA>text-decoration: underline<COMMA>text-style: underline<COMMA>font-decoration: underline<COMMA>underline: true
+How do you create a CSS rule that applies to an element when it is being focused?<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':visited' pseudo-class
+What does the 'align-content' property do in a flex container?<COMMA>Aligns the flex container's lines within the flex container<COMMA>Aligns flex items along the main axis<COMMA>Aligns flex items along the cross axis<COMMA>Sets the direction of flex items
+What does the `border-collapse` property do?<COMMA>Sets whether table borders are collapsed or separated<COMMA>Defines border color<COMMA>Controls border width<COMMA>Adjusts border style
+How do you change the display style of an element to inline?<COMMA>display: inline<COMMA>visibility: inline<COMMA>position: inline<COMMA>float: inline
+What does the 'text-indent' property do?<COMMA>Sets the indentation of the first line of text<COMMA>Sets the line height<COMMA>Sets the font size<COMMA>Sets the text color
+What does the `font-weight` property do?<COMMA>Sets the thickness of the font<COMMA>Controls the font size<COMMA>Aligns text<COMMA>Sets text color
+What property is used to set the background image to a URL?<COMMA>background-image: url('path/to/image.jpg')<COMMA>background: url('path/to/image.jpg')<COMMA>bg-image: url('path/to/image.jpg')<COMMA>image: url('path/to/image.jpg')
+How do you create a flex container in CSS?<COMMA>Use 'display: flex'<COMMA>Use 'display: grid'<COMMA>Use 'display: block'<COMMA>Use 'display: inline'
+How do you set the padding to 10 pixels on the top, 20 pixels on the right, 30 pixels on the bottom, and 40 pixels on the left?<COMMA>padding: 10px 20px 30px 40px<COMMA>padding: 10px 40px 30px 20px<COMMA>padding: 10px 20px 40px 30px<COMMA>padding: 20px 10px 30px 40px
+How do you set the border color to gray?<COMMA>border-color: gray<COMMA>border: gray<COMMA>color: gray<COMMA>border-style: gray
+How do you set the display property to none?<COMMA>display: none<COMMA>visibility: none<COMMA>float: none<COMMA>position: none
+How do you set the border style to double with a width of 4 pixels?<COMMA>border-style: double; border-width: 4px<COMMA>border: double 4px<COMMA>border-style: double<COMMA>border: 4px double
+How do you set a border with a solid style?<COMMA>border-style: solid<COMMA>border: solid<COMMA>border-color: solid<COMMA>border-thickness: solid
+How do you set the margin on the top of an element?<COMMA>margin-top<COMMA>top-margin<COMMA>margin<COMMA>spacing
+How do you set the padding to 8 pixels on the top and bottom, and 16 pixels on the left and right?<COMMA>padding: 8px 16px<COMMA>padding: 16px 8px<COMMA>padding: 8px 16px 8px 16px<COMMA>padding: 16px 8px 16px 8px
+How do you set the margin to 10 pixels on the top and bottom, and 20 pixels on the left and right?<COMMA>margin: 10px 20px<COMMA>margin: 20px 10px<COMMA>margin: 10px 20px 10px 20px<COMMA>margin: 20px 10px 20px 10px
+What property is used to set the text shadow to 1 pixel horizontal, 1 pixel vertical, and grey?<COMMA>text-shadow: 1px 1px grey<COMMA>shadow: 1px 1px grey<COMMA>text-effect: 1px 1px grey<COMMA>font-shadow: 1px 1px grey
+How do you specify the line height in CSS?<COMMA>Use 'line-height'<COMMA>Use 'font-size'<COMMA>Use 'font-weight'<COMMA>Use 'text-align'
+How do you apply a border to the bottom of an element?<COMMA>border-bottom<COMMA>border<COMMA>bottom-border<COMMA>border-style-bottom
+How do you set the padding of an element to 10 pixels on all sides?<COMMA>padding: 10px<COMMA>padding-all: 10px<COMMA>padding: 10<COMMA>space: 10px
+How do you set the height to 100vh?<COMMA>height: 100vh<COMMA>size: 100vh<COMMA>element-height: 100vh<COMMA>auto-height: 100vh
+How do you set the font family to Arial?<COMMA>font-family: Arial<COMMA>text-family: Arial<COMMA>font: Arial<COMMA>typeface: Arial
+What does the `grid-template-rows` property do in CSS Grid?<COMMA>Defines the size of rows in a grid<COMMA>Sets the number of rows<COMMA>Controls column size<COMMA>Aligns grid items
+How do you create a flex container with items centered horizontally?<COMMA>justify-content: center<COMMA>align-items: center<COMMA>text-align: center<COMMA>align-content: center
+How do you set the display property to inline?<COMMA>display: inline<COMMA>visibility: inline<COMMA>float: inline<COMMA>position: inline
+What does the 'word-wrap' property do?<COMMA>Specifies whether long words should be broken and wrap onto the next line<COMMA>Sets the font size<COMMA>Sets the color of the text<COMMA>Sets the text alignment
+How do you set the width to 100% of the parent container?<COMMA>width: 100%<COMMA>size: 100%<COMMA>element-width: 100%<COMMA>width-percentage: 100%
+What does the `text-align` property do?<COMMA>Sets the alignment of text<COMMA>Changes text size<COMMA>Adjusts text color<COMMA>Aligns text vertically
+What does the `background-origin` property do?<COMMA>Defines the origin position of the background image<COMMA>Sets the background color<COMMA>Controls the background size<COMMA>Adjusts the background position
+How do you set the background color to light cyan?<COMMA>background-color: lightcyan<COMMA>bg-color: lightcyan<COMMA>background: lightcyan<COMMA>color: lightcyan
+What does the `z-index` property do?<COMMA>Controls the stacking order of elements<COMMA>Sets the size of an element<COMMA>Aligns elements<COMMA>Sets opacity
+What is the purpose of the 'flex-wrap' property?<COMMA>Controls whether flex items should wrap onto multiple lines<COMMA>Sets the alignment of flex items<COMMA>Defines the direction of flex items<COMMA>Sets the size of flex items
+How do you create a CSS rule that applies to elements based on their type?<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the attribute selector
+What is the purpose of the 'letter-spacing' property?<COMMA>Controls the space between letters in text<COMMA>Sets the font size<COMMA>Sets the line height<COMMA>Sets the text color
+Which property is used to set the size of the content box including padding and border?<COMMA>box-sizing<COMMA>content-size<COMMA>size<COMMA>box-size
+How do you specify the background position in CSS?<COMMA>Use 'background-position'<COMMA>Use 'background-size'<COMMA>Use 'background-repeat'<COMMA>Use 'background-attachment'
+What does the 'text-overflow' property do?<COMMA>Specifies how overflowed content that is not displayed should be signaled<COMMA>Sets the color of the text<COMMA>Sets the size of the text<COMMA>Sets the alignment of the text
+What is the purpose of the 'text-align' property?<COMMA>Controls the horizontal alignment of text<COMMA>Sets the font size<COMMA>Adjusts the line height<COMMA>Sets the text color
+How do you set the display property to inline-block?<COMMA>display: inline-block<COMMA>display: block-inline<COMMA>layout: inline-block<COMMA>inline-block: true
+How do you set the border style to solid?<COMMA>border-style: solid<COMMA>border: solid<COMMA>border-color: solid<COMMA>border-thickness: solid
+How do you make an element hidden but still take up space in the layout?<COMMA>visibility: hidden<COMMA>display: none<COMMA>opacity: 0<COMMA>hidden: true
+How do you set a CSS rule for an element when it is focused?<COMMA>:focus<COMMA>:hover<COMMA>:active<COMMA>:visited
+How do you center an element using Flexbox?<COMMA>justify-content: center<COMMA>align-items: center<COMMA>margin: auto<COMMA>text-align: center
+How do you set the text color to medium purple?<COMMA>color: mediumpurple<COMMA>text-color: mediumpurple<COMMA>font-color: mediumpurple<COMMA>text: mediumpurple
+How do you set a specific font weight for text?<COMMA>font-weight: bold<COMMA>font-style: bold<COMMA>text-weight: bold<COMMA>weight: bold
+How do you create a layout with equal-height rows using CSS Grid?<COMMA>grid-template-rows: repeat(auto-fill, 1fr)<COMMA>grid-rows: equal<COMMA>rows: auto<COMMA>display: grid; rows: equal
+How do you apply a CSS style to an element based on its state?<COMMA>Use pseudo-classes like :hover, :focus<COMMA>Use element selectors<COMMA>Use class selectors<COMMA>Use ID selectors
+Which property is used to set the space between lines of text?<COMMA>line-height<COMMA>text-spacing<COMMA>letter-spacing<COMMA>word-spacing
+What property is used to set the space between items in a grid layout?<COMMA>gap<COMMA>spacing<COMMA>grid-gap<COMMA>item-gap
+What property is used to set the background color to maroon?<COMMA>background-color: maroon<COMMA>bg-color: maroon<COMMA>background: maroon<COMMA>color: maroon
+What is the purpose of the 'visibility' property?<COMMA>Controls the visibility of an element<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the position of an element
+What does the `text-decoration` property do?<COMMA>Sets text decoration (e.g., underline, overline)<COMMA>Controls text color<COMMA>Adjusts text size<COMMA>Aligns text
+How do you set the background color to light goldenrod yellow?<COMMA>background-color: lightgoldenrodyellow<COMMA>bg-color: lightgoldenrodyellow<COMMA>background: lightgoldenrodyellow<COMMA>color: lightgoldenrodyellow
+What is the default value of the `position` property?<COMMA>static<COMMA>relative<COMMA>absolute<COMMA>fixed
+What property is used to set the border color to black?<COMMA>border-color: black<COMMA>border: black<COMMA>color: black<COMMA>border-style: black
+What property controls the size of the content area of an element?<COMMA>box-sizing<COMMA>content-size<COMMA>size<COMMA>box-size
+How do you set the border style to double with 4 pixels width?<COMMA>border-style: double; border-width: 4px<COMMA>border: double; border-width: 4px<COMMA>border-style: double<COMMA>border: double 4px
+What is the purpose of the 'font-weight' property?<COMMA>Sets the weight (thickness) of the font<COMMA>Sets the size of the font<COMMA>Sets the style of the font<COMMA>Sets the color of the font
+How do you set the text alignment to justify?<COMMA>text-align: justify<COMMA>align-text: justify<COMMA>text-justify: true<COMMA>justify-text: true
+Which property is used to set the width of an element?<COMMA>width<COMMA>size<COMMA>margin<COMMA>padding
+What property controls the size of the content area including padding and border?<COMMA>box-sizing<COMMA>content-size<COMMA>size<COMMA>box-size
+What property is used to set the spacing between characters in text?<COMMA>letter-spacing<COMMA>word-spacing<COMMA>line-spacing<COMMA>text-spacing
+How do you set the text decoration to line-through?<COMMA>text-decoration: line-through<COMMA>text-style: line-through<COMMA>decoration: line-through<COMMA>font-style: line-through
+How do you set a fixed width for an element?<COMMA>width: fixed<COMMA>width: 100px<COMMA>size: 100px<COMMA>fixed-width: 100px
+How do you specify the border style in CSS?<COMMA>Use 'border-style'<COMMA>Use 'border-width'<COMMA>Use 'border-color'<COMMA>Use 'border'
+How do you create a style rule that applies to elements of a specific type?<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the attribute selector
+What does the `display` property do?<COMMA>Sets how an element is displayed<COMMA>Sets element size<COMMA>Controls text alignment<COMMA>Defines element border
+What is the purpose of the 'align-content' property in a flex container?<COMMA>Aligns flex lines within the flex container<COMMA>Aligns flex items along the cross axis<COMMA>Aligns flex items along the main axis<COMMA>Sets the direction of flex items
+How do you set the background color to a linear gradient?<COMMA>background: linear-gradient<COMMA>background-image: gradient<COMMA>background-color: gradient<COMMA>bg-gradient
+What property is used to set the text shadow of an element?<COMMA>text-shadow<COMMA>shadow<COMMA>font-shadow<COMMA>text-effect
+Which property is used to set the text color?<COMMA>color<COMMA>text-color<COMMA>font-color<COMMA>background-color
+How do you set the padding to 5 pixels on the top, 10 pixels on the right, 15 pixels on the bottom, and 20 pixels on the left?<COMMA>padding: 5px 10px 15px 20px<COMMA>padding: 5px 20px 15px 10px<COMMA>padding: 10px 15px 20px 5px<COMMA>padding: 15px 10px 5px 20px
+What property is used to set the opacity of an element?<COMMA>opacity<COMMA>visibility<COMMA>transparency<COMMA>fade
+What property is used to set the text alignment to end?<COMMA>text-align: end<COMMA>align-text: end<COMMA>text-align: right<COMMA>text-end: true
+How do you create a multi-column layout?<COMMA>column-count<COMMA>columns<COMMA>column-width<COMMA>multi-column
+What property is used to set the space between lines of text?<COMMA>line-height<COMMA>letter-spacing<COMMA>text-spacing<COMMA>word-spacing
+What property is used to define the number of columns in a multi-column layout?<COMMA>column-count<COMMA>columns<COMMA>column-number<COMMA>count-columns
+How do you set the background color to lemon chiffon?<COMMA>background-color: lemonchiffon<COMMA>bg-color: lemonchiffon<COMMA>background: lemonchiffon<COMMA>color: lemonchiffon
+How do you set the padding to 5 pixels on the left and right, and 10 pixels on the top and bottom?<COMMA>padding: 10px 5px<COMMA>padding: 5px 10px<COMMA>padding: 10px 5px 10px 5px<COMMA>padding: 5px 10px 5px 10px
+What is the purpose of the 'border-style' property?<COMMA>Sets the style of the border<COMMA>Sets the color of the border<COMMA>Sets the width of the border<COMMA>Sets the background color of the border
+How do you set the background color to gold?<COMMA>background-color: gold<COMMA>bg-color: gold<COMMA>background: gold<COMMA>color: gold
+What property is used to set the margin on all sides of an element?<COMMA>margin<COMMA>margin-all<COMMA>all-margin<COMMA>spacing
+How do you set the height of an element to auto?<COMMA>height: auto<COMMA>size: auto<COMMA>height: fit-content<COMMA>auto-height: true
+What does the 'transform' property do?<COMMA>Applies a 2D or 3D transformation to an element<COMMA>Changes the color of an element<COMMA>Sets the size of an element<COMMA>Sets the margin of an element
+How do you set the padding to 20 pixels on the top and bottom, and 15 pixels on the left and right?<COMMA>padding: 20px 15px<COMMA>padding: 15px 20px<COMMA>padding: 20px 15px 20px<COMMA>padding: 15px 20px 15px
+How do you create a CSS class with specific styles?<COMMA>.class { }<COMMA>element.class { }<COMMA>#class { }<COMMA>class { }
+How do you set the font style to oblique?<COMMA>font-style: oblique<COMMA>text-style: oblique<COMMA>font: oblique<COMMA>text-font: oblique
+What does the 'scroll-behavior' property do?<COMMA>Specifies the behavior of scrolling when navigating through the page<COMMA>Sets the size of an element<COMMA>Sets the color of an element<COMMA>Sets the border style
+What does the 'text-transform' property do?<COMMA>Controls the capitalization of text<COMMA>Changes the font weight<COMMA>Adjusts the line height<COMMA>Sets the text color
+What property is used to set the display mode of an element to block?<COMMA>display: block<COMMA>display: inline<COMMA>block-display<COMMA>element-display
+How do you set the text color to medium orchid?<COMMA>color: mediumorchid<COMMA>text-color: mediumorchid<COMMA>font-color: mediumorchid<COMMA>text: mediumorchid
+How do you hide an element but keep its space in the layout?<COMMA>visibility: hidden<COMMA>display: none<COMMA>opacity: 0<COMMA>hide: true
+How do you set the grid template columns to 1fr 2fr?<COMMA>grid-template-columns: 1fr 2fr<COMMA>grid-columns: 1fr 2fr<COMMA>columns: 1fr 2fr<COMMA>grid-template: 1fr 2fr
+How do you set the margin to 10 pixels on the top and bottom, and 5 pixels on the left and right?<COMMA>margin: 10px 5px<COMMA>margin: 5px 10px<COMMA>margin: 10px 5px 5px<COMMA>margin: 5px 10px 10px
+What does the `flex-wrap` property do in Flexbox?<COMMA>Controls whether flex items wrap onto multiple lines<COMMA>Sets the alignment of items<COMMA>Changes the direction of items<COMMA>Adjusts the size of items
+How do you set the padding of an element?<COMMA>Use 'padding'<COMMA>Use 'margin'<COMMA>Use 'border'<COMMA>Use 'spacing'
+How do you create a CSS rule for a specific type of element?<COMMA>element { }<COMMA>.element { }<COMMA>#element { }<COMMA>element-type { }
+How do you set the padding to 5 pixels on the top and bottom, and 10 pixels on the left and right?<COMMA>padding: 5px 10px<COMMA>padding: 10px 5px<COMMA>padding: 5px 10px 5px 10px<COMMA>padding: 10px 5px 10px 5px
+What is the purpose of the 'justify-items' property in a grid container?<COMMA>Aligns items along the inline (row) axis<COMMA>Aligns items along the block (column) axis<COMMA>Aligns the grid container<COMMA>Sets the size of grid items
+How do you set the text color to dark violet?<COMMA>color: darkviolet<COMMA>text-color: darkviolet<COMMA>font-color: darkviolet<COMMA>text: darkviolet
+What does the 'border-collapse' property do?<COMMA>Specifies whether table borders are collapsed into a single border or separated<COMMA>Sets the width of table borders<COMMA>Sets the color of table borders<COMMA>Specifies the style of table borders
+How do you create a flex container with items aligned to the end of the container?<COMMA>align-items: flex-end<COMMA>justify-content: flex-end<COMMA>align-content: flex-end<COMMA>items-align: end
+What is the purpose of the 'box-shadow' property?<COMMA>Adds shadow effects around an element<COMMA>Sets the size of the element<COMMA>Sets the color of the element<COMMA>Sets the border of the element
+How do you create a CSS rule for elements based on their attribute?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the type selector
+How do you set the margin to 15 pixels on the top and 20 pixels on the right?<COMMA>margin: 15px 20px<COMMA>margin: 20px 15px<COMMA>margin: 15px 20px 15px 20px<COMMA>margin: 20px 15px 20px 15px
+What does the `font-style` property do?<COMMA>Sets the style of the font (italic, normal)<COMMA>Controls font size<COMMA>Adjusts font weight<COMMA>Sets font color
+How do you set the height of an element to 50% of its parent?<COMMA>height: 50%<COMMA>size: 50%<COMMA>parent-height: 50%<COMMA>half-height: true
+How do you create a layout with two rows of equal height using CSS Grid?<COMMA>grid-template-rows: 1fr 1fr<COMMA>display: grid; rows: 2<COMMA>grid-template: 2rows<COMMA>grid-rows: equal
+What property is used to set the font style to normal?<COMMA>font-style: normal<COMMA>text-style: normal<COMMA>font: normal<COMMA>font-weight: normal
+What property is used to control the space between columns in a multi-column layout?<COMMA>column-gap<COMMA>gap<COMMA>column-spacing<COMMA>item-gap
+How do you create a CSS rule that targets elements with a specific ID?<COMMA>Use the '#' prefix followed by the ID name<COMMA>Use the '.' prefix followed by the ID name<COMMA>Use the 'id' keyword<COMMA>Use the '@' symbol followed by the ID name
+What does the `list-style-type` property do?<COMMA>Sets the type of list item marker<COMMA>Controls list item size<COMMA>Adjusts list spacing<COMMA>Defines list color
+What property is used to set the text color to blue?<COMMA>color: blue<COMMA>text-color: blue<COMMA>font-color: blue<COMMA>text: blue
+What property is used to create a multi-column layout with 3 columns?<COMMA>column-count: 3<COMMA>columns: 3<COMMA>column-width: 3<COMMA>multi-column: 3
+How do you set the width of an element to auto?<COMMA>width: auto<COMMA>size: auto<COMMA>width: fit-content<COMMA>auto-width: true
+What property is used to set the font weight to 500?<COMMA>font-weight: 500<COMMA>text-weight: 500<COMMA>weight: 500<COMMA>font-style: 500
+What property is used to set the font weight to 300?<COMMA>font-weight: 300<COMMA>text-weight: 300<COMMA>weight: 300<COMMA>font-style: 300
+What property is used to set the background color to transparent?<COMMA>background-color: transparent<COMMA>bg-color: transparent<COMMA>background: transparent<COMMA>color: transparent
+What does the 'box-sizing' property do?<COMMA>Controls how the total width and height of an element is calculated<COMMA>Sets the border style<COMMA>Sets the margin of an element<COMMA>Sets the padding of an element
+What does the `grid-template-areas` property do in CSS Grid?<COMMA>Defines named areas in the grid<COMMA>Sets the number of rows<COMMA>Controls column size<COMMA>Aligns grid items
+What property is used to set the text transform to uppercase?<COMMA>text-transform: uppercase<COMMA>text-case: uppercase<COMMA>text-style: uppercase<COMMA>text-transform: caps
+How do you set the border width?<COMMA>border-width<COMMA>border-size<COMMA>border-thickness<COMMA>border
+How do you set the text shadow to 4 pixels horizontal, 4 pixels vertical, and rgba(255, 0, 0, 0.5)?<COMMA>text-shadow: 4px 4px rgba(255, 0, 0, 0.5)<COMMA>shadow: 4px 4px rgba(255, 0, 0, 0.5)<COMMA>text-effect: 4px 4px rgba(255, 0, 0, 0.5)<COMMA>font-shadow: 4px 4px rgba(255, 0, 0, 0.5)
+How do you create a flex container with items spaced between with no extra space at the start or end?<COMMA>justify-content: space-between<COMMA>align-items: space-between<COMMA>flex-space: between<COMMA>items-spacing: between
+How do you set the display property to flex with column direction?<COMMA>display: flex; flex-direction: column<COMMA>display: column<COMMA>display: flex<COMMA>flex-direction: column
+What does the 'margin' property do?<COMMA>Sets the space outside the border of an element<COMMA>Sets the space inside the border of an element<COMMA>Sets the border width<COMMA>Sets the border color
+What does the 'line-height' property do?<COMMA>Sets the amount of space between lines of text<COMMA>Sets the size of the text<COMMA>Sets the color of the text<COMMA>Sets the alignment of the text
+What property is used to set the background color to light green?<COMMA>background-color: lightgreen<COMMA>bg-color: lightgreen<COMMA>background: lightgreen<COMMA>color: lightgreen
+How do you center an element horizontally within its container?<COMMA>margin: auto<COMMA>text-align: center<COMMA>center<COMMA>align: center
+What does the `overflow` property do?<COMMA>Controls how content that overflows an element is handled<COMMA>Sets the size of an element<COMMA>Aligns content within an element<COMMA>Defines element padding
+Which property is used to create space between an element's border and its content?<COMMA>padding<COMMA>margin<COMMA>border<COMMA>outline
+How do you create a layout with three equal-width columns using CSS Grid?<COMMA>grid-template-columns: repeat(3, 1fr)<COMMA>display: grid; columns: 3<COMMA>display: flex; flex-direction: row<COMMA>grid-columns: 3
+How do you set the text alignment in CSS?<COMMA>Use 'text-align'<COMMA>Use 'text-indent'<COMMA>Use 'line-height'<COMMA>Use 'text-decoration'
+How do you set the border color to green?<COMMA>border-color: green<COMMA>border: green<COMMA>color: green<COMMA>border-style: green
+How do you set the font weight to 600?<COMMA>font-weight: 600<COMMA>text-weight: 600<COMMA>weight: 600<COMMA>font-style: 600
+How do you create a CSS rule for elements based on their pseudo-class?<COMMA>Use the pseudo-class selector<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector
+How do you set a background color with transparency?<COMMA>background-color: rgba(255, 255, 255, 0.5)<COMMA>background-color: transparent<COMMA>background: rgba(255, 255, 255, 0.5)<COMMA>background: transparent
+How do you apply a border with a dashed style?<COMMA>border-style: dashed<COMMA>border: dashed<COMMA>border-color: dashed<COMMA>border-thickness: dashed
+What does the `grid-auto-columns` property do?<COMMA>Sets the size of auto-generated grid columns<COMMA>Defines grid rows<COMMA>Controls grid gap<COMMA>Adjusts grid items
+How can you set a fixed width for an element in pixels?<COMMA>Use 'width: 300px'<COMMA>Use 'width: 50%'<COMMA>Use 'width: auto'<COMMA>Use 'width: 100vw'
+How do you set the background color of an element to blue?<COMMA>background-color: blue<COMMA>bg-color: blue<COMMA>background: blue<COMMA>color: blue
+How do you apply a CSS class to multiple elements?<COMMA>.class { }<COMMA>element.class { }<COMMA>#class { }<COMMA>class { }
+Which property is used to control the size of the text shadow?<COMMA>text-shadow<COMMA>box-shadow<COMMA>shadow<COMMA>font-shadow
+How do you set the height of an element to a fixed value?<COMMA>height: value<COMMA>size: value<COMMA>height-fixed: value<COMMA>fixed-height: value
+How do you set the padding to 10 pixels on the top and 5 pixels on the right, bottom, and left?<COMMA>padding: 10px 5px<COMMA>padding: 10px 5px 5px 5px<COMMA>padding: 10px 5px 5px<COMMA>padding: 5px 10px
+How do you set the color of the text to blue?<COMMA>color: blue<COMMA>text-color: blue<COMMA>font-color: blue<COMMA>text: blue
+How do you set the border style to inset?<COMMA>border-style: inset<COMMA>border: inset<COMMA>border-color: inset<COMMA>border-thickness: inset
+How do you create a CSS rule for elements based on their state?<COMMA>Use pseudo-classes<COMMA>Use pseudo-elements<COMMA>Use type selectors<COMMA>Use class selectors
+How do you specify the width of an element as a percentage?<COMMA>Use 'width: 50%'<COMMA>Use 'width: 50px'<COMMA>Use 'width: auto'<COMMA>Use 'width: 50vw'
+How do you set the text decoration to none?<COMMA>text-decoration: none<COMMA>text-style: none<COMMA>decoration: none<COMMA>font-style: none
+How do you set a background color for an element?<COMMA>background-color<COMMA>bg-color<COMMA>color<COMMA>background
+What property is used to set the font style to italic?<COMMA>font-style: italic<COMMA>text-style: italic<COMMA>font: italic<COMMA>text-font: italic
+What property is used to set the border style to groove?<COMMA>border-style: groove<COMMA>border: groove<COMMA>border-color: groove<COMMA>border-thickness: groove
+How do you create a CSS rule for the last element of its type?<COMMA>Use the ':last-of-type' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+How do you create a layout with two columns using Flexbox?<COMMA>display: flex; flex-direction: row<COMMA>display: grid; grid-template-columns: 2<COMMA>display: block; float: left<COMMA>display: flex; flex-direction: column
+Which property is used to change the font family?<COMMA>font-family<COMMA>font-type<COMMA>font<COMMA>family
+What property is used to set the text shadow to 2 pixels horizontal, 2 pixels vertical, and rgba(255, 0, 0, 0.3)?<COMMA>text-shadow: 2px 2px rgba(255, 0, 0, 0.3)<COMMA>shadow: 2px 2px rgba(255, 0, 0, 0.3)<COMMA>text-effect: 2px 2px rgba(255, 0, 0, 0.3)<COMMA>font-shadow: 2px 2px rgba(255, 0, 0, 0.3)
+What is the purpose of the 'border-image' property?<COMMA>Sets an image as the border of an element<COMMA>Sets the color of the border<COMMA>Sets the width of the border<COMMA>Sets the style of the border
+What is the purpose of the 'border-spacing' property?<COMMA>Sets the distance between the borders of adjacent cells in a table<COMMA>Sets the width of the border<COMMA>Sets the color of the border<COMMA>Specifies the style of the border
+What does the 'background-attachment' property do?<COMMA>Controls whether the background image scrolls with the page<COMMA>Sets the size of the background image<COMMA>Sets the position of the background image<COMMA>Sets the color of the background image
+What does the `opacity` property control?<COMMA>Transparency<COMMA>Color<COMMA>Font size<COMMA>Position
+How do you set the background color to light grey?<COMMA>background-color: lightgrey<COMMA>bg-color: lightgrey<COMMA>background: lightgrey<COMMA>color: lightgrey
+How do you apply a CSS rule to the first child of an element?<COMMA>:first-child<COMMA>:first<COMMA>:start<COMMA>:beginning
+Which property controls the text size?<COMMA>font-size<COMMA>text-size<COMMA>size<COMMA>font
+How do you set the border radius to 30 pixels on all corners?<COMMA>border-radius: 30px<COMMA>corner-radius: 30px<COMMA>border-corner: 30px<COMMA>radius: 30px
+How do you set the background color to cyan?<COMMA>background-color: cyan<COMMA>bg-color: cyan<COMMA>background: cyan<COMMA>color: cyan
+What does the 'border-spacing' property do in a table?<COMMA>Sets the distance between table cells<COMMA>Sets the border width<COMMA>Sets the border color<COMMA>Sets the border style
+How do you set a fixed height for an element in pixels?<COMMA>Use 'height: 200px'<COMMA>Use 'height: auto'<COMMA>Use 'height: 50%'<COMMA>Use 'height: 100vh'
+How can you apply a gradient background in CSS?<COMMA>Use the 'background-image' property with a gradient<COMMA>Use the 'background-color' property<COMMA>Use the 'background-position' property<COMMA>Use the 'background-repeat' property
+How do you align items horizontally in a flex container?<COMMA>Use 'justify-content'<COMMA>Use 'align-items'<COMMA>Use 'flex-direction'<COMMA>Use 'flex-wrap'
+How do you set a background color with an opacity?<COMMA>background-color: rgba(<COMMA>background: rgba<COMMA>bg-color: rgba<COMMA>color: rgba
+Which property controls the amount of space between characters?<COMMA>letter-spacing<COMMA>word-spacing<COMMA>line-spacing<COMMA>text-spacing
+How do you create a CSS rule for elements with a specific class name?<COMMA>Use the '.' prefix followed by the class name<COMMA>Use the '#' prefix followed by the class name<COMMA>Use the 'class' keyword<COMMA>Use the '@' symbol followed by the class name
+How do you set the border radius to 25 pixels on the top-left and bottom-right corners, and 10 pixels on the top-right and bottom-left corners?<COMMA>border-radius: 25px 10px<COMMA>border-radius: 25px 10px 25px 10px<COMMA>border-radius: 25px 10px 10px 25px<COMMA>border-radius: 25px 10px 25px
+How do you specify a fallback font in CSS?<COMMA>List multiple fonts separated by commas<COMMA>Use the 'font-family' property only<COMMA>Use the 'font-size' property<COMMA>Use the 'font-weight' property
+How do you set the font weight to normal?<COMMA>font-weight: normal<COMMA>font-style: normal<COMMA>text-weight: normal<COMMA>font: normal
+How do you specify the border width in CSS?<COMMA>Use 'border-width'<COMMA>Use 'border-color'<COMMA>Use 'border-style'<COMMA>Use 'border'
+How do you set the spacing between columns in a grid layout?<COMMA>column-gap<COMMA>gap<COMMA>grid-gap<COMMA>space
+What property is used to set the grid column span to 3?<COMMA>grid-column: span 3<COMMA>column-span: 3<COMMA>grid-item: span 3<COMMA>span-column: 3
+How do you set the width of an element to 100 pixels?<COMMA>width: 100px<COMMA>size: 100px<COMMA>width: 100<COMMA>fixed-width: 100px
+What property is used to set the line height to 1.5?<COMMA>line-height: 1.5<COMMA>text-height: 1.5<COMMA>height: 1.5<COMMA>line-spacing: 1.5
+How do you set the width to 50% of the parent container?<COMMA>width: 50%<COMMA>size: 50%<COMMA>element-width: 50%<COMMA>width-percentage: 50%
+What property is used to create a flex container?<COMMA>display: flex<COMMA>display: grid<COMMA>layout: flex<COMMA>flex: container
+What does the `border-spacing` property do?<COMMA>Sets the distance between borders of adjacent table cells<COMMA>Defines border color<COMMA>Controls border width<COMMA>Adjusts border style
+How do you set the font weight to 200?<COMMA>font-weight: 200<COMMA>text-weight: 200<COMMA>weight: 200<COMMA>font-style: 200
+What property is used to set the color of text?<COMMA>color<COMMA>text-color<COMMA>font-color<COMMA>background-color
+How do you create a CSS rule for the nth element in a container?<COMMA>:nth-child(n)<COMMA>:nth-of-type(n)<COMMA>:nth(n)<COMMA>:child(n)
+What is the purpose of the 'background-color' property?<COMMA>Sets the background color of an element<COMMA>Sets the background image of an element<COMMA>Sets the border color of an element<COMMA>Sets the text color of an element
+What property is used to control the space between rows in a multi-column layout?<COMMA>column-gap<COMMA>row-gap<COMMA>gap<COMMA>column-spacing
+What property is used to control the space between lines in a text block?<COMMA>line-height<COMMA>letter-spacing<COMMA>word-spacing<COMMA>text-spacing
+How do you set the margin of an element to auto for horizontal centering?<COMMA>margin: 0 auto<COMMA>center: auto<COMMA>align: auto<COMMA>margin-horizontal: auto
+How do you set the border radius to 15 pixels on all corners?<COMMA>border-radius: 15px<COMMA>radius: 15px<COMMA>corner-radius: 15px<COMMA>border-corner: 15px
+How do you set the font size to 22 pixels?<COMMA>font-size: 22px<COMMA>text-size: 22px<COMMA>size: 22px<COMMA>font-size: 22
+What property is used to set the border radius for the top-left corner?<COMMA>border-top-left-radius<COMMA>top-left-radius<COMMA>border-radius-top-left<COMMA>radius-top-left
+What property is used to set the background color to cyan?<COMMA>background-color: cyan<COMMA>bg-color: cyan<COMMA>background: cyan<COMMA>color: cyan
+How do you create a CSS rule that applies to the last element of its type?<COMMA>Use the ':last-of-type' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+What property is used to set the width of the right margin?<COMMA>margin-right<COMMA>margin<COMMA>right-margin<COMMA>spacing
+How do you set a background image?<COMMA>background-image<COMMA>image<COMMA>bg-image<COMMA>background
+Which CSS property is used to apply a shadow effect to text?<COMMA>text-shadow<COMMA>box-shadow<COMMA>shadow<COMMA>font-shadow
+How do you apply a border to an element only on the bottom side?<COMMA>border-bottom<COMMA>bottom-border<COMMA>border: bottom<COMMA>border-style-bottom
+What does the `background-size` property do?<COMMA>Sets the size of a background image<COMMA>Adjusts the background color<COMMA>Sets the size of the element<COMMA>Controls background position
+How do you create a grid layout with equal-width columns and rows?<COMMA>grid-template-columns: repeat(auto-fill, 1fr); grid-template-rows: repeat(auto-fill, 1fr)<COMMA>grid: equal<COMMA>display: grid; size: equal<COMMA>grid-template: 1fr 1fr
+Which property controls the width of the grid columns?<COMMA>grid-template-columns<COMMA>grid-columns<COMMA>column-width<COMMA>column-size
+How do you set the border width to 1 pixel?<COMMA>border-width: 1px<COMMA>border: 1px<COMMA>border-size: 1px<COMMA>width: 1px
+How do you set the width of an element in CSS?<COMMA>Use 'width'<COMMA>Use 'height'<COMMA>Use 'padding'<COMMA>Use 'margin'
+How do you set the opacity of an element to 0.5?<COMMA>opacity: 0.5<COMMA>transparent: 0.5<COMMA>alpha: 0.5<COMMA>visibility: 0.5
+What does the 'text-align-last' property do?<COMMA>Controls the alignment of the last line of a block of text<COMMA>Sets the alignment of all lines of text<COMMA>Adjusts the spacing between lines of text<COMMA>Sets the color of the text
+What does the `background-attachment` property do?<COMMA>Sets whether the background image scrolls with the page<COMMA>Defines the background color<COMMA>Adjusts the background size<COMMA>Controls background image position
+How do you create a responsive design in CSS?<COMMA>Use media queries<COMMA>Use fixed widths<COMMA>Use absolute positioning<COMMA>Use inline styles
+What does the `flex` property do in Flexbox?<COMMA>Shorthand for flex-grow, flex-shrink, and flex-basis<COMMA>Sets the size of flex items<COMMA>Aligns flex items<COMMA>Adjusts spacing
+How do you specify the gap between columns in a CSS grid?<COMMA>Use 'column-gap'<COMMA>Use 'row-gap'<COMMA>Use 'gap'<COMMA>Use 'padding'
+Which property controls the spacing between lines of text?<COMMA>line-height<COMMA>letter-spacing<COMMA>word-spacing<COMMA>text-spacing
+How do you set the display property to grid with a single column?<COMMA>display: grid<COMMA>display: block<COMMA>display: inline<COMMA>display: flex
+What property is used to set the text color to red?<COMMA>color: red<COMMA>text-color: red<COMMA>font-color: red<COMMA>text: red
+What does the 'transform-origin' property do?<COMMA>Sets the origin point of a transformation<COMMA>Sets the size of a transformation<COMMA>Sets the color of a transformation<COMMA>Sets the position of a transformation
+How do you set the grid template rows to repeat 4 times with 100 pixels each?<COMMA>grid-template-rows: repeat(4, 100px)<COMMA>grid-rows: repeat(4, 100px)<COMMA>grid-template: rows 4 100px<COMMA>rows: repeat(4, 100px)
+What property is used to set the width of a grid item to span 2 columns?<COMMA>grid-column: span 2<COMMA>column-span: 2<COMMA>item-column: span 2<COMMA>grid-item: span 2
+How do you set the margin to auto for horizontal centering?<COMMA>margin: 0 auto<COMMA>margin: auto<COMMA>margin: auto 0<COMMA>center: auto
+How do you set a background color using hexadecimal values?<COMMA>background-color: #hex<COMMA>background: #hex<COMMA>bg-color: #hex<COMMA>color: #hex
+How do you create a flex container with items aligned to the center?<COMMA>align-items: center<COMMA>justify-content: center<COMMA>align-content: center<COMMA>items-align: center
+How do you set the margin to 15 pixels on the top and bottom, and 30 pixels on the left and right?<COMMA>margin: 15px 30px<COMMA>margin: 30px 15px<COMMA>margin: 15px 30px 15px 30px<COMMA>margin: 30px 15px 30px 15px
+What does the 'font-variant' property do?<COMMA>Controls the use of alternate glyphs for text<COMMA>Sets the font weight<COMMA>Sets the font style<COMMA>Sets the font size
+What property is used to set the height of a flex container to 100%?<COMMA>height: 100%<COMMA>size: 100%<COMMA>flex-height: 100%<COMMA>container-height: 100%
+How do you set the border color to olive?<COMMA>border-color: olive<COMMA>border: olive<COMMA>border-style: olive<COMMA>border-width: olive
+What property is used to set the font size?<COMMA>font-size<COMMA>text-size<COMMA>size<COMMA>font
+What property is used to control the space between rows in a grid layout?<COMMA>row-gap<COMMA>gap<COMMA>grid-gap<COMMA>spacing
+What property is used to set the height of the background image?<COMMA>background-size<COMMA>background-height<COMMA>background<COMMA>bg-size
+How do you apply a style to the last child of an element?<COMMA>:last-child<COMMA>:end<COMMA>:final-child<COMMA>:last
+How do you hide text but keep the space it occupies?<COMMA>visibility: hidden<COMMA>display: none<COMMA>opacity: 0<COMMA>hide: true
+What property is used to set the display to a flex container?<COMMA>display: flex<COMMA>display: block<COMMA>display: inline<COMMA>display: grid
+What is the purpose of the 'align-self' property in a flex container?<COMMA>Allows the default alignment (or the one specified by 'align-items') to be overridden for individual flex items<COMMA>Aligns flex items along the main axis<COMMA>Aligns flex items along the cross axis<COMMA>Sets the size of the flex container
+How do you set the alignment of items within a grid container?<COMMA>align-items<COMMA>justify-items<COMMA>grid-align<COMMA>align-content
+What does the 'border-spacing' property do?<COMMA>Specifies the distance between the borders of adjacent table cells<COMMA>Specifies the size of the border<COMMA>Specifies the color of the border<COMMA>Specifies the style of the border
+How do you set a border to an element with a specific style?<COMMA>Use 'border-style'<COMMA>Use 'border-width'<COMMA>Use 'border-color'<COMMA>Use 'border'
+How do you set the font size to 12 pixels?<COMMA>font-size: 12px<COMMA>font-size: 12<COMMA>size: 12px<COMMA>text-size: 12px
+What property is used to control the visibility of an element?<COMMA>visibility<COMMA>display<COMMA>opacity<COMMA>show
+How do you create a CSS rule for elements that are hovered over?<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':visited' pseudo-class
+What property controls the spacing around an element?<COMMA>margin<COMMA>padding<COMMA>border<COMMA>space
+How do you apply a CSS rule to elements with a specific class?<COMMA>.class-name { }<COMMA>#class-name { }<COMMA>class-name { }<COMMA>element.class-name { }
+What does the 'background-repeat' property do?<COMMA>Specifies how a background image should be repeated<COMMA>Sets the size of a background image<COMMA>Sets the position of a background image<COMMA>Sets the color of a background image
+What property is used to set the spacing between text characters?<COMMA>letter-spacing<COMMA>text-spacing<COMMA>word-spacing<COMMA>line-height
+How do you set the text shadow to 2 pixels horizontal, 2 pixels vertical, and black?<COMMA>text-shadow: 2px 2px black<COMMA>shadow: 2px 2px black<COMMA>text-effect: 2px 2px black<COMMA>font-shadow: 2px 2px black
+How can you center a block element horizontally?<COMMA>margin: auto<COMMA>text-align: center<COMMA>float: center<COMMA>align: center
+How do you create a grid layout with a fixed number of rows and columns?<COMMA>grid-template-rows: 100px 200px; grid-template-columns: 100px 200px<COMMA>grid-rows: fixed; grid-columns: fixed<COMMA>display: grid; rows: 2; columns: 2<COMMA>grid: fixed 2x2
+How do you set the border width to 2 pixels?<COMMA>border-width: 2px<COMMA>border-size: 2px<COMMA>border: 2px<COMMA>width: 2px
+What property is used to set the font style of text?<COMMA>font-style<COMMA>text-style<COMMA>font<COMMA>style
+How do you create a CSS rule for an element that has been active?<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':visited' pseudo-class<COMMA>Use the ':focus' pseudo-class
+What property is used to control the space between lines of text?<COMMA>line-height<COMMA>text-spacing<COMMA>letter-spacing<COMMA>word-spacing
+What property is used to set the text shadow to 3 pixels horizontal, 3 pixels vertical, and rgba(0, 0, 0, 0.5)?<COMMA>text-shadow: 3px 3px rgba(0, 0, 0, 0.5)<COMMA>shadow: 3px 3px rgba(0, 0, 0, 0.5)<COMMA>text-effect: 3px 3px rgba(0, 0, 0, 0.5)<COMMA>font-shadow: 3px 3px rgba(0, 0, 0, 0.5)
+How do you create a CSS class for a specific type of element?<COMMA>element { }<COMMA>.element { }<COMMA>#element { }<COMMA>element-type { }
+What does the `flex-grow` property do in Flexbox?<COMMA>Defines how much a flex item will grow relative to the rest<COMMA>Sets the width of flex items<COMMA>Controls the alignment of flex items<COMMA>Adjusts the spacing between flex items
+Which property is used to control the alignment of items in a grid container?<COMMA>align-items<COMMA>justify-items<COMMA>grid-align<COMMA>align-content
+How do you specify the font size in CSS?<COMMA>Use 'font-size'<COMMA>Use 'font-family'<COMMA>Use 'font-weight'<COMMA>Use 'font-style'
+How do you create a border with a solid style?<COMMA>border-style: solid<COMMA>border: solid<COMMA>border-color: solid<COMMA>border-thickness: solid
+What is the purpose of the 'max-height' property?<COMMA>Sets the maximum height of an element<COMMA>Sets the minimum height of an element<COMMA>Sets the height of an element<COMMA>Sets the width of an element
+How do you specify the background color of an element?<COMMA>Use 'background-color'<COMMA>Use 'color'<COMMA>Use 'border-color'<COMMA>Use 'font-size'
+How do you create a hover effect?<COMMA>:hover<COMMA>:focus<COMMA>:active<COMMA>:visited
+How can you create a CSS grid layout?<COMMA>Use the 'display: grid' property<COMMA>Use the 'display: flex' property<COMMA>Use the 'display: block' property<COMMA>Use the 'display: inline' property
+How do you set the font style to small-caps?<COMMA>font-variant: small-caps<COMMA>font-style: small-caps<COMMA>text-style: small-caps<COMMA>font: small-caps
+What is the purpose of the 'border-collapse' property?<COMMA>Specifies whether table borders are collapsed into a single border or separated<COMMA>Sets the width of table borders<COMMA>Sets the color of table borders<COMMA>Specifies the style of table borders
+What property is used to set the display of an element to flex?<COMMA>display: flex<COMMA>display: block<COMMA>flex: display<COMMA>element-display: flex
+What does the 'border-radius' property do?<COMMA>Rounds the corners of an element<COMMA>Sets the border width<COMMA>Changes the border color<COMMA>Adjusts the border style
+How do you apply a style to an element based on its attribute value?<COMMA>Use the attribute selector<COMMA>Use the class selector<COMMA>Use the ID selector<COMMA>Use the type selector
+How do you create a CSS rule for elements that are visited?<COMMA>Use the ':visited' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class
+How do you apply a CSS style to an element's pseudo-element?<COMMA>Use the pseudo-element selector<COMMA>Use the type selector<COMMA>Use the class selector<COMMA>Use the ID selector
+How do you set the height of an element to 100% of its container?<COMMA>height: 100%<COMMA>size: 100%<COMMA>element-height: 100%<COMMA>height-percentage: 100%
+How do you set the border radius for all corners of an element?<COMMA>border-radius<COMMA>radius<COMMA>corner-radius<COMMA>round-border
+How do you create a flex container?<COMMA>display: flex<COMMA>display: grid<COMMA>layout: flex<COMMA>flex: container
+How do you set the padding to 20 pixels on the top and 30 pixels on the right?<COMMA>padding: 20px 30px<COMMA>padding: 30px 20px<COMMA>padding: 20px 30px 20px 30px<COMMA>padding: 30px 20px 30px 20px
+How do you set a background image to repeat only vertically?<COMMA>background-repeat: repeat-y<COMMA>background: repeat-y<COMMA>bg-repeat: vertical<COMMA>repeat: y
+How do you specify the padding of an element in CSS?<COMMA>Use 'padding'<COMMA>Use 'margin'<COMMA>Use 'border'<COMMA>Use 'spacing'
+What does the `align-items` property do in Flexbox?<COMMA>Aligns items along the cross axis<COMMA>Aligns items along the main axis<COMMA>Adjusts item size<COMMA>Sets item color
+What property is used to set the font size to small?<COMMA>font-size: small<COMMA>text-size: small<COMMA>size: small<COMMA>font: small
+What property is used to set the grid column to start at a specific line?<COMMA>grid-column-start<COMMA>column-start<COMMA>grid-column: start<COMMA>column-position
+What is the purpose of the 'justify-content' property in a flex container?<COMMA>Aligns items along the main axis<COMMA>Aligns items along the cross axis<COMMA>Sets the direction of items<COMMA>Controls the wrapping of items
+How do you select all paragraphs in a document using CSS?<COMMA>Use the 'p' selector<COMMA>Use the '.paragraph' class<COMMA>Use the '#paragraph' ID<COMMA>Use the 'div' selector
+How do you create a CSS rule for the nth-child of an element?<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+What does the `justify-content` property do in Flexbox?<COMMA>Aligns items along the main axis<COMMA>Aligns items along the cross axis<COMMA>Sets the size of items<COMMA>Adjusts spacing
+What is the purpose of the 'box-sizing' property?<COMMA>Controls how the total width and height of an element are calculated<COMMA>Sets the border width<COMMA>Adjusts the margin<COMMA>Changes the font size
+What does the `padding` property do?<COMMA>Sets the space between the element's content and its border<COMMA>Defines border width<COMMA>Controls margin<COMMA>Adjusts font size
+How do you set the background image to no-repeat?<COMMA>background-repeat: no-repeat<COMMA>background-image: no-repeat<COMMA>background: no-repeat<COMMA>repeat: none
+How do you create a rounded corner effect on an element?<COMMA>border-radius<COMMA>corner-radius<COMMA>radius<COMMA>round-border
+What property is used to set the background color of an element to transparent?<COMMA>background-color: transparent<COMMA>background: transparent<COMMA>bg-color: transparent<COMMA>color: transparent
+How do you create a CSS class for a specific ID?<COMMA>#id { }<COMMA>.id { }<COMMA>id { }<COMMA>element#id { }
+What does the `text-align` property do in the context of inline elements?<COMMA>Aligns text horizontally within its container<COMMA>Aligns text vertically<COMMA>Controls text color<COMMA>Sets text decoration
+How do you create a background gradient?<COMMA>background: linear-gradient<COMMA>background-image: gradient<COMMA>background-color: gradient<COMMA>gradient-background
+What property is used to set the size of the font?<COMMA>font-size<COMMA>font<COMMA>text-size<COMMA>size
+What is the purpose of the 'text-overflow' property?<COMMA>Specifies how overflowed content that is not displayed should be signaled<COMMA>Sets the width of the text<COMMA>Sets the color of the text<COMMA>Sets the height of the text
+How do you set the border radius to 10 pixels?<COMMA>border-radius: 10px<COMMA>radius: 10px<COMMA>corner-radius: 10px<COMMA>border-corner: 10px
+What is the purpose of the 'background-repeat' property?<COMMA>Controls the repetition of the background image<COMMA>Sets the size of the background image<COMMA>Sets the position of the background image<COMMA>Sets the color of the background
+How do you set the border radius to 25 pixels on the top-left and bottom-right corners?<COMMA>border-radius: 25px 0 25px 0<COMMA>border-radius: 25px 25px 0 0<COMMA>border-radius: 25px<COMMA>corner-radius: 25px
+How do you create a drop shadow effect?<COMMA>box-shadow<COMMA>shadow<COMMA>drop-shadow<COMMA>shadow-effect
+How do you set the border color to grey?<COMMA>border-color: grey<COMMA>border: grey<COMMA>color: grey<COMMA>border-style: grey
+How do you create a CSS rule for elements that are currently focused?<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':visited' pseudo-class
+How do you set a CSS rule for an element when it is active?<COMMA>:active<COMMA>:focus<COMMA>:hover<COMMA>:visited
+What does the 'grid-column' property do in a CSS grid?<COMMA>Defines which columns an element should span<COMMA>Defines which rows an element should span<COMMA>Defines the size of the grid columns<COMMA>Defines the alignment of grid columns
+How do you set the maximum height of an element?<COMMA>max-height: 200px<COMMA>height: 200px<COMMA>size: 200px<COMMA>element-height: 200px
+How do you set the width of an element to a percentage of its parent?<COMMA>width: percentage%<COMMA>size: percentage%<COMMA>parent-width: percentage%<COMMA>percentage-width: true
+What does the `grid-auto-rows` property do?<COMMA>Sets the size of auto-generated grid rows<COMMA>Defines grid columns<COMMA>Controls grid gap<COMMA>Adjusts grid items
+What does the `animation-duration` property do?<COMMA>Defines the length of time for an animation<COMMA>Sets animation delay<COMMA>Controls animation iteration<COMMA>Adjusts animation timing
+How do you create a layout with equal-width columns using Flexbox?<COMMA>display: flex; flex: 1<COMMA>display: grid; grid-template-columns: 1fr 1fr<COMMA>display: flex; flex-direction: column<COMMA>display: flex; flex-wrap: wrap
+How do you set the background image to cover the entire container?<COMMA>background-size: cover<COMMA>background-cover: true<COMMA>background-image: cover<COMMA>cover: background
+How do you remove the default underline from links?<COMMA>Use the 'text-decoration' property<COMMA>Use the 'color' property<COMMA>Use the 'background-color' property<COMMA>Use the 'border' property
+How do you change the text color?<COMMA>color<COMMA>text-color<COMMA>font-color<COMMA>background-color
+What property is used to set the width of an element?<COMMA>width<COMMA>element-width<COMMA>size<COMMA>width-size
+How do you set the background color to peach puff?<COMMA>background-color: peachpuff<COMMA>bg-color: peachpuff<COMMA>background: peachpuff<COMMA>color: peachpuff
+How do you set the background image to repeat horizontally only?<COMMA>background-repeat: repeat-x<COMMA>background-repeat: horizontal<COMMA>background-repeat: repeat<COMMA>background: repeat-x
+What property is used to create a CSS variable?<COMMA>--variable-name<COMMA>var-name<COMMA>css-variable<COMMA>variable
+How do you create a CSS class for styling an element?<COMMA>.class { }<COMMA>class { }<COMMA>#class { }<COMMA>element.class { }
+How do you specify the font style in CSS?<COMMA>Use 'font-style'<COMMA>Use 'font-weight'<COMMA>Use 'font-size'<COMMA>Use 'font-family'
+How do you set the background color to beige?<COMMA>background-color: beige<COMMA>bg-color: beige<COMMA>background: beige<COMMA>color: beige
+How do you create a responsive design?<COMMA>Use media queries<COMMA>Set fixed widths<COMMA>Use viewport meta tag<COMMA>Set percentage widths
+What is the purpose of the 'text-indent' property?<COMMA>Indents the first line of text in an element<COMMA>Sets the font size<COMMA>Sets the text color<COMMA>Sets the text alignment
+What does the `filter` property do?<COMMA>Applies graphical effects such as blur or color shift<COMMA>Defines border radius<COMMA>Sets text color<COMMA>Controls background color
+How do you specify the outline style in CSS?<COMMA>Use 'outline-style'<COMMA>Use 'outline-width'<COMMA>Use 'outline-color'<COMMA>Use 'outline'
+What does the 'grid-gap' property do in a CSS grid?<COMMA>Sets the size of the gaps between rows and columns<COMMA>Defines the number of rows and columns<COMMA>Sets the alignment of grid items<COMMA>Defines the size of the grid items
+What does the `background-repeat` property do?<COMMA>Sets whether a background image should repeat<COMMA>Defines the size of a background image<COMMA>Adjusts the position of a background image<COMMA>Sets the color of a background image
+What does the `transition` property do?<COMMA>Defines the transition between different states of an element<COMMA>Sets animation duration<COMMA>Controls the element's background<COMMA>Adjusts the element's position
+How do you create a CSS rule for the first child of its parent?<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+What property is used to set the border width to 1 pixel?<COMMA>border-width: 1px<COMMA>border-thickness: 1px<COMMA>border-style: 1px<COMMA>border-color: 1px
+How do you set the font weight to 700?<COMMA>font-weight: 700<COMMA>font-style: 700<COMMA>text-weight: 700<COMMA>weight: 700
+How do you set the border color to red?<COMMA>border-color: red<COMMA>border: red<COMMA>border-style: red<COMMA>border-thickness: red
+How do you set the grid template columns to auto 1fr?<COMMA>grid-template-columns: auto 1fr<COMMA>grid-columns: auto 1fr<COMMA>grid-template: columns auto 1fr<COMMA>columns: auto 1fr
+How do you create a CSS rule that applies to the last child of its parent?<COMMA>Use the ':last-child' pseudo-class<COMMA>Use the ':first-child' pseudo-class<COMMA>Use the ':nth-child' pseudo-class<COMMA>Use the ':nth-of-type' pseudo-class
+What does the `grid-auto-flow` property do?<COMMA>Controls how auto-placed items are inserted into the grid<COMMA>Sets grid size<COMMA>Defines grid gap<COMMA>Adjusts grid columns
+Which property controls the size of a font?<COMMA>font-size<COMMA>text-size<COMMA>size<COMMA>font
+What does CSS stand for?<COMMA>Cascading Style Sheets<COMMA>Computer Style Sheets<COMMA>Coding Style Sheets<COMMA>Creative Style Sheets
+How do you set the width of an element to 75% of its parent?<COMMA>width: 75%<COMMA>size: 75%<COMMA>parent-width: 75%<COMMA>width-percentage: 75%
+What property is used to set the font size to 24 pixels?<COMMA>font-size: 24px<COMMA>text-size: 24px<COMMA>size: 24px<COMMA>font-size: 24
+How do you set the font family to Arial and sans-serif?<COMMA>font-family: Arial, sans-serif<COMMA>font: Arial, sans-serif<COMMA>text-font: Arial, sans-serif<COMMA>font-type: Arial, sans-serif
+Which property is used to set the text decoration to none?<COMMA>text-decoration: none<COMMA>decoration: none<COMMA>text-style: none<COMMA>text-effect: none
+What is the purpose of the 'object-position' property?<COMMA>Sets the position of an object within its container<COMMA>Sets the size of an object<COMMA>Sets the border of an object<COMMA>Sets the background color of an object
+Which CSS property is used for text alignment?<COMMA>text-align<COMMA>text-position<COMMA>align<COMMA>position
+What does the `align-content` property do in Flexbox?<COMMA>Aligns flex lines within a flex container<COMMA>Aligns individual items within a line<COMMA>Sets the size of flex items<COMMA>Adjusts item spacing
+How do you set the font size to large?<COMMA>font-size: large<COMMA>text-size: large<COMMA>size: large<COMMA>font: large
+What is the purpose of the `z-index` property?<COMMA>to control the stacking order<COMMA>to set the size<COMMA>to adjust the position<COMMA>to change the color
+How do you create a CSS rule that applies to elements that are active?<COMMA>Use the ':active' pseudo-class<COMMA>Use the ':hover' pseudo-class<COMMA>Use the ':focus' pseudo-class<COMMA>Use the ':visited' pseudo-class

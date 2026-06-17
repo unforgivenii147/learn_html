@@ -1,0 +1,1 @@
+document.getElementById("changeColorButton").addEventListener("click",function(){const o=["#FF5733","#33FF57","#3357FF","#F4F4F4","#FFC300"],t=o[Math.floor(Math.random()*o.length)];document.body.style.backgroundColor=t});
